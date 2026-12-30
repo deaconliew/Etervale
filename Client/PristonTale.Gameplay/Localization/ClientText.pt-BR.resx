@@ -4,951 +4,951 @@
   <resheader name="version"><value>2.0</value></resheader>
   <resheader name="reader"><value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
   <resheader name="writer"><value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
-  <data name="Aging.CannotAge" xml:space="preserve"><value>O item não pode passar por aging</value></data>
-  <data name="Aging.DownOne" xml:space="preserve"><value>O nível de aging diminuiu em 1</value></data>
-  <data name="Aging.DownTwo" xml:space="preserve"><value>O nível de aging diminuiu em 2</value></data>
-  <data name="Aging.Failed" xml:space="preserve"><value>O aging do item falhou</value></data>
-  <data name="Aging.UpOne" xml:space="preserve"><value>O nível de aging aumentou em 1</value></data>
-  <data name="Aging.UpTwo" xml:space="preserve"><value>O nível de aging aumentou em 2</value></data>
-  <data name="Attribute.Agility" xml:space="preserve"><value>Agilidade</value></data>
-  <data name="Attribute.Health" xml:space="preserve"><value>Vitalidade</value></data>
-  <data name="Attribute.Spirit" xml:space="preserve"><value>Espírito</value></data>
-  <data name="Attribute.Strength" xml:space="preserve"><value>Força</value></data>
-  <data name="Attribute.Talent" xml:space="preserve"><value>Talento</value></data>
+  <data name="Aging.CannotAge" xml:space="preserve"><value>此物品无法强化</value></data>
+  <data name="Aging.DownOne" xml:space="preserve"><value>强化等级降低 -1</value></data>
+  <data name="Aging.DownTwo" xml:space="preserve"><value>强化等级降低 -2</value></data>
+  <data name="Aging.Failed" xml:space="preserve"><value>物品强化失败</value></data>
+  <data name="Aging.UpOne" xml:space="preserve"><value>强化等级提升 +1</value></data>
+  <data name="Aging.UpTwo" xml:space="preserve"><value>强化等级提升 +2</value></data>
+  <data name="Attribute.Agility" xml:space="preserve"><value>敏捷</value></data>
+  <data name="Attribute.Health" xml:space="preserve"><value>体质</value></data>
+  <data name="Attribute.Spirit" xml:space="preserve"><value>精神</value></data>
+  <data name="Attribute.Strength" xml:space="preserve"><value>力量</value></data>
+  <data name="Attribute.Talent" xml:space="preserve"><value>才能</value></data>
   <data name="Bellatra.AdvanceOne" xml:space="preserve"><value>{0}
-segue para a torre alta.</value></data>
-  <data name="Bellatra.AdvanceTwo" xml:space="preserve"><value>{0} e {1}
-seguem para a torre alta.</value></data>
-  <data name="Bellatra.Back" xml:space="preserve"><value>Voltar</value></data>
-  <data name="Bellatra.Chief" xml:space="preserve"><value>Chefe: {0}</value></data>
-  <data name="Bellatra.ChiefOnly" xml:space="preserve"><value>Só o chefe do clã resgata a renda.</value></data>
-  <data name="Bellatra.ChiefRedeems" xml:space="preserve"><value>Como chefe, você pode resgatá-la.</value></data>
-  <data name="Bellatra.HowMuch" xml:space="preserve"><value>Quanto?</value></data>
-  <data name="Bellatra.Income" xml:space="preserve"><value>Renda do seu clã: {0} de ouro</value></data>
-  <data name="Bellatra.MyScore" xml:space="preserve"><value>Sua pontuação</value></data>
-  <data name="Bellatra.NoOperator" xml:space="preserve"><value>Nenhum clã administra a Bellatra hoje.</value></data>
-  <data name="Bellatra.NoRanking" xml:space="preserve"><value>Nenhum clã jogou a Bellatra ontem.</value></data>
-  <data name="Bellatra.Operator" xml:space="preserve"><value>Clã administrador: {0}</value></data>
-  <data name="Bellatra.Outcome.Cleared" xml:space="preserve"><value>Parabéns! A Bellatra terminou.</value></data>
-  <data name="Bellatra.Outcome.GoesOn" xml:space="preserve"><value>Etapa concluída! Sua equipe segue.</value></data>
-  <data name="Bellatra.Outcome.Out" xml:space="preserve"><value>Sua equipe foi eliminada.</value></data>
-  <data name="Bellatra.Over" xml:space="preserve"><value>A partida terminou</value></data>
-  <data name="Bellatra.RankLine" xml:space="preserve"><value>{0}. {1} - {2} pontos</value></data>
-  <data name="Bellatra.Ranking" xml:space="preserve"><value>Ranking</value></data>
-  <data name="Bellatra.Redeem" xml:space="preserve"><value>Resgatar</value></data>
-  <data name="Bellatra.Round" xml:space="preserve"><value>Rodada {0}</value></data>
-  <data name="Bellatra.Seal.Freeze" xml:space="preserve"><value>Selo do Gelo</value></data>
-  <data name="Bellatra.Seal.Guardian" xml:space="preserve"><value>Selo do Guardião</value></data>
-  <data name="Bellatra.Seal.Points" xml:space="preserve"><value>{0} pontos a mais</value></data>
-  <data name="Bellatra.Seal.Quake" xml:space="preserve"><value>Selo do Tremor</value></data>
-  <data name="Bellatra.Seal.Rabbit" xml:space="preserve"><value>Selo do Coelho</value></data>
-  <data name="Bellatra.Seal.Stun" xml:space="preserve"><value>Selo do Atordoamento</value></data>
-  <data name="Bellatra.Seal.Stygian" xml:space="preserve"><value>Selo Estígio</value></data>
-  <data name="Bellatra.Secretary" xml:space="preserve"><value>Secretária da Bellatra</value></data>
-  <data name="Bellatra.Status.Busy" xml:space="preserve"><value>Você está ocupado com outra coisa.</value></data>
-  <data name="Bellatra.Status.NotChief" xml:space="preserve"><value>Só o chefe do clã resgata a renda.</value></data>
-  <data name="Bellatra.Status.NotEnoughBalance" xml:space="preserve"><value>A renda do seu clã não chega a esse valor.</value></data>
-  <data name="Bellatra.Status.OutOfReach" xml:space="preserve"><value>Você está longe demais da secretária.</value></data>
-  <data name="Bellatra.Status.TooMuchGold" xml:space="preserve"><value>Você não pode carregar tanto ouro.</value></data>
-  <data name="Bellatra.Status.Unavailable" xml:space="preserve"><value>A secretária da Bellatra não está disponível agora.</value></data>
-  <data name="Bellatra.Tax" xml:space="preserve"><value>Imposto sobre os prêmios: {0}</value></data>
-  <data name="Bellatra.Team" xml:space="preserve"><value>Equipe {0}</value></data>
-  <data name="Bellatra.Title" xml:space="preserve"><value>Bellatra</value></data>
-  <data name="Bellatra.ToRedeem" xml:space="preserve"><value>Ouro a resgatar</value></data>
-  <data name="Bellatra.Waiting" xml:space="preserve"><value>Aguardando a rodada</value></data>
-  <data name="Brood.Demon" xml:space="preserve"><value>Demônio</value></data>
-  <data name="Brood.Mechanic" xml:space="preserve"><value>Mecânico</value></data>
-  <data name="Brood.Mutant" xml:space="preserve"><value>Mutante</value></data>
-  <data name="Brood.Normal" xml:space="preserve"><value>Normal</value></data>
-  <data name="Brood.Undead" xml:space="preserve"><value>Morto-vivo</value></data>
-  <data name="Brood.User" xml:space="preserve"><value>Jogador</value></data>
-  <data name="Castle.AbsorbEffect" xml:space="preserve"><value>absorção +{0}</value></data>
-  <data name="Castle.Back" xml:space="preserve"><value>Voltar</value></data>
-  <data name="Castle.ChiefOnly" xml:space="preserve"><value>Só o líder do clã altera o castelo.</value></data>
-  <data name="Castle.Cost" xml:space="preserve"><value>Custo: {0} de ouro</value></data>
-  <data name="Castle.DamageEffect" xml:space="preserve"><value>dano +{0}%</value></data>
-  <data name="Castle.EvasionEffect" xml:space="preserve"><value>esquiva de {0}% dos golpes</value></data>
-  <data name="Castle.Fire" xml:space="preserve"><value>Fogo</value></data>
-  <data name="Castle.HowMuch" xml:space="preserve"><value>Quanto ouro</value></data>
-  <data name="Castle.Ice" xml:space="preserve"><value>Gelo</value></data>
-  <data name="Castle.Lightning" xml:space="preserve"><value>Raio</value></data>
-  <data name="Castle.Mercenaries" xml:space="preserve"><value>Mercenários</value></data>
-  <data name="Castle.MercenariesLine" xml:space="preserve"><value>Mercenários: {0} (até {1} de cada)</value></data>
-  <data name="Castle.MercenaryA" xml:space="preserve"><value>Milícia de Ricarten</value></data>
-  <data name="Castle.MercenaryB" xml:space="preserve"><value>Guarda de Ricarten</value></data>
-  <data name="Castle.MercenaryC" xml:space="preserve"><value>Guarda real de Bless</value></data>
-  <data name="Castle.MercenaryLine" xml:space="preserve"><value>{0}: {1}/{2} ({3} cada)</value></data>
-  <data name="Castle.NoSkill" xml:space="preserve"><value>nenhuma</value></data>
-  <data name="Castle.NoTower" xml:space="preserve"><value>nenhuma</value></data>
-  <data name="Castle.Reset" xml:space="preserve"><value>Desfazer</value></data>
-  <data name="Castle.Save" xml:space="preserve"><value>Salvar</value></data>
-  <data name="Castle.Skill" xml:space="preserve"><value>Habilidade</value></data>
-  <data name="Castle.SkillLine" xml:space="preserve"><value>{0}: {1}</value></data>
-  <data name="Castle.SkillNow" xml:space="preserve"><value>Habilidade: {0}</value></data>
-  <data name="Castle.SkillTomorrow" xml:space="preserve"><value>Habilidade a partir de amanhã: {0}</value></data>
-  <data name="Castle.Status.Busy" xml:space="preserve"><value>Termine o que está fazendo primeiro.</value></data>
-  <data name="Castle.Status.DuringSiege" xml:space="preserve"><value>Não durante um cerco.</value></data>
-  <data name="Castle.Status.InvalidSetup" xml:space="preserve"><value>Essa mudança não é possível.</value></data>
-  <data name="Castle.Status.NotChief" xml:space="preserve"><value>Só o líder do clã pode fazer isso.</value></data>
-  <data name="Castle.Status.NotEnoughGold" xml:space="preserve"><value>Você não tem ouro suficiente.</value></data>
-  <data name="Castle.Status.NotEnoughTreasury" xml:space="preserve"><value>O tesouro não tem tudo isso.</value></data>
-  <data name="Castle.Status.NotOwner" xml:space="preserve"><value>Seu clã não domina o Bless Castle.</value></data>
-  <data name="Castle.Status.OutOfReach" xml:space="preserve"><value>Você está longe demais do mordomo.</value></data>
-  <data name="Castle.Status.TooMuchGold" xml:space="preserve"><value>Você não pode carregar tanto ouro.</value></data>
-  <data name="Castle.Status.Unavailable" xml:space="preserve"><value>O castelo não pode ser alterado agora. Tente de novo.</value></data>
-  <data name="Castle.Tax" xml:space="preserve"><value>Imposto</value></data>
-  <data name="Castle.TaxLine" xml:space="preserve"><value>Imposto: {0} (amanhã {1})</value></data>
-  <data name="Castle.ToWithdraw" xml:space="preserve"><value>tirar do tesouro?</value></data>
-  <data name="Castle.TowerInnerA" xml:space="preserve"><value>Pátio interno A</value></data>
-  <data name="Castle.TowerInnerB" xml:space="preserve"><value>Pátio interno B</value></data>
-  <data name="Castle.TowerInnerC" xml:space="preserve"><value>Pátio interno C</value></data>
-  <data name="Castle.TowerInnerD" xml:space="preserve"><value>Pátio interno D</value></data>
-  <data name="Castle.TowerLine" xml:space="preserve"><value>{0}: {1}  {2}</value></data>
-  <data name="Castle.TowerOuterA" xml:space="preserve"><value>Portão externo A</value></data>
-  <data name="Castle.TowerOuterB" xml:space="preserve"><value>Portão externo B</value></data>
-  <data name="Castle.Towers" xml:space="preserve"><value>Torres de cristal</value></data>
-  <data name="Castle.TowersLine" xml:space="preserve"><value>Torres de cristal: {0} de {1}</value></data>
-  <data name="Castle.Treasury" xml:space="preserve"><value>Tesouro: {0} de ouro</value></data>
-  <data name="Castle.Withdraw" xml:space="preserve"><value>Sacar</value></data>
-  <data name="CharSelect.ChooseClass" xml:space="preserve"><value>Escolha uma classe.</value></data>
-  <data name="CharSelect.ChooseTribe" xml:space="preserve"><value>Escolha uma tribo.</value></data>
-  <data name="CharSelect.ClassModelsFailed" xml:space="preserve"><value>Não foi possível carregar os modelos das classes.</value></data>
-  <data name="CharSelect.CreateFailure.InvalidFace" xml:space="preserve"><value>Rosto inválido.</value></data>
-  <data name="CharSelect.CreateFailure.NameLength" xml:space="preserve"><value>O nome deve ter de 3 a 16 caracteres.</value></data>
-  <data name="CharSelect.CreateFailure.NameTaken" xml:space="preserve"><value>Esse nome já está em uso.</value></data>
-  <data name="CharSelect.CreateFailure.NoFreeSlot" xml:space="preserve"><value>Não há espaço livre para personagens.</value></data>
-  <data name="CharSelect.CreateFailure.None" xml:space="preserve"><value>Não foi possível criar o personagem.</value></data>
-  <data name="CharSelect.CreateFailure.Rejected" xml:space="preserve"><value>A criação do personagem foi recusada.</value></data>
-  <data name="CharSelect.CreateFailure.UnknownClass" xml:space="preserve"><value>Classe desconhecida.</value></data>
-  <data name="CharSelect.DeleteFailed" xml:space="preserve"><value>Não foi possível excluir o personagem.</value></data>
-  <data name="CharSelect.EnterFailure.AlreadyActive" xml:space="preserve"><value>O personagem já está ativo.</value></data>
-  <data name="CharSelect.EnterFailure.AlreadyEntering" xml:space="preserve"><value>A sessão já está entrando ou jogando.</value></data>
-  <data name="CharSelect.EnterFailure.InvalidSavedClassOrField" xml:space="preserve"><value>O personagem salvo tem classe ou mapa inválido.</value></data>
-  <data name="CharSelect.EnterFailure.InvalidSession" xml:space="preserve"><value>Sessão inválida.</value></data>
-  <data name="CharSelect.EnterFailure.None" xml:space="preserve"><value>Não foi possível entrar no mundo.</value></data>
-  <data name="CharSelect.EnterFailure.NotFound" xml:space="preserve"><value>Personagem não encontrado.</value></data>
-  <data name="CharSelect.EnterFailure.Rejected" xml:space="preserve"><value>A entrada no mundo foi recusada.</value></data>
-  <data name="CharSelect.EnterFailure.SessionClosed" xml:space="preserve"><value>A sessão foi encerrada durante a entrada.</value></data>
-  <data name="CharSelect.EnterFailure.UnsupportedSavedState" xml:space="preserve"><value>O estado salvo do personagem é inválido ou não suportado; os dados salvos foram mantidos.</value></data>
-  <data name="CharSelect.EnterName" xml:space="preserve"><value>Digite um nome.</value></data>
-  <data name="CharSelect.LoadFailed" xml:space="preserve"><value>Não foi possível carregar os personagens.</value></data>
-  <data name="CharSelect.ModelsFailed" xml:space="preserve"><value>Não foi possível carregar os modelos dos personagens.</value></data>
-  <data name="CharSelect.Unreachable" xml:space="preserve"><value>Não foi possível alcançar o servidor.</value></data>
-  <data name="Chat.Frozen" xml:space="preserve"><value>{0} : Falei demais, minha língua congelou! WOW -_-;</value></data>
-  <data name="Clan.Appoint" xml:space="preserve"><value>Nomear vice</value></data>
-  <data name="Clan.Back" xml:space="preserve"><value>Voltar</value></data>
-  <data name="Clan.BelowSix" xml:space="preserve"><value>Menos de 6 membros: faltam {0} dias e {1} horas para recrutar antes de o clã ser dissolvido.</value></data>
-  <data name="Clan.Cancel" xml:space="preserve"><value>Cancelar</value></data>
-  <data name="Clan.ChooseEntrust" xml:space="preserve"><value>Escolha o novo líder (nível igual ou maior que o seu). Custa 300.000 de ouro, e você passa a ser membro.</value></data>
-  <data name="Clan.ChooseExpel" xml:space="preserve"><value>Escolha o membro a expulsar.</value></data>
-  <data name="Clan.ChooseVice" xml:space="preserve"><value>Escolha o membro a nomear vice-líder.</value></data>
-  <data name="Clan.Confirm" xml:space="preserve"><value>Confirmar</value></data>
-  <data name="Clan.ConfirmAppoint" xml:space="preserve"><value>Deseja nomear {0} vice-líder?</value></data>
-  <data name="Clan.ConfirmDisband" xml:space="preserve"><value>Se você dissolver o clã, todas as informações e os membros dele se perdem. Deseja continuar?</value></data>
-  <data name="Clan.ConfirmDischarge" xml:space="preserve"><value>Deseja remover {0} do cargo de vice-líder?</value></data>
-  <data name="Clan.ConfirmEntrust" xml:space="preserve"><value>Passar a liderança para {0} por 300.000 de ouro? Você passará a ser membro.</value></data>
-  <data name="Clan.ConfirmExpel" xml:space="preserve"><value>Deseja expulsar {0} do clã?</value></data>
-  <data name="Clan.ConfirmLeave" xml:space="preserve"><value>Deseja sair do clã {0}?</value></data>
-  <data name="Clan.ConfirmMark" xml:space="preserve"><value>Usar {0} como a marca do clã? Ela ficará assim:</value></data>
-  <data name="Clan.Cost" xml:space="preserve"><value>Formar um clã custa {0} de ouro e exige nível {1}.</value></data>
-  <data name="Clan.Count" xml:space="preserve"><value>Membros: {0} de {1}</value></data>
-  <data name="Clan.Disband" xml:space="preserve"><value>Dissolver</value></data>
-  <data name="Clan.Discharge" xml:space="preserve"><value>Remover vice</value></data>
-  <data name="Clan.Entrust" xml:space="preserve"><value>Passar liderança</value></data>
-  <data name="Clan.Expel" xml:space="preserve"><value>Expulsar</value></data>
-  <data name="Clan.Found" xml:space="preserve"><value>Formar um clã</value></data>
-  <data name="Clan.Intro" xml:space="preserve"><value>Muitos guerreiros com os mesmos objetivos se reúnem pelo mundo e formam um grupo, chamado clã. Os clãs guardam e protegem os seus. Para formar um clã é preciso pagar uma taxa para registrá-lo oficialmente. Deseja formar um clã?</value></data>
-  <data name="Clan.InviteLine" xml:space="preserve"><value>convida você para o clã {0}.</value></data>
-  <data name="Clan.Leave" xml:space="preserve"><value>Sair do clã</value></data>
-  <data name="Clan.Mark" xml:space="preserve"><value>Marca do clã</value></data>
-  <data name="Clan.MarkFolder" xml:space="preserve"><value>Coloque uma imagem (PNG, JPG ou BMP) na pasta ClanMarks ao lado do jogo e escolha-a abaixo. O centro dela vira a marca de {0}x{0}.</value></data>
-  <data name="Clan.MarkLoading" xml:space="preserve"><value>Lendo a imagem...</value></data>
-  <data name="Clan.MarkLooking" xml:space="preserve"><value>Procurando imagens...</value></data>
-  <data name="Clan.MarkUnreadable" xml:space="preserve"><value>Não foi possível ler {0} como imagem.</value></data>
-  <data name="Clan.No" xml:space="preserve"><value>Não</value></data>
-  <data name="Clan.NoMarkFiles" xml:space="preserve"><value>Não há nenhuma imagem na pasta ClanMarks.</value></data>
-  <data name="Clan.RankChief" xml:space="preserve"><value>(líder)</value></data>
-  <data name="Clan.RankVice" xml:space="preserve"><value>(vice)</value></data>
-  <data name="Clan.Registered" xml:space="preserve"><value>O clã está oficialmente registrado.</value></data>
-  <data name="Clan.Registering" xml:space="preserve"><value>Em registro: faltam {0} dias e {1} horas para chegar a 6 membros.</value></data>
-  <data name="Clan.Requirements" xml:space="preserve"><value>Para ser registrado oficialmente, o clã precisa de {0} membros (contando o líder) em até {1} dias, senão é cancelado. Um clã registrado que cair abaixo de {0} membros tem {1} dias para recrutar de novo antes de ser dissolvido.</value></data>
-  <data name="Clan.Title" xml:space="preserve"><value>Mestre de Clã</value></data>
-  <data name="Clan.TypeName" xml:space="preserve"><value>Digite o nome do clã (2 a 16 letras, números, espaços, '-' ou '_') e tecle Enter.</value></data>
-  <data name="Clan.Yes" xml:space="preserve"><value>Sim</value></data>
-  <data name="Combat.Evade" xml:space="preserve"><value>Esquivou</value></data>
-  <data name="Combat.Miss" xml:space="preserve"><value>Errou</value></data>
-  <data name="Count.DoYouWant" xml:space="preserve"><value>Você quer</value></data>
-  <data name="Count.HowManyItems" xml:space="preserve"><value>Quantos itens</value></data>
-  <data name="Count.HowMuchGold" xml:space="preserve"><value>Quanto ouro</value></data>
-  <data name="Count.ToBuy" xml:space="preserve"><value>você quer comprar?</value></data>
-  <data name="Count.ToDrop" xml:space="preserve"><value>jogar fora?</value></data>
-  <data name="Count.ToSell" xml:space="preserve"><value>você quer vender?</value></data>
-  <data name="Count.ToStore" xml:space="preserve"><value>guardar?</value></data>
-  <data name="Count.ToTakeOut" xml:space="preserve"><value>retirar?</value></data>
-  <data name="Crystal.Dismiss" xml:space="preserve"><value>dispensar este mascote?</value></data>
-  <data name="Crystal.Title" xml:space="preserve"><value>Cristal de monstro</value></data>
-  <data name="Display.Keep" xml:space="preserve"><value>Manter estas configurações de tela?</value></data>
-  <data name="Display.KeepButton" xml:space="preserve"><value>Manter (Enter)</value></data>
-  <data name="Display.RevertButton" xml:space="preserve"><value>Reverter (Esc)</value></data>
-  <data name="Display.Reverting" xml:space="preserve"><value>Revertendo em {0} segundos</value></data>
-  <data name="Element.Bionic" xml:space="preserve"><value>orgânico</value></data>
-  <data name="Element.Earth" xml:space="preserve"><value>terra</value></data>
-  <data name="Element.Fire" xml:space="preserve"><value>fogo</value></data>
-  <data name="Element.Ice" xml:space="preserve"><value>gelo</value></data>
-  <data name="Element.Lighting" xml:space="preserve"><value>raio</value></data>
-  <data name="Element.Poison" xml:space="preserve"><value>veneno</value></data>
-  <data name="Element.Water" xml:space="preserve"><value>água</value></data>
-  <data name="Element.Wind" xml:space="preserve"><value>vento</value></data>
-  <data name="Friends.Friends" xml:space="preserve"><value>[Amigos] {0}/{1}</value></data>
-  <data name="Friends.Ignored" xml:space="preserve"><value>[Ignorados] {0}/{1}</value></data>
-  <data name="Friends.Recent" xml:space="preserve"><value>[Recentes]</value></data>
-  <data name="Game.ActionPending" xml:space="preserve"><value>Outra ação está pendente; tente de novo</value></data>
-  <data name="Game.AgedItemMatured" xml:space="preserve"><value>O item em aging amadureceu</value></data>
-  <data name="Game.AlreadyApplied" xml:space="preserve"><value>Já foi feito</value></data>
-  <data name="Game.AlreadyTalking" xml:space="preserve"><value>Já está falando com este NPC</value></data>
-  <data name="Game.BellatraBossDown" xml:space="preserve"><value>Um chefe caiu ({0} pontos).</value></data>
-  <data name="Game.BellatraCleared" xml:space="preserve"><value>Parabéns! A Bellatra terminou. Você ganhou {0} de ouro.</value></data>
-  <data name="Game.BellatraClosed" xml:space="preserve"><value>Você não pode entrar na Bellatra agora. Volte mais tarde.</value></data>
-  <data name="Game.BellatraEntered" xml:space="preserve"><value>Você já está nesta partida da Bellatra.</value></data>
-  <data name="Game.BellatraFreeze" xml:space="preserve"><value>{0} quebrou o Selo do Gelo: os monstros da sala estão congelados.</value></data>
-  <data name="Game.BellatraGuardian" xml:space="preserve"><value>{0} quebrou o Selo do Guardião: um Guardian Saint luta ao lado dele.</value></data>
-  <data name="Game.BellatraLevel" xml:space="preserve"><value>Você ainda não é forte o bastante para entrar na Bellatra (nível {0}). Treine mais e volte.</value></data>
-  <data name="Game.BellatraNoTickets" xml:space="preserve"><value>Os ingressos da Bellatra são vendidos ao amanhecer (horas {0} e {1} do jogo), antes de uma partida. Volte nesse horário.</value></data>
-  <data name="Game.BellatraOut" xml:space="preserve"><value>Sua equipe foi eliminada ({0}º lugar). Você ganhou {1} de ouro.</value></data>
-  <data name="Game.BellatraPoints" xml:space="preserve"><value>{0} quebrou o Selo dos Pontos: {1} pontos a mais.</value></data>
-  <data name="Game.BellatraQuake" xml:space="preserve"><value>{0} quebrou o Selo do Tremor: os monstros da sala tremem.</value></data>
-  <data name="Game.BellatraRabbit" xml:space="preserve"><value>{0} quebrou o Selo do Coelho: monstros viram Rabies.</value></data>
-  <data name="Game.BellatraSealIdle" xml:space="preserve"><value>Um selo só se quebra numa das salas da arena durante uma rodada.</value></data>
-  <data name="Game.BellatraStun" xml:space="preserve"><value>{0} quebrou o Selo do Atordoamento: os monstros da sala estão atordoados.</value></data>
-  <data name="Game.BellatraStygian" xml:space="preserve"><value>{0} quebrou o Selo Estígio: um Stygian Lord luta ao lado dele.</value></data>
-  <data name="Game.BellatraTeamFull" xml:space="preserve"><value>Todos os ingressos desta equipe estão esgotados.</value></data>
-  <data name="Game.BellatraTicket" xml:space="preserve"><value>Os ingressos da Bellatra estão à venda: {0} de ouro.</value></data>
-  <data name="Game.BossTime" xml:space="preserve"><value>Hora do chefe: XX:{0}</value></data>
-  <data name="Game.CannotDrop" xml:space="preserve"><value>Este item não pode ser jogado fora</value></data>
-  <data name="Game.CannotUseYet" xml:space="preserve"><value>O item ainda não pode ser usado</value></data>
-  <data name="Game.CastleTaken" xml:space="preserve"><value>O clã {0} conquistou o Bless Castle.</value></data>
-  <data name="Game.CharacterBusy" xml:space="preserve"><value>Um salvamento ou outra operação do personagem está pendente; tente de novo</value></data>
-  <data name="Game.CharacterUnchanged" xml:space="preserve"><value>O armazenamento recusou a operação; o personagem não mudou</value></data>
-  <data name="Game.ClanAlreadyInClan" xml:space="preserve"><value>Você já está em um clã.</value></data>
-  <data name="Game.ClanBelowSix" xml:space="preserve"><value>O clã tem menos de {1} membros. Recrute mais em até {0} dias ou ele será dissolvido.</value></data>
-  <data name="Game.ClanBusy" xml:space="preserve"><value>Feche a troca ou a sua loja pessoal primeiro.</value></data>
-  <data name="Game.ClanCapacityTooLow" xml:space="preserve"><value>Nesse nível o novo líder não conseguiria manter todos os membros.</value></data>
-  <data name="Game.ClanChiefCannotLeave" xml:space="preserve"><value>O líder não pode sair do clã: passe a liderança ou dissolva o clã.</value></data>
-  <data name="Game.ClanChiefChanged" xml:space="preserve"><value>A liderança do clã passou de {0} para {1}.</value></data>
-  <data name="Game.ClanChiefOnAccount" xml:space="preserve"><value>Você já tem um líder de clã nesta conta. Só pode haver um líder de clã por conta.</value></data>
-  <data name="Game.ClanDisbanded" xml:space="preserve"><value>O clã {0} foi dissolvido.</value></data>
-  <data name="Game.ClanExpelled" xml:space="preserve"><value>{0} foi expulso do clã.</value></data>
-  <data name="Game.ClanFounded" xml:space="preserve"><value>O clã [{0}] foi fundado. Recrute {1} membros (contando o líder) em até {2} dias para registrá-lo.</value></data>
-  <data name="Game.ClanFull" xml:space="preserve"><value>Não é possível recrutar mais membros.</value></data>
-  <data name="Game.ClanInviteRefused" xml:space="preserve"><value>{0} recusou entrar no clã.</value></data>
-  <data name="Game.ClanInviteSent" xml:space="preserve"><value>O convite do clã foi enviado para {0}.</value></data>
-  <data name="Game.ClanJoinCooldown" xml:space="preserve"><value>Um personagem não pode entrar em um clã por {0} dias depois que o clã dele foi dissolvido.</value></data>
-  <data name="Game.ClanJoined" xml:space="preserve"><value>{0} entrou no clã.</value></data>
-  <data name="Game.ClanLeft" xml:space="preserve"><value>{0} saiu do clã.</value></data>
-  <data name="Game.ClanLevelTooLow" xml:space="preserve"><value>É preciso ter nível {0} para fundar um clã.</value></data>
-  <data name="Game.ClanMarkChanged" xml:space="preserve"><value>O clã [{0}] tem uma nova marca.</value></data>
-  <data name="Game.ClanMarkUnavailable" xml:space="preserve"><value>Ainda não é possível enviar marcas de clã.</value></data>
-  <data name="Game.ClanNameInvalid" xml:space="preserve"><value>O nome do clã tem de {0} a {1} letras, números, espaços, '-' ou '_'.</value></data>
-  <data name="Game.ClanNameTaken" xml:space="preserve"><value>Esse nome de clã já existe. Escolha outro.</value></data>
-  <data name="Game.ClanNoInvitation" xml:space="preserve"><value>O convite do clã não é mais válido.</value></data>
-  <data name="Game.ClanNotChief" xml:space="preserve"><value>Só o líder do clã pode fazer isso.</value></data>
-  <data name="Game.ClanNotInClan" xml:space="preserve"><value>Você não está em um clã.</value></data>
-  <data name="Game.ClanNotMember" xml:space="preserve"><value>Esse personagem não é membro do clã.</value></data>
-  <data name="Game.ClanNotRecruiter" xml:space="preserve"><value>Só o líder ou o vice-líder do clã pode recrutar.</value></data>
-  <data name="Game.ClanNotRegistered" xml:space="preserve"><value>O clã precisa estar oficialmente registrado primeiro.</value></data>
-  <data name="Game.ClanNotVice" xml:space="preserve"><value>Esse membro não é o vice-líder.</value></data>
-  <data name="Game.ClanOnly" xml:space="preserve"><value>Só membros de um clã podem usar este item</value></data>
-  <data name="Game.ClanPetOwned" xml:space="preserve"><value>Você só pode invocar um de cada vez.</value></data>
-  <data name="Game.ClanPetsNearby" xml:space="preserve"><value>O seu clã já tem três deles aqui.</value></data>
-  <data name="Game.ClanRegistered" xml:space="preserve"><value>Parabéns! O clã [{0}] agora está oficialmente registrado.</value></data>
-  <data name="Game.ClanTargetInClan" xml:space="preserve"><value>Esse jogador já está em um clã.</value></data>
-  <data name="Game.ClanTargetLevelTooLow" xml:space="preserve"><value>O novo líder precisa ter o seu nível ou mais.</value></data>
-  <data name="Game.ClanTargetNotFound" xml:space="preserve"><value>Esse jogador não está disponível.</value></data>
-  <data name="Game.ClanUnavailable" xml:space="preserve"><value>O serviço de clãs está indisponível. Tente novamente mais tarde.</value></data>
-  <data name="Game.ClanViceAppointed" xml:space="preserve"><value>{0} foi nomeado vice-líder.</value></data>
-  <data name="Game.ClanViceDischarged" xml:space="preserve"><value>{0} deixou de ser vice-líder.</value></data>
-  <data name="Game.ClanViceExists" xml:space="preserve"><value>O clã já tem um vice-líder.</value></data>
-  <data name="Game.ClanYouWereExpelled" xml:space="preserve"><value>Você foi expulso do clã {0}.</value></data>
-  <data name="Game.CloseShopFirst" xml:space="preserve"><value>Feche sua loja pessoal primeiro</value></data>
-  <data name="Game.CloseTradeFirst" xml:space="preserve"><value>Feche a janela de troca primeiro</value></data>
-  <data name="Game.ConfirmAcceptQuest" xml:space="preserve"><value>Aceitar a quest</value></data>
-  <data name="Game.ConfirmBattleZone" xml:space="preserve"><value>ir para a zona de batalha?</value></data>
-  <data name="Game.ConfirmCarryOut" xml:space="preserve"><value>cumprir a quest?</value></data>
-  <data name="Game.ConfirmDoYouWanna" xml:space="preserve"><value>Você quer</value></data>
-  <data name="Game.ConfirmDoYouWantTo" xml:space="preserve"><value>Você quer</value></data>
-  <data name="Game.ConfirmExchangeItem" xml:space="preserve"><value>trocar pelo item?</value></data>
-  <data name="Game.ConfirmGetQuest" xml:space="preserve"><value>pegar a quest?</value></data>
-  <data name="Game.ConfirmProcessQuest" xml:space="preserve"><value>Seguir a quest,</value></data>
-  <data name="Game.ConfirmRankUp" xml:space="preserve"><value>subir de rank?</value></data>
-  <data name="Game.ConfirmRankUpFifth" xml:space="preserve"><value>Subir de rank,</value></data>
-  <data name="Game.ConfirmReceiveItem" xml:space="preserve"><value>receber o item?</value></data>
-  <data name="Game.ConfirmRedistribute" xml:space="preserve"><value>redistribuir?</value></data>
-  <data name="Game.ConfirmSearchQuest" xml:space="preserve"><value>procurar a quest?</value></data>
-  <data name="Game.ConfirmTheQuest" xml:space="preserve"><value>a quest?</value></data>
-  <data name="Game.ConfirmWantToAccept" xml:space="preserve"><value>deseja aceitar?</value></data>
-  <data name="Game.ConfirmWantToDo" xml:space="preserve"><value>quer fazer?</value></data>
-  <data name="Game.ConnectionError" xml:space="preserve"><value>Erro de conexão. Tente de novo.</value></data>
-  <data name="Game.ContactListFull" xml:space="preserve"><value>A lista está cheia</value></data>
-  <data name="Game.ContactListed" xml:space="preserve"><value>{0} já está na lista</value></data>
-  <data name="Game.ContactNotListed" xml:space="preserve"><value>{0} não está na lista</value></data>
-  <data name="Game.ContactRefused" xml:space="preserve"><value>O nome não pode ser listado</value></data>
-  <data name="Game.ContactsUnavailable" xml:space="preserve"><value>As listas não podem ser alteradas agora</value></data>
-  <data name="Game.CrystalRefused" xml:space="preserve"><value>Você não pode usar este cristal</value></data>
-  <data name="Game.DeadCannotUse" xml:space="preserve"><value>Não é possível usar itens enquanto está morto</value></data>
-  <data name="Game.DeathPenaltyReduced" xml:space="preserve"><value>Penalidade de EXP por morte reduzida em 1</value></data>
-  <data name="Game.DropOutOfReach" xml:space="preserve"><value>O item sumiu ou está fora de alcance</value></data>
-  <data name="Game.EliteQuestDone" xml:space="preserve"><value>{0} : concluída</value></data>
-  <data name="Game.EliteQuestExpired" xml:space="preserve"><value>O tempo limite da quest acabou.</value></data>
+晋级至高塔。</value></data>
+  <data name="Bellatra.AdvanceTwo" xml:space="preserve"><value>{0} 与 {1}
+晋级至高塔。</value></data>
+  <data name="Bellatra.Back" xml:space="preserve"><value>返回</value></data>
+  <data name="Bellatra.Chief" xml:space="preserve"><value>会长：{0}</value></data>
+  <data name="Bellatra.ChiefOnly" xml:space="preserve"><value>只有公会会长可以领取收益。</value></data>
+  <data name="Bellatra.ChiefRedeems" xml:space="preserve"><value>作为会长，你可以领取该收益。</value></data>
+  <data name="Bellatra.HowMuch" xml:space="preserve"><value>领取多少？</value></data>
+  <data name="Bellatra.Income" xml:space="preserve"><value>公会收益：{0} 金币</value></data>
+  <data name="Bellatra.MyScore" xml:space="preserve"><value>你的积分</value></data>
+  <data name="Bellatra.NoOperator" xml:space="preserve"><value>今天没有公会管理贝拉特拉。</value></data>
+  <data name="Bellatra.NoRanking" xml:space="preserve"><value>昨天没有公会参加贝拉特拉。</value></data>
+  <data name="Bellatra.Operator" xml:space="preserve"><value>管理公会：{0}</value></data>
+  <data name="Bellatra.Outcome.Cleared" xml:space="preserve"><value>恭喜！贝拉特拉已结束。</value></data>
+  <data name="Bellatra.Outcome.GoesOn" xml:space="preserve"><value>阶段完成！你的队伍晋级。</value></data>
+  <data name="Bellatra.Outcome.Out" xml:space="preserve"><value>你的队伍已被淘汰。</value></data>
+  <data name="Bellatra.Over" xml:space="preserve"><value>比赛结束</value></data>
+  <data name="Bellatra.RankLine" xml:space="preserve"><value>{0}. {1} - {2} 分</value></data>
+  <data name="Bellatra.Ranking" xml:space="preserve"><value>排名</value></data>
+  <data name="Bellatra.Redeem" xml:space="preserve"><value>领取</value></data>
+  <data name="Bellatra.Round" xml:space="preserve"><value>第 {0} 回合</value></data>
+  <data name="Bellatra.Seal.Freeze" xml:space="preserve"><value>冰冻封印</value></data>
+  <data name="Bellatra.Seal.Guardian" xml:space="preserve"><value>守护封印</value></data>
+  <data name="Bellatra.Seal.Points" xml:space="preserve"><value>积分 +{0}</value></data>
+  <data name="Bellatra.Seal.Quake" xml:space="preserve"><value>震动封印</value></data>
+  <data name="Bellatra.Seal.Rabbit" xml:space="preserve"><value>兔子封印</value></data>
+  <data name="Bellatra.Seal.Stun" xml:space="preserve"><value>眩晕封印</value></data>
+  <data name="Bellatra.Seal.Stygian" xml:space="preserve"><value>冥界封印</value></data>
+  <data name="Bellatra.Secretary" xml:space="preserve"><value>贝拉特拉秘书</value></data>
+  <data name="Bellatra.Status.Busy" xml:space="preserve"><value>你正在忙于其他事情。</value></data>
+  <data name="Bellatra.Status.NotChief" xml:space="preserve"><value>只有公会会长可以领取收益。</value></data>
+  <data name="Bellatra.Status.NotEnoughBalance" xml:space="preserve"><value>公会收益不足。</value></data>
+  <data name="Bellatra.Status.OutOfReach" xml:space="preserve"><value>你离秘书太远了。</value></data>
+  <data name="Bellatra.Status.TooMuchGold" xml:space="preserve"><value>你无法携带这么多金币。</value></data>
+  <data name="Bellatra.Status.Unavailable" xml:space="preserve"><value>贝拉特拉秘书暂时不可用。</value></data>
+  <data name="Bellatra.Tax" xml:space="preserve"><value>奖励税率：{0}</value></data>
+  <data name="Bellatra.Team" xml:space="preserve"><value>第 {0} 队</value></data>
+  <data name="Bellatra.Title" xml:space="preserve"><value>贝拉特拉</value></data>
+  <data name="Bellatra.ToRedeem" xml:space="preserve"><value>要领取的金币</value></data>
+  <data name="Bellatra.Waiting" xml:space="preserve"><value>等待回合开始</value></data>
+  <data name="Brood.Demon" xml:space="preserve"><value>恶魔</value></data>
+  <data name="Brood.Mechanic" xml:space="preserve"><value>机械</value></data>
+  <data name="Brood.Mutant" xml:space="preserve"><value>变异</value></data>
+  <data name="Brood.Normal" xml:space="preserve"><value>普通</value></data>
+  <data name="Brood.Undead" xml:space="preserve"><value>不死</value></data>
+  <data name="Brood.User" xml:space="preserve"><value>玩家</value></data>
+  <data name="Castle.AbsorbEffect" xml:space="preserve"><value>吸收 +{0}</value></data>
+  <data name="Castle.Back" xml:space="preserve"><value>返回</value></data>
+  <data name="Castle.ChiefOnly" xml:space="preserve"><value>只有公会会长可以更改城堡设置。</value></data>
+  <data name="Castle.Cost" xml:space="preserve"><value>费用：{0} 金币</value></data>
+  <data name="Castle.DamageEffect" xml:space="preserve"><value>伤害 +{0}%</value></data>
+  <data name="Castle.EvasionEffect" xml:space="preserve"><value>闪避 {0}% 攻击</value></data>
+  <data name="Castle.Fire" xml:space="preserve"><value>火焰</value></data>
+  <data name="Castle.HowMuch" xml:space="preserve"><value>多少金币</value></data>
+  <data name="Castle.Ice" xml:space="preserve"><value>寒冰</value></data>
+  <data name="Castle.Lightning" xml:space="preserve"><value>闪电</value></data>
+  <data name="Castle.Mercenaries" xml:space="preserve"><value>雇佣兵</value></data>
+  <data name="Castle.MercenariesLine" xml:space="preserve"><value>雇佣兵：{0}（每种最多 {1} 名）</value></data>
+  <data name="Castle.MercenaryA" xml:space="preserve"><value>里卡登民兵</value></data>
+  <data name="Castle.MercenaryB" xml:space="preserve"><value>里卡登卫兵</value></data>
+  <data name="Castle.MercenaryC" xml:space="preserve"><value>祝福皇家卫兵</value></data>
+  <data name="Castle.MercenaryLine" xml:space="preserve"><value>{0}：{1}/{2}（每名 {3}）</value></data>
+  <data name="Castle.NoSkill" xml:space="preserve"><value>无</value></data>
+  <data name="Castle.NoTower" xml:space="preserve"><value>无</value></data>
+  <data name="Castle.Reset" xml:space="preserve"><value>撤销</value></data>
+  <data name="Castle.Save" xml:space="preserve"><value>保存</value></data>
+  <data name="Castle.Skill" xml:space="preserve"><value>公会技能</value></data>
+  <data name="Castle.SkillLine" xml:space="preserve"><value>{0}：{1}</value></data>
+  <data name="Castle.SkillNow" xml:space="preserve"><value>当前公会技能：{0}</value></data>
+  <data name="Castle.SkillTomorrow" xml:space="preserve"><value>明日公会技能：{0}</value></data>
+  <data name="Castle.Status.Busy" xml:space="preserve"><value>请先完成当前操作。</value></data>
+  <data name="Castle.Status.DuringSiege" xml:space="preserve"><value>攻城战期间无法进行此操作。</value></data>
+  <data name="Castle.Status.InvalidSetup" xml:space="preserve"><value>无法进行此更改。</value></data>
+  <data name="Castle.Status.NotChief" xml:space="preserve"><value>只有公会会长可以这样做。</value></data>
+  <data name="Castle.Status.NotEnoughGold" xml:space="preserve"><value>你的金币不足。</value></data>
+  <data name="Castle.Status.NotEnoughTreasury" xml:space="preserve"><value>金库中的金币不足。</value></data>
+  <data name="Castle.Status.NotOwner" xml:space="preserve"><value>你的公会并未占领祝福城堡。</value></data>
+  <data name="Castle.Status.OutOfReach" xml:space="preserve"><value>你离管家太远了。</value></data>
+  <data name="Castle.Status.TooMuchGold" xml:space="preserve"><value>你无法携带这么多金币。</value></data>
+  <data name="Castle.Status.Unavailable" xml:space="preserve"><value>目前无法更改城堡设置，请稍后重试。</value></data>
+  <data name="Castle.Tax" xml:space="preserve"><value>税率</value></data>
+  <data name="Castle.TaxLine" xml:space="preserve"><value>税率：{0}（明日 {1}）</value></data>
+  <data name="Castle.ToWithdraw" xml:space="preserve"><value>要从金库取出吗？</value></data>
+  <data name="Castle.TowerInnerA" xml:space="preserve"><value>内庭 A</value></data>
+  <data name="Castle.TowerInnerB" xml:space="preserve"><value>内庭 B</value></data>
+  <data name="Castle.TowerInnerC" xml:space="preserve"><value>内庭 C</value></data>
+  <data name="Castle.TowerInnerD" xml:space="preserve"><value>内庭 D</value></data>
+  <data name="Castle.TowerLine" xml:space="preserve"><value>{0}：{1}  {2}</value></data>
+  <data name="Castle.TowerOuterA" xml:space="preserve"><value>外门 A</value></data>
+  <data name="Castle.TowerOuterB" xml:space="preserve"><value>外门 B</value></data>
+  <data name="Castle.Towers" xml:space="preserve"><value>水晶塔</value></data>
+  <data name="Castle.TowersLine" xml:space="preserve"><value>水晶塔：{0}/{1}</value></data>
+  <data name="Castle.Treasury" xml:space="preserve"><value>金库：{0} 金币</value></data>
+  <data name="Castle.Withdraw" xml:space="preserve"><value>取出</value></data>
+  <data name="CharSelect.ChooseClass" xml:space="preserve"><value>请选择职业。</value></data>
+  <data name="CharSelect.ChooseTribe" xml:space="preserve"><value>请选择种族。</value></data>
+  <data name="CharSelect.ClassModelsFailed" xml:space="preserve"><value>无法加载职业模型。</value></data>
+  <data name="CharSelect.CreateFailure.InvalidFace" xml:space="preserve"><value>无效的脸型。</value></data>
+  <data name="CharSelect.CreateFailure.NameLength" xml:space="preserve"><value>角色名必须为 3 到 16 个字符。</value></data>
+  <data name="CharSelect.CreateFailure.NameTaken" xml:space="preserve"><value>该角色名已被使用。</value></data>
+  <data name="CharSelect.CreateFailure.NoFreeSlot" xml:space="preserve"><value>没有空闲的角色栏位。</value></data>
+  <data name="CharSelect.CreateFailure.None" xml:space="preserve"><value>无法创建角色。</value></data>
+  <data name="CharSelect.CreateFailure.Rejected" xml:space="preserve"><value>创建角色被拒绝。</value></data>
+  <data name="CharSelect.CreateFailure.UnknownClass" xml:space="preserve"><value>未知职业。</value></data>
+  <data name="CharSelect.DeleteFailed" xml:space="preserve"><value>无法删除角色。</value></data>
+  <data name="CharSelect.EnterFailure.AlreadyActive" xml:space="preserve"><value>该角色已处于在线状态。</value></data>
+  <data name="CharSelect.EnterFailure.AlreadyEntering" xml:space="preserve"><value>当前会话正在进入或已在游戏中。</value></data>
+  <data name="CharSelect.EnterFailure.InvalidSavedClassOrField" xml:space="preserve"><value>存档角色的职业或地图无效。</value></data>
+  <data name="CharSelect.EnterFailure.InvalidSession" xml:space="preserve"><value>无效的会话。</value></data>
+  <data name="CharSelect.EnterFailure.None" xml:space="preserve"><value>无法进入游戏世界。</value></data>
+  <data name="CharSelect.EnterFailure.NotFound" xml:space="preserve"><value>未找到该角色。</value></data>
+  <data name="CharSelect.EnterFailure.Rejected" xml:space="preserve"><value>进入游戏世界被拒绝。</value></data>
+  <data name="CharSelect.EnterFailure.SessionClosed" xml:space="preserve"><value>进入游戏时会话已关闭。</value></data>
+  <data name="CharSelect.EnterFailure.UnsupportedSavedState" xml:space="preserve"><value>角色存档状态无效或不受支持；已保留原有存档。</value></data>
+  <data name="CharSelect.EnterName" xml:space="preserve"><value>请输入角色名。</value></data>
+  <data name="CharSelect.LoadFailed" xml:space="preserve"><value>无法加载角色列表。</value></data>
+  <data name="CharSelect.ModelsFailed" xml:space="preserve"><value>无法加载角色模型。</value></data>
+  <data name="CharSelect.Unreachable" xml:space="preserve"><value>无法连接服务器。</value></data>
+  <data name="Chat.Frozen" xml:space="preserve"><value>{0} : 我话太多，舌头都冻住了！哇 -_-;</value></data>
+  <data name="Clan.Appoint" xml:space="preserve"><value>任命副会长</value></data>
+  <data name="Clan.Back" xml:space="preserve"><value>返回</value></data>
+  <data name="Clan.BelowSix" xml:space="preserve"><value>成员少于 6 人：剩余 {0} 天 {1} 小时招募，否则公会将解散。</value></data>
+  <data name="Clan.Cancel" xml:space="preserve"><value>取消</value></data>
+  <data name="Clan.ChooseEntrust" xml:space="preserve"><value>选择新的公会会长（等级需等于或高于你）。需花费 300,000 金币，你将变为普通成员。</value></data>
+  <data name="Clan.ChooseExpel" xml:space="preserve"><value>选择要踢出的成员。</value></data>
+  <data name="Clan.ChooseVice" xml:space="preserve"><value>选择要任命为副会长的成员。</value></data>
+  <data name="Clan.Confirm" xml:space="preserve"><value>确认</value></data>
+  <data name="Clan.ConfirmAppoint" xml:space="preserve"><value>确定要任命 {0} 为副会长吗？</value></data>
+  <data name="Clan.ConfirmDisband" xml:space="preserve"><value>解散公会后，所有公会信息和成员都将丢失。确定要继续吗？</value></data>
+  <data name="Clan.ConfirmDischarge" xml:space="preserve"><value>确定要解除 {0} 的副会长职务吗？</value></data>
+  <data name="Clan.ConfirmEntrust" xml:space="preserve"><value>花费 300,000 金币将公会移交给 {0} 吗？你将变为普通成员。</value></data>
+  <data name="Clan.ConfirmExpel" xml:space="preserve"><value>确定要将 {0} 踢出公会吗？</value></data>
+  <data name="Clan.ConfirmLeave" xml:space="preserve"><value>确定要退出公会 {0} 吗？</value></data>
+  <data name="Clan.ConfirmMark" xml:space="preserve"><value>确定使用 {0} 作为公会徽章吗？预览效果如下：</value></data>
+  <data name="Clan.Cost" xml:space="preserve"><value>创建公会需要花费 {0} 金币且达到 {1} 级。</value></data>
+  <data name="Clan.Count" xml:space="preserve"><value>成员：{0}/{1}</value></data>
+  <data name="Clan.Disband" xml:space="preserve"><value>解散</value></data>
+  <data name="Clan.Discharge" xml:space="preserve"><value>解除副会长</value></data>
+  <data name="Clan.Entrust" xml:space="preserve"><value>移交公会</value></data>
+  <data name="Clan.Expel" xml:space="preserve"><value>踢出</value></data>
+  <data name="Clan.Found" xml:space="preserve"><value>创建公会</value></data>
+  <data name="Clan.Intro" xml:space="preserve"><value>世界各地志同道合的战士聚集在一起组建的团体称为公会。公会保护自己的成员。要创建公会，必须支付费用进行正式注册。你要创建公会吗？</value></data>
+  <data name="Clan.InviteLine" xml:space="preserve"><value>邀请你加入公会 {0}。</value></data>
+  <data name="Clan.Leave" xml:space="preserve"><value>退出公会</value></data>
+  <data name="Clan.Mark" xml:space="preserve"><value>公会徽章</value></data>
+  <data name="Clan.MarkFolder" xml:space="preserve"><value>请将图片（PNG、JPG 或 BMP）放入游戏目录旁的 ClanMarks 文件夹中并在下方选择。其中心区域将作为 {0}x{0} 徽章。</value></data>
+  <data name="Clan.MarkLoading" xml:space="preserve"><value>正在读取图片...</value></data>
+  <data name="Clan.MarkLooking" xml:space="preserve"><value>正在查找图片...</value></data>
+  <data name="Clan.MarkUnreadable" xml:space="preserve"><value>无法将 {0} 读取为图片。</value></data>
+  <data name="Clan.No" xml:space="preserve"><value>否</value></data>
+  <data name="Clan.NoMarkFiles" xml:space="preserve"><value>ClanMarks 文件夹中没有图片。</value></data>
+  <data name="Clan.RankChief" xml:space="preserve"><value>（会长）</value></data>
+  <data name="Clan.RankVice" xml:space="preserve"><value>（副会长）</value></data>
+  <data name="Clan.Registered" xml:space="preserve"><value>公会已正式注册。</value></data>
+  <data name="Clan.Registering" xml:space="preserve"><value>注册中：剩余 {0} 天 {1} 小时以满 6 名成员。</value></data>
+  <data name="Clan.Requirements" xml:space="preserve"><value>要正式注册，公会必须在 {1} 天内招募满 {0} 名成员（含会长），否则将被取消。已注册公会若少于 {0} 名成员，有 {1} 天时间重新招募，逾期将解散。</value></data>
+  <data name="Clan.Title" xml:space="preserve"><value>公会管理员</value></data>
+  <data name="Clan.TypeName" xml:space="preserve"><value>请输入公会名称（2 至 16 个字母、数字、空格、'-' 或 '_'），然后按 Enter。</value></data>
+  <data name="Clan.Yes" xml:space="preserve"><value>是</value></data>
+  <data name="Combat.Evade" xml:space="preserve"><value>闪避</value></data>
+  <data name="Combat.Miss" xml:space="preserve"><value>未命中</value></data>
+  <data name="Count.DoYouWant" xml:space="preserve"><value>你想要</value></data>
+  <data name="Count.HowManyItems" xml:space="preserve"><value>多少个物品</value></data>
+  <data name="Count.HowMuchGold" xml:space="preserve"><value>多少金币</value></data>
+  <data name="Count.ToBuy" xml:space="preserve"><value>要购买吗？</value></data>
+  <data name="Count.ToDrop" xml:space="preserve"><value>要丢弃吗？</value></data>
+  <data name="Count.ToSell" xml:space="preserve"><value>要出售吗？</value></data>
+  <data name="Count.ToStore" xml:space="preserve"><value>要存入吗？</value></data>
+  <data name="Count.ToTakeOut" xml:space="preserve"><value>要取出吗？</value></data>
+  <data name="Crystal.Dismiss" xml:space="preserve"><value>确定解散这只宠物吗？</value></data>
+  <data name="Crystal.Title" xml:space="preserve"><value>怪物水晶</value></data>
+  <data name="Display.Keep" xml:space="preserve"><value>保留当前显示设置吗？</value></data>
+  <data name="Display.KeepButton" xml:space="preserve"><value>保留 (Enter)</value></data>
+  <data name="Display.RevertButton" xml:space="preserve"><value>还原 (Esc)</value></data>
+  <data name="Display.Reverting" xml:space="preserve"><value>{0} 秒后自动还原</value></data>
+  <data name="Element.Bionic" xml:space="preserve"><value>生物</value></data>
+  <data name="Element.Earth" xml:space="preserve"><value>土</value></data>
+  <data name="Element.Fire" xml:space="preserve"><value>火</value></data>
+  <data name="Element.Ice" xml:space="preserve"><value>冰</value></data>
+  <data name="Element.Lighting" xml:space="preserve"><value>雷</value></data>
+  <data name="Element.Poison" xml:space="preserve"><value>毒</value></data>
+  <data name="Element.Water" xml:space="preserve"><value>水</value></data>
+  <data name="Element.Wind" xml:space="preserve"><value>风</value></data>
+  <data name="Friends.Friends" xml:space="preserve"><value>[好友] {0}/{1}</value></data>
+  <data name="Friends.Ignored" xml:space="preserve"><value>[屏蔽] {0}/{1}</value></data>
+  <data name="Friends.Recent" xml:space="preserve"><value>[最近]</value></data>
+  <data name="Game.ActionPending" xml:space="preserve"><value>另一项操作正在进行中，请重试</value></data>
+  <data name="Game.AgedItemMatured" xml:space="preserve"><value>强化物品已成熟</value></data>
+  <data name="Game.AlreadyApplied" xml:space="preserve"><value>已完成</value></data>
+  <data name="Game.AlreadyTalking" xml:space="preserve"><value>正在与该 NPC 对话</value></data>
+  <data name="Game.BellatraBossDown" xml:space="preserve"><value>首领倒下了（{0} 分）。</value></data>
+  <data name="Game.BellatraCleared" xml:space="preserve"><value>恭喜！贝拉特拉已结束。你获得了 {0} 金币。</value></data>
+  <data name="Game.BellatraClosed" xml:space="preserve"><value>目前无法进入贝拉特拉，请稍后再来。</value></data>
+  <data name="Game.BellatraEntered" xml:space="preserve"><value>你已经在这场贝拉特拉比赛中了。</value></data>
+  <data name="Game.BellatraFreeze" xml:space="preserve"><value>{0} 打破了冰冻封印：房间内的怪物被冻结了。</value></data>
+  <data name="Game.BellatraGuardian" xml:space="preserve"><value>{0} 打破了守护封印：守护圣灵为其而战。</value></data>
+  <data name="Game.BellatraLevel" xml:space="preserve"><value>你的实力尚不足以进入贝拉特拉（需要 {0} 级）。多加修炼后再来吧。</value></data>
+  <data name="Game.BellatraNoTickets" xml:space="preserve"><value>贝拉特拉门票在比赛前的黎明时段（游戏时间 {0} 点与 {1} 点）出售，请届时再来。</value></data>
+  <data name="Game.BellatraOut" xml:space="preserve"><value>你的队伍已被淘汰（第 {0} 名）。你获得了 {1} 金币。</value></data>
+  <data name="Game.BellatraPoints" xml:space="preserve"><value>{0} 打破了积分封印：额外获得 {1} 分。</value></data>
+  <data name="Game.BellatraQuake" xml:space="preserve"><value>{0} 打破了震动封印：房间内的怪物陷入震颤。</value></data>
+  <data name="Game.BellatraRabbit" xml:space="preserve"><value>{0} 打破了兔子封印：怪物变成了狂兔。</value></data>
+  <data name="Game.BellatraSealIdle" xml:space="preserve"><value>封印只有在回合进行中、处于竞技场房间内时才能打破。</value></data>
+  <data name="Game.BellatraStun" xml:space="preserve"><value>{0} 打破了眩晕封印：房间内的怪物被眩晕了。</value></data>
+  <data name="Game.BellatraStygian" xml:space="preserve"><value>{0} 打破了冥界封印：冥界领主为其而战。</value></data>
+  <data name="Game.BellatraTeamFull" xml:space="preserve"><value>该队伍的门票已全部售罄。</value></data>
+  <data name="Game.BellatraTicket" xml:space="preserve"><value>贝拉特拉门票正在出售：{0} 金币。</value></data>
+  <data name="Game.BossTime" xml:space="preserve"><value>首领刷新时间：XX:{0}</value></data>
+  <data name="Game.CannotDrop" xml:space="preserve"><value>此物品无法丢弃</value></data>
+  <data name="Game.CannotUseYet" xml:space="preserve"><value>此物品暂不可用</value></data>
+  <data name="Game.CastleTaken" xml:space="preserve"><value>公会 {0} 占领了祝福城堡。</value></data>
+  <data name="Game.CharacterBusy" xml:space="preserve"><value>正在保存或执行其他角色操作，请重试</value></data>
+  <data name="Game.CharacterUnchanged" xml:space="preserve"><value>存储拒绝了该操作；角色未作更改</value></data>
+  <data name="Game.ClanAlreadyInClan" xml:space="preserve"><value>你已经在一个公会中了。</value></data>
+  <data name="Game.ClanBelowSix" xml:space="preserve"><value>公会成员少于 {1} 人。请在 {0} 天内招募更多成员，否则公会将解散。</value></data>
+  <data name="Game.ClanBusy" xml:space="preserve"><value>请先关闭交易窗口或个人商店。</value></data>
+  <data name="Game.ClanCapacityTooLow" xml:space="preserve"><value>在该等级下，新会长无法容纳所有现有成员。</value></data>
+  <data name="Game.ClanChiefCannotLeave" xml:space="preserve"><value>会长无法直接退出：请先移交公会或解散公会。</value></data>
+  <data name="Game.ClanChiefChanged" xml:space="preserve"><value>公会会长已从 {0} 变更为 {1}。</value></data>
+  <data name="Game.ClanChiefOnAccount" xml:space="preserve"><value>此账号下已有一名公会会长，每个账号只能有一名会长。</value></data>
+  <data name="Game.ClanDisbanded" xml:space="preserve"><value>公会 {0} 已解散。</value></data>
+  <data name="Game.ClanExpelled" xml:space="preserve"><value>{0} 已被踢出公会。</value></data>
+  <data name="Game.ClanFounded" xml:space="preserve"><value>公会 [{0}] 已创立。请在 {2} 天内招募满 {1} 名成员（含会长）以完成注册。</value></data>
+  <data name="Game.ClanFull" xml:space="preserve"><value>无法再招募更多成员。</value></data>
+  <data name="Game.ClanInviteRefused" xml:space="preserve"><value>{0} 拒绝加入公会。</value></data>
+  <data name="Game.ClanInviteSent" xml:space="preserve"><value>已向 {0} 发送公会邀请。</value></data>
+  <data name="Game.ClanJoinCooldown" xml:space="preserve"><value>公会解散后，角色在 {0} 天内无法加入其他公会。</value></data>
+  <data name="Game.ClanJoined" xml:space="preserve"><value>{0} 加入了公会。</value></data>
+  <data name="Game.ClanLeft" xml:space="preserve"><value>{0} 退出了公会。</value></data>
+  <data name="Game.ClanLevelTooLow" xml:space="preserve"><value>你必须达到 {0} 级才能创建公会。</value></data>
+  <data name="Game.ClanMarkChanged" xml:space="preserve"><value>公会 [{0}] 更换了新徽章。</value></data>
+  <data name="Game.ClanMarkUnavailable" xml:space="preserve"><value>目前暂不支持上传公会徽章。</value></data>
+  <data name="Game.ClanNameInvalid" xml:space="preserve"><value>公会名称需为 {0} 到 {1} 个字母、数字、空格、'-' 或 '_'。</value></data>
+  <data name="Game.ClanNameTaken" xml:space="preserve"><value>该公会名称已存在，请换一个。</value></data>
+  <data name="Game.ClanNoInvitation" xml:space="preserve"><value>该公会邀请已失效。</value></data>
+  <data name="Game.ClanNotChief" xml:space="preserve"><value>只有公会会长可以这样做。</value></data>
+  <data name="Game.ClanNotInClan" xml:space="preserve"><value>你当前不在任何公会中。</value></data>
+  <data name="Game.ClanNotMember" xml:space="preserve"><value>该角色不是公会成员。</value></data>
+  <data name="Game.ClanNotRecruiter" xml:space="preserve"><value>只有会长或副会长可以招募成员。</value></data>
+  <data name="Game.ClanNotRegistered" xml:space="preserve"><value>公会必须先完成正式注册。</value></data>
+  <data name="Game.ClanNotVice" xml:space="preserve"><value>该成员不是副会长。</value></data>
+  <data name="Game.ClanOnly" xml:space="preserve"><value>只有公会成员可以使用此物品</value></data>
+  <data name="Game.ClanPetOwned" xml:space="preserve"><value>同一时间只能召唤一个。</value></data>
+  <data name="Game.ClanPetsNearby" xml:space="preserve"><value>你的公会在附近已有三个了。</value></data>
+  <data name="Game.ClanRegistered" xml:space="preserve"><value>恭喜！公会 [{0}] 已正式注册。</value></data>
+  <data name="Game.ClanTargetInClan" xml:space="preserve"><value>该玩家已经在公会中了。</value></data>
+  <data name="Game.ClanTargetLevelTooLow" xml:space="preserve"><value>新会长的等级必须不低于你。</value></data>
+  <data name="Game.ClanTargetNotFound" xml:space="preserve"><value>该玩家不可用。</value></data>
+  <data name="Game.ClanUnavailable" xml:space="preserve"><value>公会服务暂时不可用，请稍后重试。</value></data>
+  <data name="Game.ClanViceAppointed" xml:space="preserve"><value>{0} 已被任命为副会长。</value></data>
+  <data name="Game.ClanViceDischarged" xml:space="preserve"><value>{0} 已被解除副会长职务。</value></data>
+  <data name="Game.ClanViceExists" xml:space="preserve"><value>公会已有一名副会长。</value></data>
+  <data name="Game.ClanYouWereExpelled" xml:space="preserve"><value>你已被踢出公会 {0}。</value></data>
+  <data name="Game.CloseShopFirst" xml:space="preserve"><value>请先关闭个人商店</value></data>
+  <data name="Game.CloseTradeFirst" xml:space="preserve"><value>请先关闭交易窗口</value></data>
+  <data name="Game.ConfirmAcceptQuest" xml:space="preserve"><value>接受任务</value></data>
+  <data name="Game.ConfirmBattleZone" xml:space="preserve"><value>前往战斗区吗？</value></data>
+  <data name="Game.ConfirmCarryOut" xml:space="preserve"><value>执行此任务吗？</value></data>
+  <data name="Game.ConfirmDoYouWanna" xml:space="preserve"><value>你想要</value></data>
+  <data name="Game.ConfirmDoYouWantTo" xml:space="preserve"><value>你确定要</value></data>
+  <data name="Game.ConfirmExchangeItem" xml:space="preserve"><value>兑换此物品吗？</value></data>
+  <data name="Game.ConfirmGetQuest" xml:space="preserve"><value>领取任务吗？</value></data>
+  <data name="Game.ConfirmProcessQuest" xml:space="preserve"><value>继续任务</value></data>
+  <data name="Game.ConfirmRankUp" xml:space="preserve"><value>进行转职吗？</value></data>
+  <data name="Game.ConfirmRankUpFifth" xml:space="preserve"><value>转职</value></data>
+  <data name="Game.ConfirmReceiveItem" xml:space="preserve"><value>领取此物品吗？</value></data>
+  <data name="Game.ConfirmRedistribute" xml:space="preserve"><value>重新分配属性点吗？</value></data>
+  <data name="Game.ConfirmSearchQuest" xml:space="preserve"><value>查找任务吗？</value></data>
+  <data name="Game.ConfirmTheQuest" xml:space="preserve"><value>此任务吗？</value></data>
+  <data name="Game.ConfirmWantToAccept" xml:space="preserve"><value>确定接受吗？</value></data>
+  <data name="Game.ConfirmWantToDo" xml:space="preserve"><value>确定要做吗？</value></data>
+  <data name="Game.ConnectionError" xml:space="preserve"><value>连接错误，请重试。</value></data>
+  <data name="Game.ContactListFull" xml:space="preserve"><value>列表已满</value></data>
+  <data name="Game.ContactListed" xml:space="preserve"><value>{0} 已在列表中</value></data>
+  <data name="Game.ContactNotListed" xml:space="preserve"><value>{0} 不在列表中</value></data>
+  <data name="Game.ContactRefused" xml:space="preserve"><value>无法将该名称加入列表</value></data>
+  <data name="Game.ContactsUnavailable" xml:space="preserve"><value>目前无法更改列表</value></data>
+  <data name="Game.CrystalRefused" xml:space="preserve"><value>无法使用此水晶</value></data>
+  <data name="Game.DeadCannotUse" xml:space="preserve"><value>死亡状态下无法使用物品</value></data>
+  <data name="Game.DeathPenaltyReduced" xml:space="preserve"><value>死亡惩罚经验减少 1%</value></data>
+  <data name="Game.DropOutOfReach" xml:space="preserve"><value>物品已消失或超出拾取范围</value></data>
+  <data name="Game.EliteQuestDone" xml:space="preserve"><value>{0} : 完成</value></data>
+  <data name="Game.EliteQuestExpired" xml:space="preserve"><value>任务时间已到。</value></data>
   <data name="Game.EliteQuestProgress" xml:space="preserve"><value>{0} : {1}/{2}</value></data>
-  <data name="Game.EliteSkillPointsGained" xml:space="preserve"><value>Pontos de skill de elite aumentaram em +{0}.</value></data>
-  <data name="Game.EnterWorldFirst" xml:space="preserve"><value>Entre no mundo primeiro</value></data>
-  <data name="Game.FemaleCannotUse" xml:space="preserve"><value>A personagem feminina não pode usar</value></data>
-  <data name="Game.FountainPotion" xml:space="preserve"><value>&gt; {0} recebeu uma Poção de Mana Mística da Fonte das Almas [Restam: {1}]</value></data>
-  <data name="Game.FuryLost" xml:space="preserve"><value>Derrota no confronto com Fury.</value></data>
-  <data name="Game.FuryTitle" xml:space="preserve"><value>O fantasma de Fury</value></data>
-  <data name="Game.FuryWon" xml:space="preserve"><value>Vitória no confronto com Fury.</value></data>
-  <data name="Game.GateNotAtStone" xml:space="preserve"><value>Fique sobre o portal primeiro</value></data>
-  <data name="Game.GateNotReached" xml:space="preserve"><value>Sua asa não alcança este portal</value></data>
-  <data name="Game.GateRefused" xml:space="preserve"><value>O portal recusou</value></data>
-  <data name="Game.GoldLimit" xml:space="preserve"><value>Excede a quantidade máxima de ouro que você pode carregar</value></data>
-  <data name="Game.GravityStoneUsed" xml:space="preserve"><value>Você usou uma Gravity Stone</value></data>
-  <data name="Game.HestianLost" xml:space="preserve"><value>Você perdeu para Hestian.</value></data>
-  <data name="Game.HestianWon" xml:space="preserve"><value>Você venceu Hestian.</value></data>
-  <data name="Game.InvalidQuestRequest" xml:space="preserve"><value>Pedido de quest inválido</value></data>
-  <data name="Game.InventoryChanged" xml:space="preserve"><value>O inventário mudou; tente de novo</value></data>
-  <data name="Game.ItemAlreadyRunning" xml:space="preserve"><value>Este item já está em uso</value></data>
-  <data name="Game.ItemInTrade" xml:space="preserve"><value>O item está na janela de troca</value></data>
-  <data name="Game.ItemNamedUsed" xml:space="preserve"><value>{0} usado</value></data>
-  <data name="Game.ItemNotHere" xml:space="preserve"><value>Este item não pode ser usado aqui</value></data>
-  <data name="Game.ItemNotUsable" xml:space="preserve"><value>Este item não pode ser usado</value></data>
-  <data name="Game.ItemNotUsed" xml:space="preserve"><value>Não foi possível usar o item</value></data>
-  <data name="Game.ItemReceived" xml:space="preserve"><value>Você recebeu {0}</value></data>
-  <data name="Game.ItemUsed" xml:space="preserve"><value>Item usado</value></data>
-  <data name="Game.ItemsReceived" xml:space="preserve"><value>Você recebeu {0} x{1}</value></data>
-  <data name="Game.LevelTooLow" xml:space="preserve"><value>Seu nível é baixo demais</value></data>
-  <data name="Game.LifeFifteen" xml:space="preserve"><value>HP aumentado em +15</value></data>
-  <data name="Game.LuckyBagHeld" xml:space="preserve"><value>A lucky bag continha {0}</value></data>
-  <data name="Game.MaleCannotUse" xml:space="preserve"><value>O personagem masculino não pode usar</value></data>
-  <data name="Game.MercenaryLimit" xml:space="preserve"><value>Você excedeu o limite de invocações</value></data>
-  <data name="Game.MissionTimedOut" xml:space="preserve"><value>A missão falhou por tempo esgotado.</value></data>
+  <data name="Game.EliteSkillPointsGained" xml:space="preserve"><value>精英技能点 +{0}。</value></data>
+  <data name="Game.EnterWorldFirst" xml:space="preserve"><value>请先进入游戏世界</value></data>
+  <data name="Game.FemaleCannotUse" xml:space="preserve"><value>女性角色无法使用</value></data>
+  <data name="Game.FountainPotion" xml:space="preserve"><value>&gt; {0} 从灵魂之泉取走了一瓶神秘魔力药水 [剩余：{1}]</value></data>
+  <data name="Game.FuryLost" xml:space="preserve"><value>在与弗瑞的对决中落败。</value></data>
+  <data name="Game.FuryTitle" xml:space="preserve"><value>弗瑞的幻影</value></data>
+  <data name="Game.FuryWon" xml:space="preserve"><value>在与弗瑞的对决中获胜。</value></data>
+  <data name="Game.GateNotAtStone" xml:space="preserve"><value>请先站在传送石上</value></data>
+  <data name="Game.GateNotReached" xml:space="preserve"><value>你的传送翼无法到达此传送门</value></data>
+  <data name="Game.GateRefused" xml:space="preserve"><value>传送门拒绝了请求</value></data>
+  <data name="Game.GoldLimit" xml:space="preserve"><value>超过持有金币上限</value></data>
+  <data name="Game.GravityStoneUsed" xml:space="preserve"><value>你使用了重力石</value></data>
+  <data name="Game.HestianLost" xml:space="preserve"><value>你输给了赫斯提安。</value></data>
+  <data name="Game.HestianWon" xml:space="preserve"><value>你战胜了赫斯提安。</value></data>
+  <data name="Game.InvalidQuestRequest" xml:space="preserve"><value>无效的任务请求</value></data>
+  <data name="Game.InventoryChanged" xml:space="preserve"><value>背包状态已变化，请重试</value></data>
+  <data name="Game.ItemAlreadyRunning" xml:space="preserve"><value>此物品正在生效中</value></data>
+  <data name="Game.ItemInTrade" xml:space="preserve"><value>该物品正在交易窗口中</value></data>
+  <data name="Game.ItemNamedUsed" xml:space="preserve"><value>已使用 {0}</value></data>
+  <data name="Game.ItemNotHere" xml:space="preserve"><value>此物品无法在此处使用</value></data>
+  <data name="Game.ItemNotUsable" xml:space="preserve"><value>此物品无法使用</value></data>
+  <data name="Game.ItemNotUsed" xml:space="preserve"><value>无法使用该物品</value></data>
+  <data name="Game.ItemReceived" xml:space="preserve"><value>你获得了 {0}</value></data>
+  <data name="Game.ItemUsed" xml:space="preserve"><value>已使用物品</value></data>
+  <data name="Game.ItemsReceived" xml:space="preserve"><value>你获得了 {0} x{1}</value></data>
+  <data name="Game.LevelTooLow" xml:space="preserve"><value>你的等级过低</value></data>
+  <data name="Game.LifeFifteen" xml:space="preserve"><value>生命值上限 +15</value></data>
+  <data name="Game.LuckyBagHeld" xml:space="preserve"><value>幸运袋里有 {0}</value></data>
+  <data name="Game.MaleCannotUse" xml:space="preserve"><value>男性角色无法使用</value></data>
+  <data name="Game.MercenaryLimit" xml:space="preserve"><value>已超过召唤数量上限</value></data>
+  <data name="Game.MissionTimedOut" xml:space="preserve"><value>任务超时失败。</value></data>
   <data name="Game.Name" xml:space="preserve"><value>{0}</value></data>
-  <data name="Game.NoClassChange" xml:space="preserve"><value>O mestre não tem mudança de classe para você agora</value></data>
-  <data name="Game.NoQuestWeapon" xml:space="preserve"><value>O mestre não pode forjar uma arma de quest para esta classe</value></data>
-  <data name="Game.NoRoomOnGround" xml:space="preserve"><value>Não há espaço no chão</value></data>
-  <data name="Game.NoSession" xml:space="preserve"><value>Sessão inválida</value></data>
-  <data name="Game.NoShopHere" xml:space="preserve"><value>Não há loja aberta aqui</value></data>
-  <data name="Game.NoSkillRedistribution" xml:space="preserve"><value>Nenhuma redistribuição de habilidades é oferecida</value></data>
-  <data name="Game.NoSpace" xml:space="preserve"><value>Não há espaço suficiente no inventário</value></data>
-  <data name="Game.NotEnoughGold" xml:space="preserve"><value>Ouro insuficiente</value></data>
-  <data name="Game.NotPlaying" xml:space="preserve"><value>O personagem não está jogando</value></data>
-  <data name="Game.NothingToChange" xml:space="preserve"><value>Não há nada para este item mudar</value></data>
-  <data name="Game.NpcNoSuchService" xml:space="preserve"><value>Este NPC não oferece isso</value></data>
-  <data name="Game.NpcOutOfReach" xml:space="preserve"><value>Aproxime-se deste NPC, vivo</value></data>
-  <data name="Game.NpcRefused" xml:space="preserve"><value>O NPC recusou</value></data>
-  <data name="Game.OperationConflict" xml:space="preserve"><value>Conflito de identidade da operação</value></data>
-  <data name="Game.OtherTownMaster" xml:space="preserve"><value>Este mestre treina as classes de outra cidade</value></data>
-  <data name="Game.OverWeight" xml:space="preserve"><value>Você excedeu o limite de peso do inventário</value></data>
-  <data name="Game.PartyAlreadyMember" xml:space="preserve"><value>{0} já é membro do grupo</value></data>
-  <data name="Game.PartyCannotEnter" xml:space="preserve"><value>Não foi possível entrar no grupo</value></data>
-  <data name="Game.PartyDelegated" xml:space="preserve"><value>{0} é o novo líder do grupo</value></data>
-  <data name="Game.PartyDisbanded" xml:space="preserve"><value>O grupo foi desfeito</value></data>
-  <data name="Game.PartyEntered" xml:space="preserve"><value>{0} entrou no grupo</value></data>
-  <data name="Game.PartyExpelled" xml:space="preserve"><value>{0} foi expulso do grupo</value></data>
-  <data name="Game.PartyInOther" xml:space="preserve"><value>{0} já é membro de outro grupo</value></data>
-  <data name="Game.PartyLeaderNow" xml:space="preserve"><value>o líder do grupo agora é {0}</value></data>
-  <data name="Game.PartyLeft" xml:space="preserve"><value>{0} saiu do grupo</value></data>
-  <data name="Game.PartyLevelGap" xml:space="preserve"><value>A diferença de nível é grande demais</value></data>
-  <data name="Game.PartyRecommended" xml:space="preserve"><value>O líder do grupo {0} recomendou {1} para entrar no grupo</value></data>
-  <data name="Game.PartyRecommends" xml:space="preserve"><value>recomenda {0}</value></data>
-  <data name="Game.PartyReleased" xml:space="preserve"><value>o grupo foi desfeito</value></data>
-  <data name="Game.PartyRequest" xml:space="preserve"><value>enviou um pedido de grupo</value></data>
-  <data name="Game.PartyRequested" xml:space="preserve"><value>pedido de grupo enviado para {0}</value></data>
-  <data name="Game.PartyYouLeft" xml:space="preserve"><value>Você saiu do grupo</value></data>
-  <data name="Game.PersonalShopRefused" xml:space="preserve"><value>A loja pessoal recusou</value></data>
-  <data name="Game.PickupNoRoom" xml:space="preserve"><value>Inventário cheio ou limite de ouro atingido</value></data>
-  <data name="Game.PlayerNotFound" xml:space="preserve"><value>{0} está offline ou não foi encontrado</value></data>
-  <data name="Game.PlayerOnline" xml:space="preserve"><value>{0} está online</value></data>
-  <data name="Game.PotionNotNow" xml:space="preserve"><value>Você não pode usar outra poção agora</value></data>
-  <data name="Game.PotionNotStored" xml:space="preserve"><value>Poções não podem ser guardadas</value></data>
-  <data name="Game.ProgressionRefused" xml:space="preserve"><value>Requisitos não atendidos ou o personagem mudou; tente de novo</value></data>
-  <data name="Game.QuestHunt" xml:space="preserve"><value>&lt;Quest&gt; Cace {0} {1}</value></data>
-  <data name="Game.QuestHuntFinished" xml:space="preserve"><value>&lt;Quest&gt;  Caça de {0} {1} concluída</value></data>
-  <data name="Game.QuestInProgress" xml:space="preserve"><value>Você já tem uma quest em andamento</value></data>
-  <data name="Game.QuestItemFrom" xml:space="preserve"><value>&lt;Quest&gt; Pegue o item de {0}</value></data>
-  <data name="Game.QuestItemGone" xml:space="preserve"><value>O item da quest {0} sumiu</value></data>
-  <data name="Game.QuestItemLevelUp" xml:space="preserve"><value>O item da quest subiu de nível</value></data>
-  <data name="Game.QuestItemSlowed" xml:space="preserve"><value>A velocidade de ataque do item da quest diminuiu</value></data>
-  <data name="Game.QuestKillCount" xml:space="preserve"><value>Quest&gt; {0}: faltam {1} monstros</value></data>
-  <data name="Game.QuestMovedOn" xml:space="preserve"><value>A quest avançou; fale com o NPC de novo</value></data>
+  <data name="Game.NoClassChange" xml:space="preserve"><value>导师目前没有适合你的转职</value></data>
+  <data name="Game.NoQuestWeapon" xml:space="preserve"><value>导师无法为该职业锻造任务武器</value></data>
+  <data name="Game.NoRoomOnGround" xml:space="preserve"><value>地面上没有足够空间</value></data>
+  <data name="Game.NoSession" xml:space="preserve"><value>无效的会话</value></data>
+  <data name="Game.NoShopHere" xml:space="preserve"><value>此处没有开放的商店</value></data>
+  <data name="Game.NoSkillRedistribution" xml:space="preserve"><value>当前不提供技能点重置</value></data>
+  <data name="Game.NoSpace" xml:space="preserve"><value>背包空间不足</value></data>
+  <data name="Game.NotEnoughGold" xml:space="preserve"><value>金币不足</value></data>
+  <data name="Game.NotPlaying" xml:space="preserve"><value>角色当前不在游戏中</value></data>
+  <data name="Game.NothingToChange" xml:space="preserve"><value>此物品没有可更改的内容</value></data>
+  <data name="Game.NpcNoSuchService" xml:space="preserve"><value>该 NPC 不提供此服务</value></data>
+  <data name="Game.NpcOutOfReach" xml:space="preserve"><value>请在存活状态下靠近该 NPC</value></data>
+  <data name="Game.NpcRefused" xml:space="preserve"><value>NPC 拒绝了请求</value></data>
+  <data name="Game.OperationConflict" xml:space="preserve"><value>操作标识冲突</value></data>
+  <data name="Game.OtherTownMaster" xml:space="preserve"><value>该导师负责训练其他城镇的职业</value></data>
+  <data name="Game.OverWeight" xml:space="preserve"><value>已超过背包负重上限</value></data>
+  <data name="Game.PartyAlreadyMember" xml:space="preserve"><value>{0} 已经是队伍成员了</value></data>
+  <data name="Game.PartyCannotEnter" xml:space="preserve"><value>无法加入队伍</value></data>
+  <data name="Game.PartyDelegated" xml:space="preserve"><value>{0} 已被委任为新队长</value></data>
+  <data name="Game.PartyDisbanded" xml:space="preserve"><value>队伍已解散</value></data>
+  <data name="Game.PartyEntered" xml:space="preserve"><value>{0} 加入了队伍</value></data>
+  <data name="Game.PartyExpelled" xml:space="preserve"><value>{0} 已被踢出队伍</value></data>
+  <data name="Game.PartyInOther" xml:space="preserve"><value>{0} 已经是其他队伍的成员</value></data>
+  <data name="Game.PartyLeaderNow" xml:space="preserve"><value>当前队长为 {0}</value></data>
+  <data name="Game.PartyLeft" xml:space="preserve"><value>{0} 离开了队伍</value></data>
+  <data name="Game.PartyLevelGap" xml:space="preserve"><value>等级差距过大</value></data>
+  <data name="Game.PartyRecommended" xml:space="preserve"><value>队长 {0} 推荐 {1} 加入队伍</value></data>
+  <data name="Game.PartyRecommends" xml:space="preserve"><value>推荐 {0}</value></data>
+  <data name="Game.PartyReleased" xml:space="preserve"><value>队伍已解散</value></data>
+  <data name="Game.PartyRequest" xml:space="preserve"><value>发来了组队请求</value></data>
+  <data name="Game.PartyRequested" xml:space="preserve"><value>已向 {0} 发送组队请求</value></data>
+  <data name="Game.PartyYouLeft" xml:space="preserve"><value>你已离开队伍</value></data>
+  <data name="Game.PersonalShopRefused" xml:space="preserve"><value>个人商店拒绝了请求</value></data>
+  <data name="Game.PickupNoRoom" xml:space="preserve"><value>背包已满或金币已达上限</value></data>
+  <data name="Game.PlayerNotFound" xml:space="preserve"><value>{0} 当前不在线或无法找到</value></data>
+  <data name="Game.PlayerOnline" xml:space="preserve"><value>{0} 当前在线</value></data>
+  <data name="Game.PotionNotNow" xml:space="preserve"><value>你现在无法再使用药水</value></data>
+  <data name="Game.PotionNotStored" xml:space="preserve"><value>药水无法存入仓库</value></data>
+  <data name="Game.ProgressionRefused" xml:space="preserve"><value>未满足条件或角色状态已变更，请重试</value></data>
+  <data name="Game.QuestHunt" xml:space="preserve"><value>&lt;任务&gt; 狩猎 {0}：{1}</value></data>
+  <data name="Game.QuestHuntFinished" xml:space="preserve"><value>&lt;任务&gt; 已完成狩猎 {0}：{1}</value></data>
+  <data name="Game.QuestInProgress" xml:space="preserve"><value>你有正在进行的任务</value></data>
+  <data name="Game.QuestItemFrom" xml:space="preserve"><value>&lt;任务&gt; 从 {0} 处获取物品</value></data>
+  <data name="Game.QuestItemGone" xml:space="preserve"><value>任务物品 {0} 已丢失</value></data>
+  <data name="Game.QuestItemLevelUp" xml:space="preserve"><value>任务物品已升级</value></data>
+  <data name="Game.QuestItemSlowed" xml:space="preserve"><value>任务物品的攻击速度降低</value></data>
+  <data name="Game.QuestKillCount" xml:space="preserve"><value>任务&gt; 需要击杀 {1} 只 {0}</value></data>
+  <data name="Game.QuestMovedOn" xml:space="preserve"><value>任务已进入下一步；请再次与 NPC 对话</value></data>
   <data name="Game.QuestName" xml:space="preserve"><value>{0}</value></data>
-  <data name="Game.QuestTitle" xml:space="preserve"><value> Q U E S T </value></data>
-  <data name="Game.RegisteredClanOnly" xml:space="preserve"><value>Só membros de um clã registrado podem usar este item</value></data>
-  <data name="Game.RequestRefused" xml:space="preserve"><value>O pedido foi recusado</value></data>
-  <data name="Game.RewardReceived" xml:space="preserve"><value>Itens recebidos como recompensa.</value></data>
-  <data name="Game.SameAttributeRunning" xml:space="preserve"><value>Um item com o mesmo atributo já está em uso</value></data>
-  <data name="Game.SellerNotFound" xml:space="preserve"><value>O vendedor não foi encontrado</value></data>
-  <data name="Game.SellerShopClosed" xml:space="preserve"><value>A loja do vendedor está fechada</value></data>
-  <data name="Game.ServiceNotAvailable" xml:space="preserve"><value>Este serviço ainda não está disponível</value></data>
-  <data name="Game.ServiceStale" xml:space="preserve"><value>O inventário ou o armazém mudou; tente de novo</value></data>
-  <data name="Game.SevenStatPoints" xml:space="preserve"><value>Acima do nível 80, você ganha 7 pontos de atributo por nível.</value></data>
-  <data name="Game.ShopBuysAndRepairs" xml:space="preserve"><value>Esta loja só compra e conserta</value></data>
-  <data name="Game.ShopCountChanged" xml:space="preserve"><value>A quantidade de itens está errada</value></data>
-  <data name="Game.ShopNotInTown" xml:space="preserve"><value>Uma loja pessoal só abre em uma cidade</value></data>
-  <data name="Game.ShopNotListable" xml:space="preserve"><value>O item não pode ser vendido na loja pessoal.</value></data>
-  <data name="Game.ShopPriceChanged" xml:space="preserve"><value>O preço do item mudou</value></data>
-  <data name="Game.ShopRefused" xml:space="preserve"><value>A loja recusou</value></data>
-  <data name="Game.ShopSold" xml:space="preserve"><value>{0} comprou {1} de {2} por {3} de ouro</value></data>
-  <data name="Game.ShopSoldOut" xml:space="preserve"><value>O item já foi vendido</value></data>
-  <data name="Game.ShopTradePending" xml:space="preserve"><value>Uma troca ainda está pendente; tente de novo</value></data>
-  <data name="Game.SiegeInAnHour" xml:space="preserve"><value>O cerco ao Bless Castle começa em 1 hora. Preparem-se.</value></data>
-  <data name="Game.SiegeInHalfAnHour" xml:space="preserve"><value>O cerco ao Bless Castle começa em 30 minutos. Preparem-se.</value></data>
-  <data name="Game.SiegeLeague" xml:space="preserve"><value>A liga do Bless Castle começou: os cercos se seguem por duas horas.</value></data>
-  <data name="Game.SiegeOver" xml:space="preserve"><value>O cerco ao Bless Castle terminou. Obrigado por participarem.</value></data>
-  <data name="Game.SiegeRestartsSoon" xml:space="preserve"><value>O cerco ao Bless Castle vai recomeçar. Preparem-se para participar.</value></data>
-  <data name="Game.SiegeStarted" xml:space="preserve"><value>O cerco ao Bless Castle começou. Boa sorte a todos os jogadores.</value></data>
-  <data name="Game.SkillMasterAway" xml:space="preserve"><value>Aproxime-se, vivo, do mestre de habilidades da sua cidade</value></data>
-  <data name="Game.SkillPointName" xml:space="preserve"><value>Pontos de habilidade</value></data>
-  <data name="Game.SkillPointOne" xml:space="preserve"><value>pontos de habilidade aumentados em 1</value></data>
-  <data name="Game.SkillsMastered" xml:space="preserve"><value>O treino das habilidades está completo</value></data>
-  <data name="Game.SkillsRedistributed" xml:space="preserve"><value>Os pontos foram redistribuídos</value></data>
-  <data name="Game.SkillsReset" xml:space="preserve"><value>Seus pontos de habilidade podem ser distribuídos de novo</value></data>
-  <data name="Game.StaleInventory" xml:space="preserve"><value>Operação inválida ou o inventário mudou; tente de novo</value></data>
-  <data name="Game.StarterGift" xml:space="preserve"><value>Você recebeu {0} de presente.</value></data>
-  <data name="Game.StatFiveSkillOne" xml:space="preserve"><value>pontos de atributo e de habilidade aumentados em 5 e 1</value></data>
-  <data name="Game.StatFiveSkillTwo" xml:space="preserve"><value>pontos de atributo e de habilidade aumentados em 5 e 2</value></data>
-  <data name="Game.StatPointsFive" xml:space="preserve"><value>pontos de atributo aumentados em 5</value></data>
-  <data name="Game.StatPointsGained" xml:space="preserve"><value>Pontos de status aumentaram em +{0}.</value></data>
-  <data name="Game.StatsReset" xml:space="preserve"><value>Seus pontos de atributo podem ser distribuídos de novo</value></data>
-  <data name="Game.StorageRejected" xml:space="preserve"><value>O armazenamento recusou a operação; nada mudou</value></data>
-  <data name="Game.SummonLimit" xml:space="preserve"><value>Você só pode ter {0} invocações de cristal ao mesmo tempo</value></data>
-  <data name="Game.TalkToNpcFirst" xml:space="preserve"><value>Fale com o NPC primeiro</value></data>
-  <data name="Game.TenStatPoints" xml:space="preserve"><value>Acima do nível 90, você ganha 10 pontos de atributo por nível.</value></data>
-  <data name="Game.TooManyRequests" xml:space="preserve"><value>Pedidos demais; espere um momento</value></data>
-  <data name="Game.TradeBusy" xml:space="preserve"><value>O jogador está ocupado</value></data>
-  <data name="Game.TradeCancelled" xml:space="preserve"><value>Troca cancelada</value></data>
-  <data name="Game.TradeChanged" xml:space="preserve"><value>O item foi alterado. Confira</value></data>
-  <data name="Game.TradeNotTradable" xml:space="preserve"><value>Este item não pode ser trocado</value></data>
-  <data name="Game.TradeOutOfReach" xml:space="preserve"><value>O jogador está longe demais</value></data>
-  <data name="Game.TradeRefused" xml:space="preserve"><value>A troca foi recusada</value></data>
-  <data name="Game.TradeRequested" xml:space="preserve"><value>Pedido de troca enviado para {0}</value></data>
-  <data name="Game.TradeTooFar" xml:space="preserve"><value>{0} está longe demais para pedir uma troca</value></data>
-  <data name="Game.TradeTooMany" xml:space="preserve"><value>Excede o número máximo de itens da troca</value></data>
-  <data name="Game.TrainingReset" xml:space="preserve"><value>Sua contagem de treino foi reiniciada.</value></data>
-  <data name="Game.TwentyBargons" xml:space="preserve"><value>Você matou 20 Bargons.</value></data>
-  <data name="Game.UnionCoreAway" xml:space="preserve"><value>Não é possível usar o Union Core: esse membro do clã não pode ser alcançado agora.</value></data>
-  <data name="Game.UnionCoreBound" xml:space="preserve"><value>O Union Core foi registrado em você: o membro do clã que usá-lo virá até você.</value></data>
-  <data name="Game.UnionCoreOwn" xml:space="preserve"><value>Você não pode usar o seu próprio Union Core.</value></data>
-  <data name="Game.UnionCoreWrongClan" xml:space="preserve"><value>Esse Union Core pertence a outro clã.</value></data>
-  <data name="Game.UseDelay" xml:space="preserve"><value>Espere um momento antes de usar outro</value></data>
-  <data name="Game.VitalityForty" xml:space="preserve"><value>Vitalidade aumentada em 40</value></data>
-  <data name="Game.WarehouseChanged" xml:space="preserve"><value>O armazém mudou em outro lugar; abra de novo</value></data>
-  <data name="Game.WarehouseNotOpen" xml:space="preserve"><value>Abra o armazém primeiro</value></data>
-  <data name="Game.WarehouseUnreadable" xml:space="preserve"><value>O armazém salvo não pode ser lido</value></data>
-  <data name="Game.WhisperRefused" xml:space="preserve"><value>A mensagem privada foi recusada</value></data>
-  <data name="Game.WhisperUnable" xml:space="preserve"><value>Não é possível enviar mensagens privadas</value></data>
-  <data name="Game.WhispersAccepted" xml:space="preserve"><value>Mensagens privadas aceitas</value></data>
-  <data name="Game.WhispersDenied" xml:space="preserve"><value>Mensagens privadas recusadas</value></data>
-  <data name="Game.WrongMaterials" xml:space="preserve"><value>Estes materiais não servem para este trabalho</value></data>
-  <data name="Game.WrongPuzzle" xml:space="preserve"><value>O quebra-cabeça está errado</value></data>
-  <data name="Guide.More" xml:space="preserve"><value>&gt;&gt;mais...</value></data>
-  <data name="Hud.AttackAuto" xml:space="preserve"><value>Tipo de ataque: automático</value></data>
-  <data name="Hud.AttackManual" xml:space="preserve"><value>Tipo de ataque: manual</value></data>
-  <data name="Hud.DoubleClickSwitch" xml:space="preserve"><value>Clique duplo para alternar</value></data>
-  <data name="Hud.Effect" xml:space="preserve"><value>Efeito {0}</value></data>
-  <data name="Hud.Life" xml:space="preserve"><value>HP : {0}/{1}</value></data>
-  <data name="Hud.Mana" xml:space="preserve"><value>MP : {0}/{1}</value></data>
-  <data name="Hud.Monster" xml:space="preserve"><value>Monstro</value></data>
+  <data name="Game.QuestTitle" xml:space="preserve"><value> 任 务 </value></data>
+  <data name="Game.RegisteredClanOnly" xml:space="preserve"><value>只有已注册公会的成员可以使用此物品</value></data>
+  <data name="Game.RequestRefused" xml:space="preserve"><value>请求被拒绝</value></data>
+  <data name="Game.RewardReceived" xml:space="preserve"><value>已获得补偿物品。</value></data>
+  <data name="Game.SameAttributeRunning" xml:space="preserve"><value>相同属性的物品已在生效中</value></data>
+  <data name="Game.SellerNotFound" xml:space="preserve"><value>未找到卖家</value></data>
+  <data name="Game.SellerShopClosed" xml:space="preserve"><value>卖家的个人商店已关闭</value></data>
+  <data name="Game.ServiceNotAvailable" xml:space="preserve"><value>该服务暂不可用</value></data>
+  <data name="Game.ServiceStale" xml:space="preserve"><value>背包或仓库状态已变更，请重试</value></data>
+  <data name="Game.SevenStatPoints" xml:space="preserve"><value>80 级以上，每升一级获得 7 点属性点。</value></data>
+  <data name="Game.ShopBuysAndRepairs" xml:space="preserve"><value>此商店仅提供收购和修理服务</value></data>
+  <data name="Game.ShopCountChanged" xml:space="preserve"><value>物品数量不正确</value></data>
+  <data name="Game.ShopNotInTown" xml:space="preserve"><value>个人商店只能在城镇中开设</value></data>
+  <data name="Game.ShopNotListable" xml:space="preserve"><value>此物品无法在个人商店出售。</value></data>
+  <data name="Game.ShopPriceChanged" xml:space="preserve"><value>物品价格已更改</value></data>
+  <data name="Game.ShopRefused" xml:space="preserve"><value>商店拒绝了请求</value></data>
+  <data name="Game.ShopSold" xml:space="preserve"><value>玩家 {0} 以 {3} 金币购买了 {1} 个 {2}</value></data>
+  <data name="Game.ShopSoldOut" xml:space="preserve"><value>该物品已售出</value></data>
+  <data name="Game.ShopTradePending" xml:space="preserve"><value>交易尚在进行中，请重试</value></data>
+  <data name="Game.SiegeInAnHour" xml:space="preserve"><value>祝福城堡攻城战将在 1 小时后开始，请做好准备。</value></data>
+  <data name="Game.SiegeInHalfAnHour" xml:space="preserve"><value>祝福城堡攻城战将在 30 分钟后开始，请做好准备。</value></data>
+  <data name="Game.SiegeLeague" xml:space="preserve"><value>祝福城堡联赛已开始：接下来两小时内将连续进行攻城战。</value></data>
+  <data name="Game.SiegeOver" xml:space="preserve"><value>祝福城堡攻城战已结束，感谢各位参与。</value></data>
+  <data name="Game.SiegeRestartsSoon" xml:space="preserve"><value>祝福城堡攻城战即将开始，请做好参战准备。</value></data>
+  <data name="Game.SiegeStarted" xml:space="preserve"><value>祝福城堡攻城战正在进行中，祝各位好运！</value></data>
+  <data name="Game.SkillMasterAway" xml:space="preserve"><value>请在存活状态下靠近本城镇的技能导师</value></data>
+  <data name="Game.SkillPointName" xml:space="preserve"><value>技能点</value></data>
+  <data name="Game.SkillPointOne" xml:space="preserve"><value>技能点 +1</value></data>
+  <data name="Game.SkillsMastered" xml:space="preserve"><value>技能修炼已完成</value></data>
+  <data name="Game.SkillsRedistributed" xml:space="preserve"><value>属性点已重置</value></data>
+  <data name="Game.SkillsReset" xml:space="preserve"><value>你的技能点可以重新分配了</value></data>
+  <data name="Game.StaleInventory" xml:space="preserve"><value>无效操作或背包已变化，请重试</value></data>
+  <data name="Game.StarterGift" xml:space="preserve"><value>你收到了礼物：{0}。</value></data>
+  <data name="Game.StatFiveSkillOne" xml:space="preserve"><value>属性点 +5，技能点 +1</value></data>
+  <data name="Game.StatFiveSkillTwo" xml:space="preserve"><value>属性点 +5，技能点 +2</value></data>
+  <data name="Game.StatPointsFive" xml:space="preserve"><value>属性点 +5</value></data>
+  <data name="Game.StatPointsGained" xml:space="preserve"><value>属性点 +{0}。</value></data>
+  <data name="Game.StatsReset" xml:space="preserve"><value>你的属性点可以重新分配了</value></data>
+  <data name="Game.StorageRejected" xml:space="preserve"><value>存储拒绝了该操作，未作任何更改</value></data>
+  <data name="Game.SummonLimit" xml:space="preserve"><value>同时最多只能拥有 {0} 个水晶召唤物</value></data>
+  <data name="Game.TalkToNpcFirst" xml:space="preserve"><value>请先与 NPC 对话</value></data>
+  <data name="Game.TenStatPoints" xml:space="preserve"><value>90 级以上，每升一级获得 10 点属性点。</value></data>
+  <data name="Game.TooManyRequests" xml:space="preserve"><value>请求过于频繁，请稍候</value></data>
+  <data name="Game.TradeBusy" xml:space="preserve"><value>对方正忙</value></data>
+  <data name="Game.TradeCancelled" xml:space="preserve"><value>交易已取消</value></data>
+  <data name="Game.TradeChanged" xml:space="preserve"><value>物品已发生变化，请重新确认</value></data>
+  <data name="Game.TradeNotTradable" xml:space="preserve"><value>此物品无法交易</value></data>
+  <data name="Game.TradeOutOfReach" xml:space="preserve"><value>对方距离太远</value></data>
+  <data name="Game.TradeRefused" xml:space="preserve"><value>交易被拒绝</value></data>
+  <data name="Game.TradeRequested" xml:space="preserve"><value>已向 {0} 发送交易请求</value></data>
+  <data name="Game.TradeTooFar" xml:space="preserve"><value>{0} 距离太远，无法发起交易</value></data>
+  <data name="Game.TradeTooMany" xml:space="preserve"><value>超出单次交易物品上限</value></data>
+  <data name="Game.TrainingReset" xml:space="preserve"><value>训练数值已重置。</value></data>
+  <data name="Game.TwentyBargons" xml:space="preserve"><value>你已击杀 20 只巴冈。</value></data>
+  <data name="Game.UnionCoreAway" xml:space="preserve"><value>无法使用联盟核心：当前无法联系到该公会成员。</value></data>
+  <data name="Game.UnionCoreBound" xml:space="preserve"><value>联盟核心已绑定至你：其他公会成员使用即可传送到你身边。</value></data>
+  <data name="Game.UnionCoreOwn" xml:space="preserve"><value>你无法使用自己的联盟核心。</value></data>
+  <data name="Game.UnionCoreWrongClan" xml:space="preserve"><value>该联盟核心属于其他公会。</value></data>
+  <data name="Game.UseDelay" xml:space="preserve"><value>请稍候再使用下一个</value></data>
+  <data name="Game.VitalityForty" xml:space="preserve"><value>体力 +40</value></data>
+  <data name="Game.WarehouseChanged" xml:space="preserve"><value>仓库已在别处变更，请重新打开</value></data>
+  <data name="Game.WarehouseNotOpen" xml:space="preserve"><value>请先打开仓库</value></data>
+  <data name="Game.WarehouseUnreadable" xml:space="preserve"><value>无法读取仓库存档</value></data>
+  <data name="Game.WhisperRefused" xml:space="preserve"><value>私聊消息被拒绝</value></data>
+  <data name="Game.WhisperUnable" xml:space="preserve"><value>无法发送私聊消息</value></data>
+  <data name="Game.WhispersAccepted" xml:space="preserve"><value>已允许接收私聊</value></data>
+  <data name="Game.WhispersDenied" xml:space="preserve"><value>已屏蔽私聊</value></data>
+  <data name="Game.WrongMaterials" xml:space="preserve"><value>这些材料不符合该制作要求</value></data>
+  <data name="Game.WrongPuzzle" xml:space="preserve"><value>拼图不正确</value></data>
+  <data name="Guide.More" xml:space="preserve"><value>&gt;&gt;更多...</value></data>
+  <data name="Hud.AttackAuto" xml:space="preserve"><value>攻击模式：自动</value></data>
+  <data name="Hud.AttackManual" xml:space="preserve"><value>攻击模式：手动</value></data>
+  <data name="Hud.DoubleClickSwitch" xml:space="preserve"><value>双击切换</value></data>
+  <data name="Hud.Effect" xml:space="preserve"><value>效果 {0}</value></data>
+  <data name="Hud.Life" xml:space="preserve"><value>生命 : {0}/{1}</value></data>
+  <data name="Hud.Mana" xml:space="preserve"><value>魔法 : {0}/{1}</value></data>
+  <data name="Hud.Monster" xml:space="preserve"><value>怪物</value></data>
   <data name="Hud.Npc" xml:space="preserve"><value>NPC</value></data>
-  <data name="Hud.Quest" xml:space="preserve"><value>Quest</value></data>
-  <data name="Hud.RightClickDismiss" xml:space="preserve"><value>Clique direito para dispensar</value></data>
-  <data name="Hud.Stamina" xml:space="preserve"><value>STM : {0}/{1}</value></data>
-  <data name="Hud.Target" xml:space="preserve"><value>Alvo</value></data>
-  <data name="Hud.TargetLevel" xml:space="preserve"><value>Nv. {0}</value></data>
-  <data name="Hud.TimeLeft" xml:space="preserve"><value>Tempo restante: {0}</value></data>
-  <data name="Hud.TimeLeftSeconds" xml:space="preserve"><value>Tempo restante: {0} s</value></data>
-  <data name="Inventory.HintCarry" xml:space="preserve"><value>Clique: pegar</value></data>
-  <data name="Inventory.HintDrink" xml:space="preserve"><value>Clique direito: beber uma</value></data>
-  <data name="Inventory.HintEquip" xml:space="preserve"><value>Clique: pegar  Shift+clique: dividir  Clique direito: equipar</value></data>
-  <data name="Inventory.HintUnequip" xml:space="preserve"><value>Clique direito: desequipar</value></data>
-  <data name="Inventory.HintUse" xml:space="preserve"><value>Clique direito: usar</value></data>
-  <data name="Inventory.OperationFailed" xml:space="preserve"><value>A operação falhou; reconecte para conferir o estado salvo.</value></data>
-  <data name="Item.Absorb" xml:space="preserve"><value>Absorção:  </value></data>
-  <data name="Item.AddLife" xml:space="preserve"><value>HP adicional: </value></data>
-  <data name="Item.AddMana" xml:space="preserve"><value>MP adicional:  </value></data>
-  <data name="Item.AddStamina" xml:space="preserve"><value>STM adicional:  </value></data>
-  <data name="Item.AnyClass" xml:space="preserve"><value>Classe</value></data>
-  <data name="Item.AttackPower" xml:space="preserve"><value>Poder de ataque:  </value></data>
-  <data name="Item.AttackRating" xml:space="preserve"><value>Taxa de ataque:  </value></data>
-  <data name="Item.Block" xml:space="preserve"><value>Bloqueio:  </value></data>
-  <data name="Item.Critical" xml:space="preserve"><value>Crítico:  </value></data>
-  <data name="Item.Defence" xml:space="preserve"><value>Defesa:  </value></data>
-  <data name="Item.Integrity" xml:space="preserve"><value>Integridade:  </value></data>
-  <data name="Item.LifeRegen" xml:space="preserve"><value>Regen. de HP:  </value></data>
-  <data name="Item.MagicMastery" xml:space="preserve"><value>Aptidão mágica:  </value></data>
-  <data name="Item.ManaRegen" xml:space="preserve"><value>Regen. de MP: </value></data>
-  <data name="Item.PotionSpace" xml:space="preserve"><value>Espaço de poções:  </value></data>
-  <data name="Item.Range" xml:space="preserve"><value>Alcance:  </value></data>
-  <data name="Item.RequiredAgility" xml:space="preserve"><value>Agilidade req.:  </value></data>
-  <data name="Item.RequiredHealth" xml:space="preserve"><value>Vitalidade req.:  </value></data>
-  <data name="Item.RequiredLevel" xml:space="preserve"><value>Nível req.:  </value></data>
-  <data name="Item.RequiredSpirit" xml:space="preserve"><value>Espírito req.:  </value></data>
-  <data name="Item.RequiredStrength" xml:space="preserve"><value>Força req.:  </value></data>
-  <data name="Item.RequiredTalent" xml:space="preserve"><value>Talento req.:  </value></data>
-  <data name="Item.ResistFlame" xml:space="preserve"><value>Fogo:  </value></data>
-  <data name="Item.ResistFrost" xml:space="preserve"><value>Gelo:  </value></data>
-  <data name="Item.ResistLightning" xml:space="preserve"><value>Raio:  </value></data>
-  <data name="Item.ResistNature" xml:space="preserve"><value>Natureza:  </value></data>
-  <data name="Item.ResistOrganic" xml:space="preserve"><value>Orgânico:  </value></data>
-  <data name="Item.ResistPoison" xml:space="preserve"><value>Veneno: </value></data>
-  <data name="Item.ResistWater" xml:space="preserve"><value>Água:  </value></data>
-  <data name="Item.ResistWind" xml:space="preserve"><value>Vento:  </value></data>
-  <data name="Item.SpecAbsorb" xml:space="preserve"><value>Espec. absorção:  </value></data>
-  <data name="Item.SpecAttackPower" xml:space="preserve"><value>Espec. poder de ataque:  </value></data>
-  <data name="Item.SpecAttackRating" xml:space="preserve"><value>Espec. taxa de ataque:  </value></data>
-  <data name="Item.SpecAttackSpeed" xml:space="preserve"><value>Espec. vel. de ataque:  </value></data>
-  <data name="Item.SpecBlock" xml:space="preserve"><value>Espec. bloqueio:  </value></data>
-  <data name="Item.SpecCritical" xml:space="preserve"><value>Espec. crítico:  </value></data>
-  <data name="Item.SpecDefence" xml:space="preserve"><value>Espec. defesa:  </value></data>
-  <data name="Item.SpecHeader" xml:space="preserve"><value>Espec. {0} </value></data>
-  <data name="Item.SpecLevelLife" xml:space="preserve"><value>Bônus de HP máx.:  </value></data>
-  <data name="Item.SpecLevelMana" xml:space="preserve"><value>Bônus de MP máx.:  </value></data>
-  <data name="Item.SpecLifeRegen" xml:space="preserve"><value>Recuperação de HP:  </value></data>
-  <data name="Item.SpecManaRegen" xml:space="preserve"><value>Recuperação de MP:  </value></data>
-  <data name="Item.SpecRange" xml:space="preserve"><value>Espec. alcance:  </value></data>
-  <data name="Item.SpecSpeed" xml:space="preserve"><value>Espec. velocidade:  </value></data>
-  <data name="Item.SpecStaminaRegen" xml:space="preserve"><value>Recuperação de STM:  </value></data>
-  <data name="Item.Speed" xml:space="preserve"><value>Velocidade:  </value></data>
-  <data name="Item.StaminaRegen" xml:space="preserve"><value>Regen. de STM: </value></data>
-  <data name="Item.WeaponSpeed" xml:space="preserve"><value>Velocidade da arma:  </value></data>
-  <data name="ItemKind.Amulet" xml:space="preserve"><value>Amuleto</value></data>
-  <data name="ItemKind.Armor" xml:space="preserve"><value>Armadura</value></data>
-  <data name="ItemKind.Axe" xml:space="preserve"><value>Machado</value></data>
-  <data name="ItemKind.Boots" xml:space="preserve"><value>Botas</value></data>
-  <data name="ItemKind.Bow" xml:space="preserve"><value>Arco</value></data>
-  <data name="ItemKind.Bracelet" xml:space="preserve"><value>Bracelete</value></data>
-  <data name="ItemKind.Claw" xml:space="preserve"><value>Garra</value></data>
-  <data name="ItemKind.Costume" xml:space="preserve"><value>Traje</value></data>
-  <data name="ItemKind.Dagger" xml:space="preserve"><value>Adaga</value></data>
-  <data name="ItemKind.ForceOrb" xml:space="preserve"><value>Force Orb</value></data>
-  <data name="ItemKind.Gloves" xml:space="preserve"><value>Luvas</value></data>
-  <data name="ItemKind.Hammer" xml:space="preserve"><value>Martelo</value></data>
-  <data name="ItemKind.Material" xml:space="preserve"><value>Material</value></data>
-  <data name="ItemKind.Misc" xml:space="preserve"><value>Diversos</value></data>
-  <data name="ItemKind.Orb" xml:space="preserve"><value>Orbe</value></data>
-  <data name="ItemKind.Phantom" xml:space="preserve"><value>Phantom</value></data>
-  <data name="ItemKind.Pole" xml:space="preserve"><value>Lança</value></data>
-  <data name="ItemKind.Potion" xml:space="preserve"><value>Poção</value></data>
-  <data name="ItemKind.Quest" xml:space="preserve"><value>Item de quest</value></data>
-  <data name="ItemKind.Ring" xml:space="preserve"><value>Anel</value></data>
-  <data name="ItemKind.Sheltom" xml:space="preserve"><value>Sheltom</value></data>
-  <data name="ItemKind.Shield" xml:space="preserve"><value>Escudo</value></data>
-  <data name="ItemKind.Staff" xml:space="preserve"><value>Cajado</value></data>
-  <data name="ItemKind.Sword" xml:space="preserve"><value>Espada</value></data>
-  <data name="ItemKind.ThrowingWeapon" xml:space="preserve"><value>Arma de arremesso</value></data>
-  <data name="ItemKind.Vambrace" xml:space="preserve"><value>Vambrace</value></data>
-  <data name="ItemUse.BindUnionCore" xml:space="preserve"><value>Registrar o Union Core em você?</value></data>
-  <data name="ItemUse.Confirm" xml:space="preserve"><value>Você quer</value></data>
-  <data name="ItemUse.Confirm2" xml:space="preserve"><value>usar este item?</value></data>
-  <data name="ItemUse.ConnectionError" xml:space="preserve"><value>Erro de conexão. Confira o inventário antes de tentar de novo.</value></data>
-  <data name="ItemUse.Teleport" xml:space="preserve"><value>teleportar?</value></data>
+  <data name="Hud.Quest" xml:space="preserve"><value>任务</value></data>
+  <data name="Hud.RightClickDismiss" xml:space="preserve"><value>右键解散</value></data>
+  <data name="Hud.Stamina" xml:space="preserve"><value>耐力 : {0}/{1}</value></data>
+  <data name="Hud.Target" xml:space="preserve"><value>目标</value></data>
+  <data name="Hud.TargetLevel" xml:space="preserve"><value>Lv. {0}</value></data>
+  <data name="Hud.TimeLeft" xml:space="preserve"><value>剩余时间：{0}</value></data>
+  <data name="Hud.TimeLeftSeconds" xml:space="preserve"><value>剩余时间：{0} 秒</value></data>
+  <data name="Inventory.HintCarry" xml:space="preserve"><value>左键：拿取</value></data>
+  <data name="Inventory.HintDrink" xml:space="preserve"><value>右键：饮用一瓶</value></data>
+  <data name="Inventory.HintEquip" xml:space="preserve"><value>左键：拿取  Shift+左键：拆分  右键：装备</value></data>
+  <data name="Inventory.HintUnequip" xml:space="preserve"><value>右键：卸下</value></data>
+  <data name="Inventory.HintUse" xml:space="preserve"><value>右键：使用</value></data>
+  <data name="Inventory.OperationFailed" xml:space="preserve"><value>操作失败，请重新连接以确认存档状态。</value></data>
+  <data name="Item.Absorb" xml:space="preserve"><value>吸收率： </value></data>
+  <data name="Item.AddLife" xml:space="preserve"><value>附加生命：</value></data>
+  <data name="Item.AddMana" xml:space="preserve"><value>附加魔法： </value></data>
+  <data name="Item.AddStamina" xml:space="preserve"><value>附加耐力： </value></data>
+  <data name="Item.AnyClass" xml:space="preserve"><value>职业</value></data>
+  <data name="Item.AttackPower" xml:space="preserve"><value>攻击力： </value></data>
+  <data name="Item.AttackRating" xml:space="preserve"><value>命中率： </value></data>
+  <data name="Item.Block" xml:space="preserve"><value>格挡率： </value></data>
+  <data name="Item.Critical" xml:space="preserve"><value>暴击率： </value></data>
+  <data name="Item.Defence" xml:space="preserve"><value>防御力： </value></data>
+  <data name="Item.Integrity" xml:space="preserve"><value>耐久度： </value></data>
+  <data name="Item.LifeRegen" xml:space="preserve"><value>生命恢复： </value></data>
+  <data name="Item.MagicMastery" xml:space="preserve"><value>魔法熟练： </value></data>
+  <data name="Item.ManaRegen" xml:space="preserve"><value>魔法恢复：</value></data>
+  <data name="Item.PotionSpace" xml:space="preserve"><value>药水容量： </value></data>
+  <data name="Item.Range" xml:space="preserve"><value>射程： </value></data>
+  <data name="Item.RequiredAgility" xml:space="preserve"><value>需要敏捷： </value></data>
+  <data name="Item.RequiredHealth" xml:space="preserve"><value>需要体质： </value></data>
+  <data name="Item.RequiredLevel" xml:space="preserve"><value>需要等级： </value></data>
+  <data name="Item.RequiredSpirit" xml:space="preserve"><value>需要精神： </value></data>
+  <data name="Item.RequiredStrength" xml:space="preserve"><value>需要力量： </value></data>
+  <data name="Item.RequiredTalent" xml:space="preserve"><value>需要才能： </value></data>
+  <data name="Item.ResistFlame" xml:space="preserve"><value>火焰抗性： </value></data>
+  <data name="Item.ResistFrost" xml:space="preserve"><value>冰霜抗性： </value></data>
+  <data name="Item.ResistLightning" xml:space="preserve"><value>闪电抗性： </value></data>
+  <data name="Item.ResistNature" xml:space="preserve"><value>自然抗性： </value></data>
+  <data name="Item.ResistOrganic" xml:space="preserve"><value>生物抗性： </value></data>
+  <data name="Item.ResistPoison" xml:space="preserve"><value>毒素抗性：</value></data>
+  <data name="Item.ResistWater" xml:space="preserve"><value>水系抗性： </value></data>
+  <data name="Item.ResistWind" xml:space="preserve"><value>风系抗性： </value></data>
+  <data name="Item.SpecAbsorb" xml:space="preserve"><value>特化吸收： </value></data>
+  <data name="Item.SpecAttackPower" xml:space="preserve"><value>特化攻击： </value></data>
+  <data name="Item.SpecAttackRating" xml:space="preserve"><value>特化命中： </value></data>
+  <data name="Item.SpecAttackSpeed" xml:space="preserve"><value>特化攻速： </value></data>
+  <data name="Item.SpecBlock" xml:space="preserve"><value>特化格挡： </value></data>
+  <data name="Item.SpecCritical" xml:space="preserve"><value>特化暴击： </value></data>
+  <data name="Item.SpecDefence" xml:space="preserve"><value>特化防御： </value></data>
+  <data name="Item.SpecHeader" xml:space="preserve"><value>{0} 特化 </value></data>
+  <data name="Item.SpecLevelLife" xml:space="preserve"><value>最大生命加成： </value></data>
+  <data name="Item.SpecLevelMana" xml:space="preserve"><value>最大魔法加成： </value></data>
+  <data name="Item.SpecLifeRegen" xml:space="preserve"><value>生命回复： </value></data>
+  <data name="Item.SpecManaRegen" xml:space="preserve"><value>魔法回复： </value></data>
+  <data name="Item.SpecRange" xml:space="preserve"><value>特化射程： </value></data>
+  <data name="Item.SpecSpeed" xml:space="preserve"><value>特化速度： </value></data>
+  <data name="Item.SpecStaminaRegen" xml:space="preserve"><value>耐力回复： </value></data>
+  <data name="Item.Speed" xml:space="preserve"><value>速度： </value></data>
+  <data name="Item.StaminaRegen" xml:space="preserve"><value>耐力恢复：</value></data>
+  <data name="Item.WeaponSpeed" xml:space="preserve"><value>武器速度： </value></data>
+  <data name="ItemKind.Amulet" xml:space="preserve"><value>护身符</value></data>
+  <data name="ItemKind.Armor" xml:space="preserve"><value>护甲</value></data>
+  <data name="ItemKind.Axe" xml:space="preserve"><value>斧</value></data>
+  <data name="ItemKind.Boots" xml:space="preserve"><value>靴子</value></data>
+  <data name="ItemKind.Bow" xml:space="preserve"><value>弓</value></data>
+  <data name="ItemKind.Bracelet" xml:space="preserve"><value>手镯</value></data>
+  <data name="ItemKind.Claw" xml:space="preserve"><value>拳爪</value></data>
+  <data name="ItemKind.Costume" xml:space="preserve"><value>时装</value></data>
+  <data name="ItemKind.Dagger" xml:space="preserve"><value>匕首</value></data>
+  <data name="ItemKind.ForceOrb" xml:space="preserve"><value>力量之球</value></data>
+  <data name="ItemKind.Gloves" xml:space="preserve"><value>手套</value></data>
+  <data name="ItemKind.Hammer" xml:space="preserve"><value>锤</value></data>
+  <data name="ItemKind.Material" xml:space="preserve"><value>材料</value></data>
+  <data name="ItemKind.Misc" xml:space="preserve"><value>杂物</value></data>
+  <data name="ItemKind.Orb" xml:space="preserve"><value>法球</value></data>
+  <data name="ItemKind.Phantom" xml:space="preserve"><value>幻影</value></data>
+  <data name="ItemKind.Pole" xml:space="preserve"><value>长枪</value></data>
+  <data name="ItemKind.Potion" xml:space="preserve"><value>药水</value></data>
+  <data name="ItemKind.Quest" xml:space="preserve"><value>任务物品</value></data>
+  <data name="ItemKind.Ring" xml:space="preserve"><value>戒指</value></data>
+  <data name="ItemKind.Sheltom" xml:space="preserve"><value>符石</value></data>
+  <data name="ItemKind.Shield" xml:space="preserve"><value>盾牌</value></data>
+  <data name="ItemKind.Staff" xml:space="preserve"><value>法杖</value></data>
+  <data name="ItemKind.Sword" xml:space="preserve"><value>剑</value></data>
+  <data name="ItemKind.ThrowingWeapon" xml:space="preserve"><value>投掷武器</value></data>
+  <data name="ItemKind.Vambrace" xml:space="preserve"><value>臂甲</value></data>
+  <data name="ItemUse.BindUnionCore" xml:space="preserve"><value>将联盟核心绑定至你吗？</value></data>
+  <data name="ItemUse.Confirm" xml:space="preserve"><value>你确定要</value></data>
+  <data name="ItemUse.Confirm2" xml:space="preserve"><value>使用此物品吗？</value></data>
+  <data name="ItemUse.ConnectionError" xml:space="preserve"><value>连接错误。重试前请检查背包。</value></data>
+  <data name="ItemUse.Teleport" xml:space="preserve"><value>确定传送吗？</value></data>
   <data name="Language.en" xml:space="preserve"><value>English</value></data>
   <data name="Language.pt-BR" xml:space="preserve"><value>Português (Brasil)</value></data>
-  <data name="Login.Account" xml:space="preserve"><value>Conta</value></data>
-  <data name="Login.Failure.AlreadyLoggedIn" xml:space="preserve"><value>Já conectado nesta conexão.</value></data>
-  <data name="Login.Failure.BadCredentials" xml:space="preserve"><value>Conta ou senha inválida.</value></data>
-  <data name="Login.Failure.Busy" xml:space="preserve"><value>O servidor está ocupado, tente mais tarde.</value></data>
-  <data name="Login.Failure.LoginDenied" xml:space="preserve"><value>A conta está bloqueada.</value></data>
-  <data name="Login.Failure.None" xml:space="preserve"><value>Falha no login.</value></data>
-  <data name="Login.Failure.OutdatedClient" xml:space="preserve"><value>Este cliente é mais antigo do que o servidor exige.</value></data>
-  <data name="Login.Hint" xml:space="preserve"><value>Conecte-se ao servidor do jogo</value></data>
-  <data name="Login.LogIn" xml:space="preserve"><value>Entrar</value></data>
-  <data name="Login.Password" xml:space="preserve"><value>Senha</value></data>
-  <data name="Login.Subtitle" xml:space="preserve"><value>Sua aventura começa aqui</value></data>
-  <data name="Login.Unreachable" xml:space="preserve"><value>Não foi possível alcançar o servidor do jogo.</value></data>
-  <data name="Loot.Gold" xml:space="preserve"><value>{0} de ouro</value></data>
-  <data name="Manufacture.Done" xml:space="preserve"><value>O item foi fabricado.</value></data>
-  <data name="Manufacture.Failed" xml:space="preserve"><value>A fabricação do item falhou.</value></data>
-  <data name="Manufacture.Random" xml:space="preserve"><value>Aleatório</value></data>
-  <data name="Manufacture.RunesPlaced" xml:space="preserve"><value>Com runas colocadas, a receita não pode ser trocada.</value></data>
-  <data name="Manufacture.WrongRune" xml:space="preserve"><value>Esta não é a forma certa de fabricar.</value></data>
-  <data name="Mix.Bonus.Absorb" xml:space="preserve"><value>Taxa de absorção +{0}</value></data>
-  <data name="Mix.Bonus.AttackRating" xml:space="preserve"><value>Taxa de ataque +{0}</value></data>
-  <data name="Mix.Bonus.AttackSpeed" xml:space="preserve"><value>Velocidade de ataque +{0}</value></data>
-  <data name="Mix.Bonus.Block" xml:space="preserve"><value>Taxa de bloqueio +{0}%</value></data>
-  <data name="Mix.Bonus.Critical" xml:space="preserve"><value>Crítico +{0}%</value></data>
-  <data name="Mix.Bonus.DamageMax" xml:space="preserve"><value>Poder de ataque máximo +{0}</value></data>
-  <data name="Mix.Bonus.DamageMin" xml:space="preserve"><value>Poder de ataque mínimo +{0}</value></data>
-  <data name="Mix.Bonus.Defence" xml:space="preserve"><value>Taxa de defesa +{0}</value></data>
-  <data name="Mix.Bonus.Fire" xml:space="preserve"><value>Propriedade de chama +{0}</value></data>
-  <data name="Mix.Bonus.Ice" xml:space="preserve"><value>Propriedade de gelo +{0}</value></data>
-  <data name="Mix.Bonus.Life" xml:space="preserve"><value>HP +{0}</value></data>
-  <data name="Mix.Bonus.LifeRegen" xml:space="preserve"><value>Regeneração de HP +{0}</value></data>
-  <data name="Mix.Bonus.Lightning" xml:space="preserve"><value>Propriedade de raio +{0}</value></data>
-  <data name="Mix.Bonus.Mana" xml:space="preserve"><value>MP +{0}</value></data>
-  <data name="Mix.Bonus.ManaRegen" xml:space="preserve"><value>Regeneração de mana +{0}</value></data>
-  <data name="Mix.Bonus.MoveSpeed" xml:space="preserve"><value>Velocidade de movimento +{0}</value></data>
-  <data name="Mix.Bonus.Organic" xml:space="preserve"><value>Propriedade orgânica +{0}</value></data>
-  <data name="Mix.Bonus.Poison" xml:space="preserve"><value>Propriedade de veneno +{0}</value></data>
-  <data name="Mix.Bonus.Stamina" xml:space="preserve"><value>STM +{0}</value></data>
-  <data name="Mix.Bonus.StaminaRegen" xml:space="preserve"><value>Regeneração de STM +{0}</value></data>
-  <data name="Mix.CannotMix" xml:space="preserve"><value>O item não pode ser misturado</value></data>
-  <data name="Mix.Failed" xml:space="preserve"><value>A mistura do item falhou</value></data>
-  <data name="Mix.Reconstructed" xml:space="preserve"><value>O item foi reconstruído.</value></data>
-  <data name="Mix.Refined" xml:space="preserve"><value>Os sheltoms foram refinados em force orbs.</value></data>
-  <data name="Mix.Result" xml:space="preserve"><value>Resultado da mistura: {0}</value></data>
-  <data name="MixReset.CannotReset" xml:space="preserve"><value>Só um item misturado pode ter a mistura desfeita.</value></data>
-  <data name="MixReset.Done" xml:space="preserve"><value>A mistura do item foi desfeita.</value></data>
-  <data name="MixReset.ItemFirst" xml:space="preserve"><value>Coloque primeiro o item misturado.</value></data>
-  <data name="Npc.Bought" xml:space="preserve"><value>Comprado.</value></data>
-  <data name="Npc.Destination" xml:space="preserve"><value>{0}  {1} de ouro</value></data>
-  <data name="Npc.DestinationLevel" xml:space="preserve"><value>{0}  {1} de ouro  (Nv {2})</value></data>
-  <data name="Npc.Repaired" xml:space="preserve"><value>Consertado.</value></data>
-  <data name="Npc.Sold" xml:space="preserve"><value>Vendido.</value></data>
-  <data name="Npc.Teleporting" xml:space="preserve"><value>Teleportando...</value></data>
-  <data name="Npc.WhereTo" xml:space="preserve"><value>Para onde você quer ir?</value></data>
-  <data name="NpcService.Aging" xml:space="preserve"><value>Aging</value></data>
-  <data name="NpcService.Alchemy" xml:space="preserve"><value>Alquimia</value></data>
-  <data name="NpcService.BlessCastle" xml:space="preserve"><value>Bless Castle</value></data>
-  <data name="NpcService.Broadcast" xml:space="preserve"><value>Transmissão</value></data>
-  <data name="NpcService.Clan" xml:space="preserve"><value>Clã</value></data>
-  <data name="NpcService.Crafting" xml:space="preserve"><value>Fabricação</value></data>
-  <data name="NpcService.DonationBox" xml:space="preserve"><value>Caixa de doações</value></data>
-  <data name="NpcService.Donations" xml:space="preserve"><value>Doações</value></data>
-  <data name="NpcService.Event" xml:space="preserve"><value>Evento</value></data>
-  <data name="NpcService.EventQuest" xml:space="preserve"><value>Quest de evento</value></data>
-  <data name="NpcService.ItemDelivery" xml:space="preserve"><value>Entrega de itens</value></data>
-  <data name="NpcService.Mixing" xml:space="preserve"><value>Mistura</value></data>
-  <data name="NpcService.MixtureReset" xml:space="preserve"><value>Reset de mistura</value></data>
-  <data name="NpcService.PrizeDraw" xml:space="preserve"><value>Sorteio</value></data>
-  <data name="NpcService.PuzzleExchange" xml:space="preserve"><value>Troca de quebra-cabeça</value></data>
-  <data name="NpcService.Quest" xml:space="preserve"><value>Quest</value></data>
-  <data name="NpcService.Service" xml:space="preserve"><value>Serviço</value></data>
-  <data name="NpcService.Shop" xml:space="preserve"><value>Loja</value></data>
-  <data name="NpcService.SkillMaster" xml:space="preserve"><value>Treino de habilidades</value></data>
-  <data name="NpcService.Smelting" xml:space="preserve"><value>Fundição</value></data>
-  <data name="NpcService.StarPoints" xml:space="preserve"><value>Pontos de estrela</value></data>
-  <data name="NpcService.Survey" xml:space="preserve"><value>Pesquisa</value></data>
-  <data name="NpcService.Teleport" xml:space="preserve"><value>Teleporte</value></data>
-  <data name="NpcService.Warehouse" xml:space="preserve"><value>Armazém</value></data>
-  <data name="NpcService.WarpGate" xml:space="preserve"><value>Portal</value></data>
-  <data name="PersonalShop.BuyItem" xml:space="preserve"><value>comprar o item?</value></data>
-  <data name="PersonalShop.CancelRegister" xml:space="preserve"><value>cancelar o registro?</value></data>
-  <data name="PersonalShop.NoRoom" xml:space="preserve"><value>A loja não tem espaço para este item</value></data>
-  <data name="PersonalShop.NothingToSell" xml:space="preserve"><value>Não há mais itens para vender</value></data>
-  <data name="PersonalShop.OnSale" xml:space="preserve"><value>À venda</value></data>
-  <data name="PersonalShop.PriceValue" xml:space="preserve"><value>Preço: {0}</value></data>
-  <data name="PersonalShop.Register" xml:space="preserve"><value>Você quer registrar</value></data>
-  <data name="PersonalShop.Register2" xml:space="preserve"><value>o preço do item?</value></data>
-  <data name="PersonalShop.SignTitle" xml:space="preserve"><value>Informações da loja</value></data>
-  <data name="PersonalShop.TakeBack" xml:space="preserve"><value>Clique: retirar</value></data>
-  <data name="PersonalShop.UnitPrice" xml:space="preserve"><value>Preço de venda por unidade</value></data>
-  <data name="PersonalShop.UnitPrice2" xml:space="preserve"><value>do item?</value></data>
-  <data name="PersonalShop.UnitPriceValue" xml:space="preserve"><value>Preço por unidade: {0}</value></data>
-  <data name="Pet.Dismissed" xml:space="preserve"><value>Mascote dispensado</value></data>
-  <data name="Premium.ExperienceUp" xml:space="preserve"><value>{0}% de bônus de EXP</value></data>
-  <data name="Premium.FightsBeside" xml:space="preserve"><value>Luta ao seu lado</value></data>
-  <data name="Premium.ManaRecharging" xml:space="preserve"><value>Recupera MP a cada golpe</value></data>
-  <data name="Premium.ManaReduce" xml:space="preserve"><value>Reduz o gasto de MP em {0}%</value></data>
-  <data name="Premium.MightOfAwell" xml:space="preserve"><value>Aumenta a capacidade de carga em {0}</value></data>
-  <data name="Premium.Mute" xml:space="preserve"><value>Poder de ataque +10%</value></data>
-  <data name="Premium.Phoenix" xml:space="preserve"><value>EXP +20%, chance de drop +50%</value></data>
-  <data name="Premium.StaminaReduce" xml:space="preserve"><value>Reduz o gasto de STM em {0}%</value></data>
-  <data name="Premium.ThirdEyes" xml:space="preserve"><value>{0}% de chance de drop adicional</value></data>
-  <data name="Premium.Vampiric" xml:space="preserve"><value>Recupera HP a cada golpe</value></data>
-  <data name="Progression.ConnectionError" xml:space="preserve"><value>Erro de conexão. Confira o estado do personagem antes de tentar de novo.</value></data>
-  <data name="Progression.Saved" xml:space="preserve"><value>Salvo</value></data>
-  <data name="Progression.Saving" xml:space="preserve"><value>Salvando...</value></data>
-  <data name="Puzzle.Exchange" xml:space="preserve"><value>trocar pelo item?</value></data>
-  <data name="Puzzle.Help" xml:space="preserve"><value>Monte as oito peças de um quebra-cabeça no tabuleiro do seu inventário e traga para mim.</value></data>
-  <data name="Puzzle.Title" xml:space="preserve"><value>Quebra-cabeça completo</value></data>
-  <data name="Request.ConnectionError" xml:space="preserve"><value>Erro de conexão. Tente de novo.</value></data>
-  <data name="Resource.Life" xml:space="preserve"><value>vida</value></data>
-  <data name="Resource.Mana" xml:space="preserve"><value>mana</value></data>
-  <data name="Resource.Stamina" xml:space="preserve"><value>stamina</value></data>
-  <data name="Restart.Field" xml:space="preserve"><value> Recomeçar no mapa?</value></data>
-  <data name="Restart.NoExperience" xml:space="preserve"><value> XP insuficiente</value></data>
-  <data name="Restart.NoExperience2" xml:space="preserve"><value> para ficar no mapa</value></data>
-  <data name="Restart.Penalty" xml:space="preserve"><value> Penalidade (ouro/XP) 1%</value></data>
-  <data name="Restart.Quit" xml:space="preserve"><value> Sair do jogo?</value></data>
-  <data name="Restart.Town" xml:space="preserve"><value> Recomeçar na cidade?</value></data>
-  <data name="Settings.AntiAliasing" xml:space="preserve"><value>Antisserrilhamento: {0}</value></data>
-  <data name="Settings.AntiAliasingMsaa" xml:space="preserve"><value>Antisserrilhamento: MSAA {0}x</value></data>
-  <data name="Settings.AntiAliasingOff" xml:space="preserve"><value>Antisserrilhamento: desligado</value></data>
-  <data name="Settings.RenderScale" xml:space="preserve"><value>Escala de resolução: {0}%</value></data>
-  <data name="Settings.RenderScaleNeedsTaa" xml:space="preserve"><value>Escala de resolução: {0}% (100% sem TAA)</value></data>
-  <data name="Settings.BackgroundFps" xml:space="preserve"><value>FPS em segundo plano: {0}</value></data>
-  <data name="Settings.BackgroundFpsForeground" xml:space="preserve"><value>FPS em segundo plano: limite do primeiro plano</value></data>
-  <data name="Settings.Clouds" xml:space="preserve"><value>Nuvens: {0}</value></data>
-  <data name="Settings.Clouds.High" xml:space="preserve"><value>altas</value></data>
-  <data name="Settings.Clouds.Low" xml:space="preserve"><value>baixas</value></data>
-  <data name="Settings.Clouds.Medium" xml:space="preserve"><value>médias</value></data>
-  <data name="Settings.Clouds.Off" xml:space="preserve"><value>desligadas</value></data>
-  <data name="Settings.Frequency" xml:space="preserve"><value>Frequência: {0} Hz (0 = automática)</value></data>
-  <data name="Settings.FrequencyDesktop" xml:space="preserve"><value>Frequência: área de trabalho</value></data>
-  <data name="Settings.Hint" xml:space="preserve"><value>Clique: próximo   Shift+clique: anterior</value></data>
-  <data name="Settings.Language" xml:space="preserve"><value>Idioma: {0}</value></data>
-  <data name="Settings.MaxFps" xml:space="preserve"><value>FPS máximo: {0}</value></data>
-  <data name="Settings.MaxFpsUnlimited" xml:space="preserve"><value>FPS máximo: ilimitado</value></data>
-  <data name="Settings.Monitor" xml:space="preserve"><value>Monitor: {0}</value></data>
-  <data name="Settings.MonitorCurrent" xml:space="preserve"><value>Monitor: atual</value></data>
-  <data name="Settings.MusicOff" xml:space="preserve"><value>Música: desligada</value></data>
-  <data name="Settings.MusicOn" xml:space="preserve"><value>Música: ligada</value></data>
-  <data name="Settings.NamePlatesClassic" xml:space="preserve"><value>Nomes: clássicos</value></data>
-  <data name="Settings.NamePlatesCompact" xml:space="preserve"><value>Nomes: compactos</value></data>
-  <data name="Settings.NeedsAttention" xml:space="preserve"><value>As configurações precisam de atenção; veja o log do cliente.</value></data>
-  <data name="Settings.Quality" xml:space="preserve"><value>Qualidade gráfica: {0}</value></data>
-  <data name="Settings.Quality.Custom" xml:space="preserve"><value>personalizada</value></data>
-  <data name="Settings.Quality.High" xml:space="preserve"><value>alta</value></data>
-  <data name="Settings.Quality.Low" xml:space="preserve"><value>baixa</value></data>
-  <data name="Settings.Quality.Medium" xml:space="preserve"><value>média</value></data>
-  <data name="Settings.Quality.Ultra" xml:space="preserve"><value>ultra</value></data>
-  <data name="Settings.Resolution" xml:space="preserve"><value>Resolução: {0} x {1}</value></data>
-  <data name="Settings.ResolutionDesktop" xml:space="preserve"><value>Resolução: área de trabalho</value></data>
-  <data name="Settings.ShadowAnimation" xml:space="preserve"><value>Animação das sombras: {0} Hz</value></data>
-  <data name="Settings.ShadowAnimationEveryFrame" xml:space="preserve"><value>Animação das sombras: todo quadro</value></data>
-  <data name="Settings.ShadowsOff" xml:space="preserve"><value>Sombras: desligadas</value></data>
-  <data name="Settings.ShadowsOn" xml:space="preserve"><value>Sombras: ligadas</value></data>
-  <data name="Settings.SkyClassic" xml:space="preserve"><value>Céu: clássico</value></data>
-  <data name="Settings.SkyRealistic" xml:space="preserve"><value>Céu: realista</value></data>
-  <data name="Settings.SoundOff" xml:space="preserve"><value>Áudio: desligado</value></data>
-  <data name="Settings.SoundOn" xml:space="preserve"><value>Áudio: ligado</value></data>
-  <data name="Settings.SunShadow" xml:space="preserve"><value>Sombra do sol: {0}</value></data>
-  <data name="Settings.TargetHealthAlways" xml:space="preserve"><value>HP do alvo: sempre, com porcentagem</value></data>
-  <data name="Settings.TargetHealthClassic" xml:space="preserve"><value>HP do alvo: clássico (após o primeiro golpe)</value></data>
-  <data name="Settings.Title" xml:space="preserve"><value>Configurações</value></data>
-  <data name="Settings.VSyncOff" xml:space="preserve"><value>VSync: desligado</value></data>
-  <data name="Settings.VSyncOn" xml:space="preserve"><value>VSync: ligado</value></data>
-  <data name="Settings.WeatherOff" xml:space="preserve"><value>Clima: desligado</value></data>
-  <data name="Settings.WeatherOn" xml:space="preserve"><value>Clima: ligado</value></data>
-  <data name="Settings.Window" xml:space="preserve"><value>Janela: {0}</value></data>
-  <data name="Settings.WindowMode.Borderless" xml:space="preserve"><value>sem bordas</value></data>
-  <data name="Settings.WindowMode.Fullscreen" xml:space="preserve"><value>tela cheia</value></data>
-  <data name="Settings.WindowMode.Windowed" xml:space="preserve"><value>em janela</value></data>
-  <data name="Shop.ClickBuy" xml:space="preserve"><value>Clique: comprar</value></data>
-  <data name="Shop.DoesNotBuy" xml:space="preserve"><value>A loja não compra isto</value></data>
-  <data name="Shop.Mobile" xml:space="preserve"><value>Loja móvel</value></data>
-  <data name="Shop.NotDamaged" xml:space="preserve"><value>Sem danos</value></data>
-  <data name="Shop.Price" xml:space="preserve"><value>Preço: {0} de ouro</value></data>
-  <data name="Shop.RepairCost" xml:space="preserve"><value>Conserto: {0} de ouro</value></data>
-  <data name="Shop.SellsFor" xml:space="preserve"><value>Vende por {0} de ouro</value></data>
-  <data name="Siege.Crystals" xml:space="preserve"><value>Torres de cristal {0}/{1}</value></data>
-  <data name="Siege.DoorDown" xml:space="preserve"><value>Portão do castelo derrubado</value></data>
-  <data name="Siege.DoorStands" xml:space="preserve"><value>Portão do castelo de pé</value></data>
-  <data name="Siege.Ended" xml:space="preserve"><value>O cerco ao Bless Castle terminou.</value></data>
-  <data name="Siege.EndedText" xml:space="preserve"><value>Em instantes, todos cujo clã não domina o Bless Castle voltam ao início do campo do castelo.</value></data>
-  <data name="Siege.HeldBy" xml:space="preserve"><value>Defendido por {0}</value></data>
-  <data name="Siege.League" xml:space="preserve"><value>LIGA DO BLESS CASTLE</value></data>
-  <data name="Siege.NoOwner" xml:space="preserve"><value>Nenhum clã domina o castelo</value></data>
-  <data name="Siege.Title" xml:space="preserve"><value>BLESS CASTLE</value></data>
-  <data name="Siege.Won" xml:space="preserve"><value>Seu clã domina o Bless Castle!</value></data>
-  <data name="Siege.WonText" xml:space="preserve"><value>Parabéns pela vitória! O castelo é do seu clã até o próximo cerco. O chefe do clã define o imposto e a habilidade do clã com o mordomo do castelo.</value></data>
-  <data name="Skill.AlreadyActive" xml:space="preserve"><value>Esse efeito ainda está ativo.</value></data>
-  <data name="Skill.CannotUse" xml:space="preserve"><value>A habilidade não pode ser usada agora.</value></data>
-  <data name="Skill.InVillage" xml:space="preserve"><value>Habilidades não podem ser usadas na cidade.</value></data>
-  <data name="Skill.InvalidTarget" xml:space="preserve"><value>Não há um alvo válido para esta habilidade.</value></data>
-  <data name="Skill.LearnFirst" xml:space="preserve"><value>Aprenda esta habilidade com um mestre de habilidades primeiro.</value></data>
-  <data name="Skill.NotEnoughMana" xml:space="preserve"><value>Mana insuficiente.</value></data>
-  <data name="Skill.NotEnoughStamina" xml:space="preserve"><value>Stamina insuficiente.</value></data>
-  <data name="Skill.NotReady" xml:space="preserve"><value>A habilidade ainda não está pronta.</value></data>
-  <data name="Skill.OutOfRange" xml:space="preserve"><value>O alvo está fora de alcance.</value></data>
-  <data name="Skill.TargetAggressive" xml:space="preserve"><value>{0}: ataca qualquer inimigo próximo.</value></data>
-  <data name="Skill.TargetFocused" xml:space="preserve"><value>{0}: ataca apenas o seu alvo.</value></data>
-  <data name="Skill.WeaponNotAllowed" xml:space="preserve"><value>Esta habilidade precisa de outra arma.</value></data>
-  <data name="SkillInfo.Absorbs" xml:space="preserve"><value>Absorve {0}% do dano com {1}</value></data>
-  <data name="SkillInfo.AddingRate" xml:space="preserve"><value>Taxa adicional {0}%</value></data>
-  <data name="SkillInfo.Allies" xml:space="preserve"><value>Aliados a até {0}</value></data>
-  <data name="SkillInfo.AlliesShare" xml:space="preserve"><value>Aliados a até {0} ({1}%)</value></data>
-  <data name="SkillInfo.Area" xml:space="preserve"><value>Área {0}{1}</value></data>
-  <data name="SkillInfo.AreaBox" xml:space="preserve"><value>Área {0} x {1}{2}</value></data>
-  <data name="SkillInfo.AttackRating" xml:space="preserve"><value>Taxa de ataque {0}</value></data>
-  <data name="SkillInfo.AttackRatingPercent" xml:space="preserve"><value>Taxa de ataque {0}%</value></data>
+  <data name="Login.Account" xml:space="preserve"><value>账号</value></data>
+  <data name="Login.Failure.AlreadyLoggedIn" xml:space="preserve"><value>该连接已处于登录状态。</value></data>
+  <data name="Login.Failure.BadCredentials" xml:space="preserve"><value>账号或密码错误。</value></data>
+  <data name="Login.Failure.Busy" xml:space="preserve"><value>服务器繁忙，请稍后重试。</value></data>
+  <data name="Login.Failure.LoginDenied" xml:space="preserve"><value>该账号已被封禁。</value></data>
+  <data name="Login.Failure.None" xml:space="preserve"><value>登录失败。</value></data>
+  <data name="Login.Failure.OutdatedClient" xml:space="preserve"><value>客户端版本过旧，请更新后再试。</value></data>
+  <data name="Login.Hint" xml:space="preserve"><value>连接到游戏服务器</value></data>
+  <data name="Login.LogIn" xml:space="preserve"><value>登录</value></data>
+  <data name="Login.Password" xml:space="preserve"><value>密码</value></data>
+  <data name="Login.Subtitle" xml:space="preserve"><value>你的冒险从这里开始</value></data>
+  <data name="Login.Unreachable" xml:space="preserve"><value>无法连接到游戏服务器。</value></data>
+  <data name="Loot.Gold" xml:space="preserve"><value>{0} 金币</value></data>
+  <data name="Manufacture.Done" xml:space="preserve"><value>物品制造成功。</value></data>
+  <data name="Manufacture.Failed" xml:space="preserve"><value>物品制造失败。</value></data>
+  <data name="Manufacture.Random" xml:space="preserve"><value>随机</value></data>
+  <data name="Manufacture.RunesPlaced" xml:space="preserve"><value>已放置符文时无法更改配方。</value></data>
+  <data name="Manufacture.WrongRune" xml:space="preserve"><value>这不是正确的制造方式。</value></data>
+  <data name="Mix.Bonus.Absorb" xml:space="preserve"><value>吸收率 +{0}</value></data>
+  <data name="Mix.Bonus.AttackRating" xml:space="preserve"><value>命中率 +{0}</value></data>
+  <data name="Mix.Bonus.AttackSpeed" xml:space="preserve"><value>攻击速度 +{0}</value></data>
+  <data name="Mix.Bonus.Block" xml:space="preserve"><value>格挡率 +{0}%</value></data>
+  <data name="Mix.Bonus.Critical" xml:space="preserve"><value>暴击率 +{0}%</value></data>
+  <data name="Mix.Bonus.DamageMax" xml:space="preserve"><value>最大攻击力 +{0}</value></data>
+  <data name="Mix.Bonus.DamageMin" xml:space="preserve"><value>最小攻击力 +{0}</value></data>
+  <data name="Mix.Bonus.Defence" xml:space="preserve"><value>防御力 +{0}</value></data>
+  <data name="Mix.Bonus.Fire" xml:space="preserve"><value>火焰属性 +{0}</value></data>
+  <data name="Mix.Bonus.Ice" xml:space="preserve"><value>冰霜属性 +{0}</value></data>
+  <data name="Mix.Bonus.Life" xml:space="preserve"><value>生命 +{0}</value></data>
+  <data name="Mix.Bonus.LifeRegen" xml:space="preserve"><value>生命恢复 +{0}</value></data>
+  <data name="Mix.Bonus.Lightning" xml:space="preserve"><value>闪电属性 +{0}</value></data>
+  <data name="Mix.Bonus.Mana" xml:space="preserve"><value>魔法 +{0}</value></data>
+  <data name="Mix.Bonus.ManaRegen" xml:space="preserve"><value>魔法恢复 +{0}</value></data>
+  <data name="Mix.Bonus.MoveSpeed" xml:space="preserve"><value>移动速度 +{0}</value></data>
+  <data name="Mix.Bonus.Organic" xml:space="preserve"><value>生物属性 +{0}</value></data>
+  <data name="Mix.Bonus.Poison" xml:space="preserve"><value>毒素属性 +{0}</value></data>
+  <data name="Mix.Bonus.Stamina" xml:space="preserve"><value>耐力 +{0}</value></data>
+  <data name="Mix.Bonus.StaminaRegen" xml:space="preserve"><value>耐力恢复 +{0}</value></data>
+  <data name="Mix.CannotMix" xml:space="preserve"><value>此物品无法合成</value></data>
+  <data name="Mix.Failed" xml:space="preserve"><value>物品合成失败</value></data>
+  <data name="Mix.Reconstructed" xml:space="preserve"><value>物品已重铸。</value></data>
+  <data name="Mix.Refined" xml:space="preserve"><value>符石已精炼为力量之球。</value></data>
+  <data name="Mix.Result" xml:space="preserve"><value>物品合成结果：{0}</value></data>
+  <data name="MixReset.CannotReset" xml:space="preserve"><value>只有合成过的物品才能重置。</value></data>
+  <data name="MixReset.Done" xml:space="preserve"><value>物品的合成属性已重置。</value></data>
+  <data name="MixReset.ItemFirst" xml:space="preserve"><value>请先放入已合成的物品。</value></data>
+  <data name="Npc.Bought" xml:space="preserve"><value>已购买。</value></data>
+  <data name="Npc.Destination" xml:space="preserve"><value>{0}  {1} 金币</value></data>
+  <data name="Npc.DestinationLevel" xml:space="preserve"><value>{0}  {1} 金币  (Lv {2})</value></data>
+  <data name="Npc.Repaired" xml:space="preserve"><value>已修理。</value></data>
+  <data name="Npc.Sold" xml:space="preserve"><value>已出售。</value></data>
+  <data name="Npc.Teleporting" xml:space="preserve"><value>正在传送...</value></data>
+  <data name="Npc.WhereTo" xml:space="preserve"><value>你想去哪里？</value></data>
+  <data name="NpcService.Aging" xml:space="preserve"><value>强化</value></data>
+  <data name="NpcService.Alchemy" xml:space="preserve"><value>炼金</value></data>
+  <data name="NpcService.BlessCastle" xml:space="preserve"><value>祝福城堡</value></data>
+  <data name="NpcService.Broadcast" xml:space="preserve"><value>广播</value></data>
+  <data name="NpcService.Clan" xml:space="preserve"><value>公会</value></data>
+  <data name="NpcService.Crafting" xml:space="preserve"><value>制造</value></data>
+  <data name="NpcService.DonationBox" xml:space="preserve"><value>捐赠箱</value></data>
+  <data name="NpcService.Donations" xml:space="preserve"><value>捐赠</value></data>
+  <data name="NpcService.Event" xml:space="preserve"><value>活动</value></data>
+  <data name="NpcService.EventQuest" xml:space="preserve"><value>活动任务</value></data>
+  <data name="NpcService.ItemDelivery" xml:space="preserve"><value>物品递送</value></data>
+  <data name="NpcService.Mixing" xml:space="preserve"><value>合成</value></data>
+  <data name="NpcService.MixtureReset" xml:space="preserve"><value>重置合成</value></data>
+  <data name="NpcService.PrizeDraw" xml:space="preserve"><value>抽奖</value></data>
+  <data name="NpcService.PuzzleExchange" xml:space="preserve"><value>拼图兑换</value></data>
+  <data name="NpcService.Quest" xml:space="preserve"><value>任务</value></data>
+  <data name="NpcService.Service" xml:space="preserve"><value>服务</value></data>
+  <data name="NpcService.Shop" xml:space="preserve"><value>商店</value></data>
+  <data name="NpcService.SkillMaster" xml:space="preserve"><value>技能训练</value></data>
+  <data name="NpcService.Smelting" xml:space="preserve"><value>熔炼</value></data>
+  <data name="NpcService.StarPoints" xml:space="preserve"><value>星点</value></data>
+  <data name="NpcService.Survey" xml:space="preserve"><value>调查问卷</value></data>
+  <data name="NpcService.Teleport" xml:space="preserve"><value>传送</value></data>
+  <data name="NpcService.Warehouse" xml:space="preserve"><value>仓库</value></data>
+  <data name="NpcService.WarpGate" xml:space="preserve"><value>传送门</value></data>
+  <data name="PersonalShop.BuyItem" xml:space="preserve"><value>购买此物品吗？</value></data>
+  <data name="PersonalShop.CancelRegister" xml:space="preserve"><value>取消上架吗？</value></data>
+  <data name="PersonalShop.NoRoom" xml:space="preserve"><value>商店没有空间放置此物品</value></data>
+  <data name="PersonalShop.NothingToSell" xml:space="preserve"><value>没有可出售的物品了</value></data>
+  <data name="PersonalShop.OnSale" xml:space="preserve"><value>出售中</value></data>
+  <data name="PersonalShop.PriceValue" xml:space="preserve"><value>价格：{0}</value></data>
+  <data name="PersonalShop.Register" xml:space="preserve"><value>确定要上架</value></data>
+  <data name="PersonalShop.Register2" xml:space="preserve"><value>设置该售价吗？</value></data>
+  <data name="PersonalShop.SignTitle" xml:space="preserve"><value>商店信息</value></data>
+  <data name="PersonalShop.TakeBack" xml:space="preserve"><value>点击：取回</value></data>
+  <data name="PersonalShop.UnitPrice" xml:space="preserve"><value>单件售价</value></data>
+  <data name="PersonalShop.UnitPrice2" xml:space="preserve"><value>是多少？</value></data>
+  <data name="PersonalShop.UnitPriceValue" xml:space="preserve"><value>单件售价：{0}</value></data>
+  <data name="Pet.Dismissed" xml:space="preserve"><value>宠物已解散</value></data>
+  <data name="Premium.ExperienceUp" xml:space="preserve"><value>经验值提升 {0}%</value></data>
+  <data name="Premium.FightsBeside" xml:space="preserve"><value>在你身旁并肩作战</value></data>
+  <data name="Premium.ManaRecharging" xml:space="preserve"><value>每次击中恢复魔法</value></data>
+  <data name="Premium.ManaReduce" xml:space="preserve"><value>魔法消耗减少 {0}%</value></data>
+  <data name="Premium.MightOfAwell" xml:space="preserve"><value>负重上限增加 {0}</value></data>
+  <data name="Premium.Mute" xml:space="preserve"><value>攻击力 +10%</value></data>
+  <data name="Premium.Phoenix" xml:space="preserve"><value>经验值 +20%，掉率 +50%</value></data>
+  <data name="Premium.StaminaReduce" xml:space="preserve"><value>耐力消耗减少 {0}%</value></data>
+  <data name="Premium.ThirdEyes" xml:space="preserve"><value>额外掉落概率 +{0}%</value></data>
+  <data name="Premium.Vampiric" xml:space="preserve"><value>每次击中恢复生命</value></data>
+  <data name="Progression.ConnectionError" xml:space="preserve"><value>连接错误。重试前请检查角色状态。</value></data>
+  <data name="Progression.Saved" xml:space="preserve"><value>已保存</value></data>
+  <data name="Progression.Saving" xml:space="preserve"><value>正在保存...</value></data>
+  <data name="Puzzle.Exchange" xml:space="preserve"><value>兑换此物品吗？</value></data>
+  <data name="Puzzle.Help" xml:space="preserve"><value>将一套拼图的八块碎片在背包拼图板上拼好，然后带给我。</value></data>
+  <data name="Puzzle.Title" xml:space="preserve"><value>已完成的拼图</value></data>
+  <data name="Request.ConnectionError" xml:space="preserve"><value>连接错误，请重试。</value></data>
+  <data name="Resource.Life" xml:space="preserve"><value>生命</value></data>
+  <data name="Resource.Mana" xml:space="preserve"><value>魔法</value></data>
+  <data name="Resource.Stamina" xml:space="preserve"><value>耐力</value></data>
+  <data name="Restart.Field" xml:space="preserve"><value> 在原地复活吗？</value></data>
+  <data name="Restart.NoExperience" xml:space="preserve"><value> 经验不足</value></data>
+  <data name="Restart.NoExperience2" xml:space="preserve"><value> 无法在原地复活</value></data>
+  <data name="Restart.Penalty" xml:space="preserve"><value> 惩罚(金币/经验) 1%</value></data>
+  <data name="Restart.Quit" xml:space="preserve"><value> 退出游戏？</value></data>
+  <data name="Restart.Town" xml:space="preserve"><value> 返回城镇复活吗？</value></data>
+  <data name="Settings.AntiAliasing" xml:space="preserve"><value>抗锯齿：{0}</value></data>
+  <data name="Settings.AntiAliasingMsaa" xml:space="preserve"><value>抗锯齿：MSAA {0}x</value></data>
+  <data name="Settings.AntiAliasingOff" xml:space="preserve"><value>抗锯齿：关</value></data>
+  <data name="Settings.RenderScale" xml:space="preserve"><value>渲染缩放：{0}%</value></data>
+  <data name="Settings.RenderScaleNeedsTaa" xml:space="preserve"><value>渲染缩放：{0}%（未开启 TAA 时按 100% 渲染）</value></data>
+  <data name="Settings.BackgroundFps" xml:space="preserve"><value>后台帧率：{0}</value></data>
+  <data name="Settings.BackgroundFpsForeground" xml:space="preserve"><value>后台帧率：同前台上限</value></data>
+  <data name="Settings.Clouds" xml:space="preserve"><value>云层：{0}</value></data>
+  <data name="Settings.Clouds.High" xml:space="preserve"><value>高</value></data>
+  <data name="Settings.Clouds.Low" xml:space="preserve"><value>低</value></data>
+  <data name="Settings.Clouds.Medium" xml:space="preserve"><value>中</value></data>
+  <data name="Settings.Clouds.Off" xml:space="preserve"><value>关</value></data>
+  <data name="Settings.Frequency" xml:space="preserve"><value>刷新率：{0} Hz（0 = 自动）</value></data>
+  <data name="Settings.FrequencyDesktop" xml:space="preserve"><value>刷新率：桌面默认</value></data>
+  <data name="Settings.Hint" xml:space="preserve"><value>左键：下一项   Shift+左键：上一项</value></data>
+  <data name="Settings.Language" xml:space="preserve"><value>语言：{0}</value></data>
+  <data name="Settings.MaxFps" xml:space="preserve"><value>最大帧率：{0}</value></data>
+  <data name="Settings.MaxFpsUnlimited" xml:space="preserve"><value>最大帧率：无限制</value></data>
+  <data name="Settings.Monitor" xml:space="preserve"><value>显示器：{0}</value></data>
+  <data name="Settings.MonitorCurrent" xml:space="preserve"><value>显示器：当前</value></data>
+  <data name="Settings.MusicOff" xml:space="preserve"><value>背景音乐：关</value></data>
+  <data name="Settings.MusicOn" xml:space="preserve"><value>背景音乐：开</value></data>
+  <data name="Settings.NamePlatesClassic" xml:space="preserve"><value>名牌样式：经典</value></data>
+  <data name="Settings.NamePlatesCompact" xml:space="preserve"><value>名牌样式：紧凑</value></data>
+  <data name="Settings.NeedsAttention" xml:space="preserve"><value>设置存在异常，请查看客户端日志。</value></data>
+  <data name="Settings.Quality" xml:space="preserve"><value>画质：{0}</value></data>
+  <data name="Settings.Quality.Custom" xml:space="preserve"><value>自定义</value></data>
+  <data name="Settings.Quality.High" xml:space="preserve"><value>高</value></data>
+  <data name="Settings.Quality.Low" xml:space="preserve"><value>低</value></data>
+  <data name="Settings.Quality.Medium" xml:space="preserve"><value>中</value></data>
+  <data name="Settings.Quality.Ultra" xml:space="preserve"><value>极高</value></data>
+  <data name="Settings.Resolution" xml:space="preserve"><value>分辨率：{0} x {1}</value></data>
+  <data name="Settings.ResolutionDesktop" xml:space="preserve"><value>分辨率：桌面默认</value></data>
+  <data name="Settings.ShadowAnimation" xml:space="preserve"><value>阴影动画：{0} Hz</value></data>
+  <data name="Settings.ShadowAnimationEveryFrame" xml:space="preserve"><value>阴影动画：每帧</value></data>
+  <data name="Settings.ShadowsOff" xml:space="preserve"><value>阴影：关</value></data>
+  <data name="Settings.ShadowsOn" xml:space="preserve"><value>阴影：开</value></data>
+  <data name="Settings.SkyClassic" xml:space="preserve"><value>天空：经典</value></data>
+  <data name="Settings.SkyRealistic" xml:space="preserve"><value>天空：写实</value></data>
+  <data name="Settings.SoundOff" xml:space="preserve"><value>音效：关</value></data>
+  <data name="Settings.SoundOn" xml:space="preserve"><value>音效：开</value></data>
+  <data name="Settings.SunShadow" xml:space="preserve"><value>阳光阴影：{0}</value></data>
+  <data name="Settings.TargetHealthAlways" xml:space="preserve"><value>目标血量：始终显示（含百分比）</value></data>
+  <data name="Settings.TargetHealthClassic" xml:space="preserve"><value>目标血量：经典（首次受击后）</value></data>
+  <data name="Settings.Title" xml:space="preserve"><value>设置</value></data>
+  <data name="Settings.VSyncOff" xml:space="preserve"><value>垂直同步：关</value></data>
+  <data name="Settings.VSyncOn" xml:space="preserve"><value>垂直同步：开</value></data>
+  <data name="Settings.WeatherOff" xml:space="preserve"><value>天气：关</value></data>
+  <data name="Settings.WeatherOn" xml:space="preserve"><value>天气：开</value></data>
+  <data name="Settings.Window" xml:space="preserve"><value>窗口模式：{0}</value></data>
+  <data name="Settings.WindowMode.Borderless" xml:space="preserve"><value>无边框</value></data>
+  <data name="Settings.WindowMode.Fullscreen" xml:space="preserve"><value>全屏</value></data>
+  <data name="Settings.WindowMode.Windowed" xml:space="preserve"><value>窗口</value></data>
+  <data name="Shop.ClickBuy" xml:space="preserve"><value>点击：购买</value></data>
+  <data name="Shop.DoesNotBuy" xml:space="preserve"><value>商店不收购此物品</value></data>
+  <data name="Shop.Mobile" xml:space="preserve"><value>随身商店</value></data>
+  <data name="Shop.NotDamaged" xml:space="preserve"><value>无需修理</value></data>
+  <data name="Shop.Price" xml:space="preserve"><value>价格：{0} 金币</value></data>
+  <data name="Shop.RepairCost" xml:space="preserve"><value>修理费：{0} 金币</value></data>
+  <data name="Shop.SellsFor" xml:space="preserve"><value>售价 {0} 金币</value></data>
+  <data name="Siege.Crystals" xml:space="preserve"><value>水晶塔 {0}/{1}</value></data>
+  <data name="Siege.DoorDown" xml:space="preserve"><value>城门已攻破</value></data>
+  <data name="Siege.DoorStands" xml:space="preserve"><value>城门完好</value></data>
+  <data name="Siege.Ended" xml:space="preserve"><value>祝福城堡攻城战已结束。</value></data>
+  <data name="Siege.EndedText" xml:space="preserve"><value>片刻之后，所有非守城公会的玩家将被送回城堡地图起点。</value></data>
+  <data name="Siege.HeldBy" xml:space="preserve"><value>占领公会：{0}</value></data>
+  <data name="Siege.League" xml:space="preserve"><value>祝福城堡联赛</value></data>
+  <data name="Siege.NoOwner" xml:space="preserve"><value>当前无公会占领城堡</value></data>
+  <data name="Siege.Title" xml:space="preserve"><value>祝福城堡</value></data>
+  <data name="Siege.Won" xml:space="preserve"><value>你的公会占领了祝福城堡！</value></data>
+  <data name="Siege.WonText" xml:space="preserve"><value>恭喜获胜！直到下次攻城战之前，此城堡归你的公会所有。会长可找城堡管家设置税率与公会技能。</value></data>
+  <data name="Skill.AlreadyActive" xml:space="preserve"><value>该效果仍在生效中。</value></data>
+  <data name="Skill.CannotUse" xml:space="preserve"><value>当前无法使用该技能。</value></data>
+  <data name="Skill.InVillage" xml:space="preserve"><value>城镇中无法使用技能。</value></data>
+  <data name="Skill.InvalidTarget" xml:space="preserve"><value>没有适合该技能的有效目标。</value></data>
+  <data name="Skill.LearnFirst" xml:space="preserve"><value>请先在技能导师处学习该技能。</value></data>
+  <data name="Skill.NotEnoughMana" xml:space="preserve"><value>魔法不足。</value></data>
+  <data name="Skill.NotEnoughStamina" xml:space="preserve"><value>耐力不足。</value></data>
+  <data name="Skill.NotReady" xml:space="preserve"><value>技能尚未冷却完毕。</value></data>
+  <data name="Skill.OutOfRange" xml:space="preserve"><value>目标超出范围。</value></data>
+  <data name="Skill.TargetAggressive" xml:space="preserve"><value>{0}：主动攻击附近任何敌人。</value></data>
+  <data name="Skill.TargetFocused" xml:space="preserve"><value>{0}：仅攻击你的当前目标。</value></data>
+  <data name="Skill.WeaponNotAllowed" xml:space="preserve"><value>使用此技能需要更换武器。</value></data>
+  <data name="SkillInfo.Absorbs" xml:space="preserve"><value>使用 {1} 吸收 {0}% 伤害</value></data>
+  <data name="SkillInfo.AddingRate" xml:space="preserve"><value>附加概率 {0}%</value></data>
+  <data name="SkillInfo.Allies" xml:space="preserve"><value>{0} 范围内的盟友</value></data>
+  <data name="SkillInfo.AlliesShare" xml:space="preserve"><value>{0} 范围内的盟友（{1}%）</value></data>
+  <data name="SkillInfo.Area" xml:space="preserve"><value>范围 {0}{1}</value></data>
+  <data name="SkillInfo.AreaBox" xml:space="preserve"><value>范围 {0} x {1}{2}</value></data>
+  <data name="SkillInfo.AttackRating" xml:space="preserve"><value>命中率 {0}</value></data>
+  <data name="SkillInfo.AttackRatingPercent" xml:space="preserve"><value>命中率 {0}%</value></data>
   <data name="SkillInfo.BroodBonus" xml:space="preserve"><value>{0} {1}%</value></data>
-  <data name="SkillInfo.ByRelatedRank" xml:space="preserve"><value>{0} conforme o rank de uma habilidade relacionada</value></data>
-  <data name="SkillInfo.Chain" xml:space="preserve"><value>Corrente de {0}, elo {1}</value></data>
-  <data name="SkillInfo.Charm" xml:space="preserve"><value>Sucesso {0}%, vida {1}%</value></data>
-  <data name="SkillInfo.Critical" xml:space="preserve"><value>Crítico {0}%</value></data>
-  <data name="SkillInfo.Damage" xml:space="preserve"><value>Dano {0}-{1}</value></data>
-  <data name="SkillInfo.DamageElement" xml:space="preserve"><value>Dano {0}-{1} de {2}</value></data>
-  <data name="SkillInfo.DamagePercent" xml:space="preserve"><value>Dano {0}%</value></data>
-  <data name="SkillInfo.Drains" xml:space="preserve"><value>Drena {0}% da vida máxima</value></data>
-  <data name="SkillInfo.Duration" xml:space="preserve"><value>Duração {0} s</value></data>
+  <data name="SkillInfo.ByRelatedRank" xml:space="preserve"><value>{0}（随相关技能等级提升）</value></data>
+  <data name="SkillInfo.Chain" xml:space="preserve"><value>连锁 {0} 次，传导 {1}</value></data>
+  <data name="SkillInfo.Charm" xml:space="preserve"><value>成功率 {0}%，生命 {1}%</value></data>
+  <data name="SkillInfo.Critical" xml:space="preserve"><value>暴击率 {0}%</value></data>
+  <data name="SkillInfo.Damage" xml:space="preserve"><value>伤害 {0}-{1}</value></data>
+  <data name="SkillInfo.DamageElement" xml:space="preserve"><value>伤害 {0}-{1}（{2}）</value></data>
+  <data name="SkillInfo.DamagePercent" xml:space="preserve"><value>伤害 {0}%</value></data>
+  <data name="SkillInfo.Drains" xml:space="preserve"><value>消耗 {0}% 最大生命</value></data>
+  <data name="SkillInfo.Duration" xml:space="preserve"><value>持续时间 {0} 秒</value></data>
   <data name="SkillInfo.Enchant" xml:space="preserve"><value>{0} +{1}-{2}</value></data>
-  <data name="SkillInfo.Guard" xml:space="preserve"><value>{0}% do dano de {1} vira vida</value></data>
-  <data name="SkillInfo.GuardBlocked" xml:space="preserve"><value>{0}% do dano bloqueado de {1} vira vida</value></data>
-  <data name="SkillInfo.Heals" xml:space="preserve"><value>Cura {0}-{1} (+ arma / 3, espírito)</value></data>
-  <data name="SkillInfo.Hits" xml:space="preserve"><value>{0} golpes</value></data>
-  <data name="SkillInfo.PlusLevel" xml:space="preserve"><value>{0} + nível/{1}</value></data>
-  <data name="SkillInfo.Range" xml:space="preserve"><value>Alcance {0}</value></data>
-  <data name="SkillInfo.RangeAdded" xml:space="preserve"><value>Alcance +{0}</value></data>
-  <data name="SkillInfo.Reflects" xml:space="preserve"><value>Reflete {0}% dos ataques de {1}</value></data>
-  <data name="SkillInfo.Revive" xml:space="preserve"><value>Chance de reviver {0}%, vida {1}%</value></data>
-  <data name="SkillInfo.ShareChance" xml:space="preserve"><value>Chance de {0}%: {1}% da vida</value></data>
-  <data name="SkillInfo.Shots" xml:space="preserve"><value>{0} disparos</value></data>
-  <data name="SkillInfo.Sparks" xml:space="preserve"><value>Até {0} faíscas</value></data>
-  <data name="SkillInfo.StrikesEvery" xml:space="preserve"><value>Ataca a cada {0} s</value></data>
-  <data name="SkillInfo.Summon" xml:space="preserve"><value>{0}: dano {1}-{2}, vida {3}</value></data>
-  <data name="SkillInfo.Targets" xml:space="preserve"><value>, {0} alvos</value></data>
-  <data name="SkillWindow.AnyWeapon" xml:space="preserve"><value>Qualquer arma</value></data>
-  <data name="SkillWindow.BasicAttack" xml:space="preserve"><value>Ataque básico</value></data>
-  <data name="SkillWindow.BasicAttackBind" xml:space="preserve"><value>Segure o botão + F1-F8 para vincular.</value></data>
-  <data name="SkillWindow.BasicAttackSelect" xml:space="preserve"><value>Solte o botão esquerdo ou direito para selecionar.</value></data>
-  <data name="SkillWindow.Cost" xml:space="preserve"><value>Rank {0}: MP {1} | SP {2}</value></data>
-  <data name="SkillWindow.EitherMouse" xml:space="preserve"><value>Botão esquerdo ou direito</value></data>
-  <data name="SkillWindow.ElitePoints" xml:space="preserve"><value>Pontos de elite : {0}</value></data>
-  <data name="SkillWindow.Equipment" xml:space="preserve"><value>Equipamento: {0}</value></data>
-  <data name="SkillWindow.Learned" xml:space="preserve"><value>Rank aprendido {0} / {1}</value></data>
-  <data name="SkillWindow.LeftMouse" xml:space="preserve"><value>Botão esquerdo</value></data>
-  <data name="SkillWindow.Level" xml:space="preserve"><value>Nv {0}</value></data>
-  <data name="SkillWindow.NoCost" xml:space="preserve"><value>Sem custo de ativação</value></data>
-  <data name="SkillWindow.NoPoints" xml:space="preserve"><value>Pontos de habilidade insuficientes</value></data>
-  <data name="SkillWindow.NoPoints2" xml:space="preserve"><value>para aprender ou praticar</value></data>
-  <data name="SkillWindow.OnlyLeft" xml:space="preserve"><value>{0} só pode ser usada com o botão esquerdo do mouse.</value></data>
-  <data name="SkillWindow.OnlyRight" xml:space="preserve"><value>{0} só pode ser usada com o botão direito do mouse.</value></data>
-  <data name="SkillWindow.Passive" xml:space="preserve"><value> | Passiva</value></data>
-  <data name="SkillWindow.PassiveSkill" xml:space="preserve"><value>Habilidade passiva</value></data>
-  <data name="SkillWindow.PlaceHint" xml:space="preserve"><value> | Clique para pôr num botão do mouse, F1-F8 segurando para vincular</value></data>
-  <data name="SkillWindow.Recharge" xml:space="preserve"><value> | Recarga {0} s</value></data>
-  <data name="SkillWindow.RightMouse" xml:space="preserve"><value>Botão direito</value></data>
-  <data name="SkillWindow.SelectSkill" xml:space="preserve"><value>Selecione uma habilidade ou magia</value></data>
-  <data name="SkillWindow.SkillPoints" xml:space="preserve"><value>Pontos de habilidade : {0}</value></data>
-  <data name="SkillWindow.ToLearn" xml:space="preserve"><value>para aprender ou treinar</value></data>
-  <data name="SkillWindow.TrainPrice" xml:space="preserve"><value>Rank {0}: {1} de ouro</value></data>
-  <data name="SkillWindow.TrainTitle" xml:space="preserve"><value>Treinar habilidade/magia</value></data>
-  <data name="SkillWindow.Unavailable" xml:space="preserve"><value>Indisponível nesta versão</value></data>
-  <data name="SkillWindow.Unlearned" xml:space="preserve"><value>Não aprendida | Prévia do rank 1</value></data>
-  <data name="Smelt.CannotSmelt" xml:space="preserve"><value>Só três minérios ou cristais do mesmo tipo e o sheltom deles podem ser fundidos.</value></data>
-  <data name="Smelt.Done" xml:space="preserve"><value>A fundição foi concluída.</value></data>
-  <data name="Smelt.Failed" xml:space="preserve"><value>A fundição do item falhou.</value></data>
-  <data name="Smelt.NotSame" xml:space="preserve"><value>Estes não são minérios ou cristais do mesmo tipo.</value></data>
-  <data name="Stat.Absorption" xml:space="preserve"><value>Absorção</value></data>
-  <data name="Stat.AbsorptionVsUndead" xml:space="preserve"><value>Absorção contra mortos-vivos</value></data>
-  <data name="Stat.Agility" xml:space="preserve"><value>Agilidade</value></data>
-  <data name="Stat.ArmorDefence" xml:space="preserve"><value>Defesa da armadura</value></data>
-  <data name="Stat.AttackMotionSpeed" xml:space="preserve"><value>Velocidade do movimento de ataque</value></data>
-  <data name="Stat.AttackRange" xml:space="preserve"><value>Alcance</value></data>
-  <data name="Stat.AttackRating" xml:space="preserve"><value>Taxa de ataque</value></data>
-  <data name="Stat.AttackSpeed" xml:space="preserve"><value>Velocidade de ataque</value></data>
-  <data name="Stat.BlockChance" xml:space="preserve"><value>Chance de bloqueio</value></data>
-  <data name="Stat.CompanionDamage" xml:space="preserve"><value>Dano do companheiro</value></data>
-  <data name="Stat.CriticalChance" xml:space="preserve"><value>Chance de crítico</value></data>
-  <data name="Stat.CriticalChanceTaken" xml:space="preserve"><value>Chance de crítico sofrida</value></data>
-  <data name="Stat.CriticalDamage" xml:space="preserve"><value>Dano crítico</value></data>
-  <data name="Stat.DamageDealt" xml:space="preserve"><value>Dano causado</value></data>
-  <data name="Stat.DamageMax" xml:space="preserve"><value>Dano máximo</value></data>
-  <data name="Stat.DamageMin" xml:space="preserve"><value>Dano mínimo</value></data>
-  <data name="Stat.DamageTaken" xml:space="preserve"><value>Dano recebido</value></data>
-  <data name="Stat.DamageVsUndead" xml:space="preserve"><value>Dano contra mortos-vivos</value></data>
-  <data name="Stat.Defence" xml:space="preserve"><value>Defesa</value></data>
-  <data name="Stat.Evasion" xml:space="preserve"><value>Esquiva</value></data>
-  <data name="Stat.ForceOrbDamage" xml:space="preserve"><value>Poder da Force Orb</value></data>
-  <data name="Stat.HealingTaken" xml:space="preserve"><value>Cura recebida</value></data>
-  <data name="Stat.HitDamage" xml:space="preserve"><value>Dano por golpe</value></data>
-  <data name="Stat.HitDamageMax" xml:space="preserve"><value>Dano máximo por golpe</value></data>
-  <data name="Stat.HitDamageMin" xml:space="preserve"><value>Dano mínimo por golpe</value></data>
-  <data name="Stat.LifeCostPerAttack" xml:space="preserve"><value>Custo de vida por ataque</value></data>
-  <data name="Stat.LifeLeech" xml:space="preserve"><value>Roubo de vida</value></data>
-  <data name="Stat.LifeRegen" xml:space="preserve"><value>Regeneração de vida (décimos/s)</value></data>
-  <data name="Stat.ManaLeech" xml:space="preserve"><value>Roubo de mana</value></data>
-  <data name="Stat.ManaRegen" xml:space="preserve"><value>Regeneração de mana (décimos/s)</value></data>
-  <data name="Stat.MaxLife" xml:space="preserve"><value>Vida máxima</value></data>
-  <data name="Stat.MaxMana" xml:space="preserve"><value>Mana máxima</value></data>
-  <data name="Stat.MaxStamina" xml:space="preserve"><value>Stamina máxima</value></data>
-  <data name="Stat.MonsterSight" xml:space="preserve"><value>Visão dos monstros</value></data>
-  <data name="Stat.MoveSpeed" xml:space="preserve"><value>Velocidade</value></data>
-  <data name="Stat.MoveSpeedUnbound" xml:space="preserve"><value>Velocidade sem limite</value></data>
-  <data name="Stat.NextHitDamage" xml:space="preserve"><value>Dano do próximo golpe</value></data>
-  <data name="Stat.NormalAttackWeaponDamage" xml:space="preserve"><value>Dano da arma no ataque normal</value></data>
-  <data name="Stat.NormalAttackWeaponMax" xml:space="preserve"><value>Máximo da arma no ataque normal</value></data>
-  <data name="Stat.ResistAll" xml:space="preserve"><value>Todas as resistências</value></data>
-  <data name="Stat.ResistBionic" xml:space="preserve"><value>Resistência orgânica</value></data>
-  <data name="Stat.ResistEarth" xml:space="preserve"><value>Resistência à terra</value></data>
-  <data name="Stat.ResistFire" xml:space="preserve"><value>Resistência ao fogo</value></data>
-  <data name="Stat.ResistIce" xml:space="preserve"><value>Resistência ao gelo</value></data>
-  <data name="Stat.ResistLightning" xml:space="preserve"><value>Resistência a raio</value></data>
-  <data name="Stat.ResistPoison" xml:space="preserve"><value>Resistência a veneno</value></data>
-  <data name="Stat.ResistWater" xml:space="preserve"><value>Resistência à água</value></data>
-  <data name="Stat.ResistWind" xml:space="preserve"><value>Resistência ao vento</value></data>
-  <data name="Stat.SkillDamageTaken" xml:space="preserve"><value>Dano de habilidades recebido</value></data>
-  <data name="Stat.SkillManaCost" xml:space="preserve"><value>Custo de mana das habilidades</value></data>
-  <data name="Stat.SpellDamage" xml:space="preserve"><value>Poder mágico</value></data>
-  <data name="Stat.SpellPower" xml:space="preserve"><value>Dano mágico</value></data>
-  <data name="Stat.Spirit" xml:space="preserve"><value>Espírito</value></data>
-  <data name="Stat.StaminaRegen" xml:space="preserve"><value>Regeneração de stamina</value></data>
-  <data name="Stat.Strength" xml:space="preserve"><value>Força</value></data>
-  <data name="Stat.WeaponDamagePercent" xml:space="preserve"><value>Dano da arma</value></data>
-  <data name="Status.CharacterSelect" xml:space="preserve"><value>Seleção de personagem</value></data>
-  <data name="Status.CrystalPet" xml:space="preserve"><value>Mascote invocado que ajuda você na batalha</value></data>
-  <data name="Status.LifeBooster" xml:space="preserve"><value>Aumenta a vida em {0}%</value></data>
-  <data name="Status.Loading" xml:space="preserve"><value>Carregando…</value></data>
-  <data name="Status.ManaBooster" xml:space="preserve"><value>Aumenta a mana em {0}%</value></data>
-  <data name="Status.Opening" xml:space="preserve"><value>Abertura: {0}</value></data>
-  <data name="Status.SavingAndDisconnecting" xml:space="preserve"><value>Salvando e desconectando…</value></data>
-  <data name="Status.SkillDelay" xml:space="preserve"><value>As habilidades recarregam em meio segundo</value></data>
-  <data name="Status.StaminaBooster" xml:space="preserve"><value>Aumenta a stamina em {0}%</value></data>
-  <data name="TeleportCore.Page" xml:space="preserve"><value>[Teleport Core - Página {0}]</value></data>
-  <data name="TeleportCore.Row" xml:space="preserve"><value>{0}. {1} (Nv {2})</value></data>
-  <data name="TeleportCore.Title" xml:space="preserve"><value>TELEPORTE</value></data>
-  <data name="Time.Days" xml:space="preserve"><value>{0} dias</value></data>
-  <data name="Time.Hours" xml:space="preserve"><value>{0} horas</value></data>
-  <data name="Time.OneDay" xml:space="preserve"><value>1 dia</value></data>
-  <data name="Time.OneHour" xml:space="preserve"><value>1 hora</value></data>
-  <data name="Time.Seconds" xml:space="preserve"><value>{0}s</value></data>
-  <data name="Trade.Gold" xml:space="preserve"><value>você quer trocar?</value></data>
-  <data name="Usable.AgingArmlet" xml:space="preserve"><value>o bracelete</value></data>
-  <data name="Usable.AgingArmor" xml:space="preserve"><value>a armadura ou manto</value></data>
-  <data name="Usable.AgingBoots" xml:space="preserve"><value>as botas</value></data>
-  <data name="Usable.AgingGloves" xml:space="preserve"><value>as luvas</value></data>
-  <data name="Usable.AgingShield" xml:space="preserve"><value>o escudo ou orbe</value></data>
-  <data name="Usable.AgingWeapon" xml:space="preserve"><value>a arma</value></data>
-  <data name="Usable.BigHead" xml:space="preserve"><value>Deixa sua cabeça grande por {0} minutos.</value></data>
-  <data name="Usable.CastleOnly" xml:space="preserve"><value>Somente no Bless Castle</value></data>
-  <data name="Usable.ClanOnly" xml:space="preserve"><value>Somente membros do clã</value></data>
-  <data name="Usable.ClanPet" xml:space="preserve"><value>Invoca {0} para o seu clã.</value></data>
-  <data name="Usable.ClanTeleport" xml:space="preserve"><value>Teleporta até um membro do clã</value></data>
-  <data name="Usable.CriticalScroll" xml:space="preserve"><value>Aumento de {0}%</value></data>
-  <data name="Usable.CriticalScroll2" xml:space="preserve"><value>no ataque crítico.</value></data>
-  <data name="Usable.Duration" xml:space="preserve"><value>Duração: {0}</value></data>
-  <data name="Usable.EvasionScroll" xml:space="preserve"><value>Aumento de {0}% na</value></data>
-  <data name="Usable.EvasionScroll2" xml:space="preserve"><value>chance de esquiva.</value></data>
-  <data name="Usable.FemaleOnly" xml:space="preserve"><value>Somente personagens femininas</value></data>
-  <data name="Usable.Fireworks" xml:space="preserve"><value>Fogos de artifício iluminam o céu ao seu redor.</value></data>
-  <data name="Usable.Gift" xml:space="preserve"><value>Abra para receber um presente.</value></data>
-  <data name="Usable.Gravity" xml:space="preserve"><value>Capacidade de carga +{0}</value></data>
-  <data name="Usable.GravityUses" xml:space="preserve"><value>(até {0} usos)</value></data>
-  <data name="Usable.Hair" xml:space="preserve"><value>Muda seu cabelo para o tipo {0}.</value></data>
-  <data name="Usable.Invulnerability" xml:space="preserve"><value>Fica invencível pelo tempo definido.</value></data>
-  <data name="Usable.Invulnerability2" xml:space="preserve"><value>O poder de ataque cai pela metade.</value></data>
-  <data name="Usable.LevelFrom" xml:space="preserve"><value>Nível req.: {0}+</value></data>
-  <data name="Usable.LevelRange" xml:space="preserve"><value>Nível req.: {0}-{1}</value></data>
-  <data name="Usable.MaleOnly" xml:space="preserve"><value>Somente personagens masculinos</value></data>
-  <data name="Usable.Mature" xml:space="preserve"><value>Amadurece {0} envelhecido(a) que você usa.</value></data>
-  <data name="Usable.Mercenary" xml:space="preserve"><value>Invoca {0} para guardar</value></data>
-  <data name="Usable.Mercenary2" xml:space="preserve"><value>o castelo durante um cerco.</value></data>
-  <data name="Usable.Merchant" xml:space="preserve"><value>Abre uma loja que compra e conserta.</value></data>
-  <data name="Usable.OrbDamage" xml:space="preserve"><value>Poder de ataque adicional: {0}</value></data>
-  <data name="Usable.OrbPercent" xml:space="preserve"><value>Poder de ataque adicional: {0}%</value></data>
-  <data name="Usable.Pet" xml:space="preserve"><value>Invoca {0} para lutar por você</value></data>
-  <data name="Usable.Pet2" xml:space="preserve"><value>por {0} minutos, mais tempo em níveis maiores.</value></data>
-  <data name="Usable.PuzzleBag" xml:space="preserve"><value>Revele a peça de quebra-cabeça por {0} de ouro.</value></data>
-  <data name="Usable.PuzzleBoard" xml:space="preserve"><value>Monte o conjunto no tabuleiro do quebra-cabeça.</value></data>
-  <data name="Usable.PuzzlePiece" xml:space="preserve"><value>Peça {0} de {1} do quebra-cabeça</value></data>
-  <data name="Usable.Recall" xml:space="preserve"><value>Retorna para {0}</value></data>
-  <data name="Usable.Redistributed" xml:space="preserve"><value>sejam redistribuídos.</value></data>
-  <data name="Usable.ResetAttribute" xml:space="preserve"><value>Retorna {0} ao valor inicial</value></data>
-  <data name="Usable.ResetAttribute2" xml:space="preserve"><value>e devolve seus pontos de atributo.</value></data>
-  <data name="Usable.ResetBoth" xml:space="preserve"><value>Permite que os pontos de atributo/habilidade</value></data>
-  <data name="Usable.ResetSkills" xml:space="preserve"><value>Permite que os pontos de habilidade</value></data>
-  <data name="Usable.ResetStats" xml:space="preserve"><value>Permite que os pontos de atributo</value></data>
-  <data name="Usable.Restoration" xml:space="preserve"><value>Revive você onde caiu</value></data>
-  <data name="Usable.Restoration2" xml:space="preserve"><value>{0} segundos após morrer no castelo.</value></data>
-  <data name="Usable.Restores" xml:space="preserve"><value>Restaura vida, mana e stamina.</value></data>
-  <data name="Usable.SoccerHead" xml:space="preserve"><value>Dá a você uma cabeça de bola de futebol por {0}.</value></data>
-  <data name="Usable.SoulStone" xml:space="preserve"><value>Liberta uma alma hostil por {0} minutos.</value></data>
-  <data name="Usable.TeleportCore" xml:space="preserve"><value>Teleporta você para o mapa que escolher.</value></data>
-  <data name="Usable.TrainTier" xml:space="preserve"><value>Treina por completo as habilidades do tier {0} da classe.</value></data>
-  <data name="Usable.UnionCoreName" xml:space="preserve"><value>Nome: {0}</value></data>
-  <data name="Usable.VirtualLife" xml:space="preserve"><value>Vida virtual nv. {0}</value></data>
-  <data name="WingGate.MoveThere" xml:space="preserve"><value>ir para lá?</value></data>
-  <data name="WingGate.Title" xml:space="preserve"><value>Portal</value></data>
-  <data name="Workbench.TakeBack" xml:space="preserve"><value>Clique direito: retirar</value></data>
+  <data name="SkillInfo.Guard" xml:space="preserve"><value>将 {1} 伤害的 {0}% 转化为生命</value></data>
+  <data name="SkillInfo.GuardBlocked" xml:space="preserve"><value>将格挡后的 {1} 伤害的 {0}% 转化为生命</value></data>
+  <data name="SkillInfo.Heals" xml:space="preserve"><value>治疗 {0}-{1}（+ 武器 / 3，精神）</value></data>
+  <data name="SkillInfo.Hits" xml:space="preserve"><value>{0} 次攻击</value></data>
+  <data name="SkillInfo.PlusLevel" xml:space="preserve"><value>{0} + 等级/{1}</value></data>
+  <data name="SkillInfo.Range" xml:space="preserve"><value>射程 {0}</value></data>
+  <data name="SkillInfo.RangeAdded" xml:space="preserve"><value>射程 +{0}</value></data>
+  <data name="SkillInfo.Reflects" xml:space="preserve"><value>反弹 {1} 攻击的 {0}%</value></data>
+  <data name="SkillInfo.Revive" xml:space="preserve"><value>复活概率 {0}%，生命 {1}%</value></data>
+  <data name="SkillInfo.ShareChance" xml:space="preserve"><value>{0}% 概率：{1}% 生命</value></data>
+  <data name="SkillInfo.Shots" xml:space="preserve"><value>{0} 发</value></data>
+  <data name="SkillInfo.Sparks" xml:space="preserve"><value>最多 {0} 道电弧</value></data>
+  <data name="SkillInfo.StrikesEvery" xml:space="preserve"><value>每 {0} 秒攻击一次</value></data>
+  <data name="SkillInfo.Summon" xml:space="preserve"><value>{0}：伤害 {1}-{2}，生命 {3}</value></data>
+  <data name="SkillInfo.Targets" xml:space="preserve"><value>，{0} 个目标</value></data>
+  <data name="SkillWindow.AnyWeapon" xml:space="preserve"><value>任意武器</value></data>
+  <data name="SkillWindow.BasicAttack" xml:space="preserve"><value>普通攻击</value></data>
+  <data name="SkillWindow.BasicAttackBind" xml:space="preserve"><value>按住按键 + F1-F8 进行绑定。</value></data>
+  <data name="SkillWindow.BasicAttackSelect" xml:space="preserve"><value>松开鼠标左键或右键进行选择。</value></data>
+  <data name="SkillWindow.Cost" xml:space="preserve"><value>等级 {0}：魔法 {1} | 耐力 {2}</value></data>
+  <data name="SkillWindow.EitherMouse" xml:space="preserve"><value>鼠标左键或右键</value></data>
+  <data name="SkillWindow.ElitePoints" xml:space="preserve"><value>精英技能点 : {0}</value></data>
+  <data name="SkillWindow.Equipment" xml:space="preserve"><value>装备需求：{0}</value></data>
+  <data name="SkillWindow.Learned" xml:space="preserve"><value>已学习 {0} / {1}</value></data>
+  <data name="SkillWindow.LeftMouse" xml:space="preserve"><value>鼠标左键</value></data>
+  <data name="SkillWindow.Level" xml:space="preserve"><value>Lv {0}</value></data>
+  <data name="SkillWindow.NoCost" xml:space="preserve"><value>无消耗</value></data>
+  <data name="SkillWindow.NoPoints" xml:space="preserve"><value>技能点不足</value></data>
+  <data name="SkillWindow.NoPoints2" xml:space="preserve"><value>无法学习或修炼</value></data>
+  <data name="SkillWindow.OnlyLeft" xml:space="preserve"><value>{0} 只能绑定到鼠标左键。</value></data>
+  <data name="SkillWindow.OnlyRight" xml:space="preserve"><value>{0} 只能绑定到鼠标右键。</value></data>
+  <data name="SkillWindow.Passive" xml:space="preserve"><value> | 被动</value></data>
+  <data name="SkillWindow.PassiveSkill" xml:space="preserve"><value>被动技能</value></data>
+  <data name="SkillWindow.PlaceHint" xml:space="preserve"><value> | 点击放入鼠标技能槽，按住时按 F1-F8 绑定快捷键</value></data>
+  <data name="SkillWindow.Recharge" xml:space="preserve"><value> | 冷却 {0} 秒</value></data>
+  <data name="SkillWindow.RightMouse" xml:space="preserve"><value>鼠标右键</value></data>
+  <data name="SkillWindow.SelectSkill" xml:space="preserve"><value>请选择一项技能或魔法</value></data>
+  <data name="SkillWindow.SkillPoints" xml:space="preserve"><value>技能点 : {0}</value></data>
+  <data name="SkillWindow.ToLearn" xml:space="preserve"><value>学习或训练</value></data>
+  <data name="SkillWindow.TrainPrice" xml:space="preserve"><value>等级 {0}：{1} 金币</value></data>
+  <data name="SkillWindow.TrainTitle" xml:space="preserve"><value>训练技能/魔法</value></data>
+  <data name="SkillWindow.Unavailable" xml:space="preserve"><value>此版本暂不可用</value></data>
+  <data name="SkillWindow.Unlearned" xml:space="preserve"><value>未学习 | 1 级预览</value></data>
+  <data name="Smelt.CannotSmelt" xml:space="preserve"><value>只有三个同种矿石或水晶及其对应的符石才能进行熔炼。</value></data>
+  <data name="Smelt.Done" xml:space="preserve"><value>熔炼已完成。</value></data>
+  <data name="Smelt.Failed" xml:space="preserve"><value>物品熔炼失败。</value></data>
+  <data name="Smelt.NotSame" xml:space="preserve"><value>这些不是同一种矿石或水晶。</value></data>
+  <data name="Stat.Absorption" xml:space="preserve"><value>吸收</value></data>
+  <data name="Stat.AbsorptionVsUndead" xml:space="preserve"><value>对不死族吸收</value></data>
+  <data name="Stat.Agility" xml:space="preserve"><value>敏捷</value></data>
+  <data name="Stat.ArmorDefence" xml:space="preserve"><value>护甲防御</value></data>
+  <data name="Stat.AttackMotionSpeed" xml:space="preserve"><value>攻击动作速度</value></data>
+  <data name="Stat.AttackRange" xml:space="preserve"><value>射程</value></data>
+  <data name="Stat.AttackRating" xml:space="preserve"><value>命中率</value></data>
+  <data name="Stat.AttackSpeed" xml:space="preserve"><value>攻击速度</value></data>
+  <data name="Stat.BlockChance" xml:space="preserve"><value>格挡概率</value></data>
+  <data name="Stat.CompanionDamage" xml:space="preserve"><value>召唤物伤害</value></data>
+  <data name="Stat.CriticalChance" xml:space="preserve"><value>暴击概率</value></data>
+  <data name="Stat.CriticalChanceTaken" xml:space="preserve"><value>被暴击概率</value></data>
+  <data name="Stat.CriticalDamage" xml:space="preserve"><value>暴击伤害</value></data>
+  <data name="Stat.DamageDealt" xml:space="preserve"><value>造成伤害</value></data>
+  <data name="Stat.DamageMax" xml:space="preserve"><value>最大伤害</value></data>
+  <data name="Stat.DamageMin" xml:space="preserve"><value>最小伤害</value></data>
+  <data name="Stat.DamageTaken" xml:space="preserve"><value>受到伤害</value></data>
+  <data name="Stat.DamageVsUndead" xml:space="preserve"><value>对不死族伤害</value></data>
+  <data name="Stat.Defence" xml:space="preserve"><value>防御</value></data>
+  <data name="Stat.Evasion" xml:space="preserve"><value>闪避</value></data>
+  <data name="Stat.ForceOrbDamage" xml:space="preserve"><value>力量之球威力</value></data>
+  <data name="Stat.HealingTaken" xml:space="preserve"><value>受到治疗</value></data>
+  <data name="Stat.HitDamage" xml:space="preserve"><value>命中伤害</value></data>
+  <data name="Stat.HitDamageMax" xml:space="preserve"><value>最大命中伤害</value></data>
+  <data name="Stat.HitDamageMin" xml:space="preserve"><value>最小命中伤害</value></data>
+  <data name="Stat.LifeCostPerAttack" xml:space="preserve"><value>每次攻击消耗生命</value></data>
+  <data name="Stat.LifeLeech" xml:space="preserve"><value>生命偷取</value></data>
+  <data name="Stat.LifeRegen" xml:space="preserve"><value>生命恢复（0.1/秒）</value></data>
+  <data name="Stat.ManaLeech" xml:space="preserve"><value>魔法偷取</value></data>
+  <data name="Stat.ManaRegen" xml:space="preserve"><value>魔法恢复（0.1/秒）</value></data>
+  <data name="Stat.MaxLife" xml:space="preserve"><value>最大生命</value></data>
+  <data name="Stat.MaxMana" xml:space="preserve"><value>最大魔法</value></data>
+  <data name="Stat.MaxStamina" xml:space="preserve"><value>最大耐力</value></data>
+  <data name="Stat.MonsterSight" xml:space="preserve"><value>怪物视野</value></data>
+  <data name="Stat.MoveSpeed" xml:space="preserve"><value>移动速度</value></data>
+  <data name="Stat.MoveSpeedUnbound" xml:space="preserve"><value>无限制移动速度</value></data>
+  <data name="Stat.NextHitDamage" xml:space="preserve"><value>下次命中伤害</value></data>
+  <data name="Stat.NormalAttackWeaponDamage" xml:space="preserve"><value>普攻武器伤害</value></data>
+  <data name="Stat.NormalAttackWeaponMax" xml:space="preserve"><value>普攻武器最大伤害</value></data>
+  <data name="Stat.ResistAll" xml:space="preserve"><value>全抗性</value></data>
+  <data name="Stat.ResistBionic" xml:space="preserve"><value>生物抗性</value></data>
+  <data name="Stat.ResistEarth" xml:space="preserve"><value>土属性抗性</value></data>
+  <data name="Stat.ResistFire" xml:space="preserve"><value>火属性抗性</value></data>
+  <data name="Stat.ResistIce" xml:space="preserve"><value>冰属性抗性</value></data>
+  <data name="Stat.ResistLightning" xml:space="preserve"><value>雷属性抗性</value></data>
+  <data name="Stat.ResistPoison" xml:space="preserve"><value>毒属性抗性</value></data>
+  <data name="Stat.ResistWater" xml:space="preserve"><value>水属性抗性</value></data>
+  <data name="Stat.ResistWind" xml:space="preserve"><value>风属性抗性</value></data>
+  <data name="Stat.SkillDamageTaken" xml:space="preserve"><value>受到技能伤害</value></data>
+  <data name="Stat.SkillManaCost" xml:space="preserve"><value>技能魔法消耗</value></data>
+  <data name="Stat.SpellDamage" xml:space="preserve"><value>法术强度</value></data>
+  <data name="Stat.SpellPower" xml:space="preserve"><value>法术伤害</value></data>
+  <data name="Stat.Spirit" xml:space="preserve"><value>精神</value></data>
+  <data name="Stat.StaminaRegen" xml:space="preserve"><value>耐力恢复</value></data>
+  <data name="Stat.Strength" xml:space="preserve"><value>力量</value></data>
+  <data name="Stat.WeaponDamagePercent" xml:space="preserve"><value>武器伤害</value></data>
+  <data name="Status.CharacterSelect" xml:space="preserve"><value>选择角色</value></data>
+  <data name="Status.CrystalPet" xml:space="preserve"><value>召唤出来的战斗支援宠物</value></data>
+  <data name="Status.LifeBooster" xml:space="preserve"><value>生命上限提高 {0}%</value></data>
+  <data name="Status.Loading" xml:space="preserve"><value>加载中…</value></data>
+  <data name="Status.ManaBooster" xml:space="preserve"><value>魔法上限提高 {0}%</value></data>
+  <data name="Status.Opening" xml:space="preserve"><value>正在打开：{0}</value></data>
+  <data name="Status.SavingAndDisconnecting" xml:space="preserve"><value>正在保存并断开连接…</value></data>
+  <data name="Status.SkillDelay" xml:space="preserve"><value>技能冷却缩短至半秒</value></data>
+  <data name="Status.StaminaBooster" xml:space="preserve"><value>耐力上限提高 {0}%</value></data>
+  <data name="TeleportCore.Page" xml:space="preserve"><value>[传送核心 - 第 {0} 页]</value></data>
+  <data name="TeleportCore.Row" xml:space="preserve"><value>{0}. {1} (Lv {2})</value></data>
+  <data name="TeleportCore.Title" xml:space="preserve"><value>传送</value></data>
+  <data name="Time.Days" xml:space="preserve"><value>{0} 天</value></data>
+  <data name="Time.Hours" xml:space="preserve"><value>{0} 小时</value></data>
+  <data name="Time.OneDay" xml:space="preserve"><value>1 天</value></data>
+  <data name="Time.OneHour" xml:space="preserve"><value>1 小时</value></data>
+  <data name="Time.Seconds" xml:space="preserve"><value>{0} 秒</value></data>
+  <data name="Trade.Gold" xml:space="preserve"><value>确定交易吗？</value></data>
+  <data name="Usable.AgingArmlet" xml:space="preserve"><value>护臂</value></data>
+  <data name="Usable.AgingArmor" xml:space="preserve"><value>护甲或长袍</value></data>
+  <data name="Usable.AgingBoots" xml:space="preserve"><value>靴子</value></data>
+  <data name="Usable.AgingGloves" xml:space="preserve"><value>手套</value></data>
+  <data name="Usable.AgingShield" xml:space="preserve"><value>盾牌或法球</value></data>
+  <data name="Usable.AgingWeapon" xml:space="preserve"><value>武器</value></data>
+  <data name="Usable.BigHead" xml:space="preserve"><value>使你的头部变大，持续 {0} 分钟。</value></data>
+  <data name="Usable.CastleOnly" xml:space="preserve"><value>仅限祝福城堡使用</value></data>
+  <data name="Usable.ClanOnly" xml:space="preserve"><value>仅限公会成员使用</value></data>
+  <data name="Usable.ClanPet" xml:space="preserve"><value>为你的公会召唤一只 {0}。</value></data>
+  <data name="Usable.ClanTeleport" xml:space="preserve"><value>传送到公会成员身边</value></data>
+  <data name="Usable.CriticalScroll" xml:space="preserve"><value>暴击率提升 {0}%</value></data>
+  <data name="Usable.CriticalScroll2" xml:space="preserve"><value>持续生效。</value></data>
+  <data name="Usable.Duration" xml:space="preserve"><value>持续时间：{0}</value></data>
+  <data name="Usable.EvasionScroll" xml:space="preserve"><value>闪避概率提升 {0}%</value></data>
+  <data name="Usable.EvasionScroll2" xml:space="preserve"><value>持续生效。</value></data>
+  <data name="Usable.FemaleOnly" xml:space="preserve"><value>仅限女性角色使用</value></data>
+  <data name="Usable.Fireworks" xml:space="preserve"><value>在你周围的天空绽放烟花。</value></data>
+  <data name="Usable.Gift" xml:space="preserve"><value>打开即可获得一份礼物。</value></data>
+  <data name="Usable.Gravity" xml:space="preserve"><value>负重上限 +{0}</value></data>
+  <data name="Usable.GravityUses" xml:space="preserve"><value>（最多使用 {0} 次）</value></data>
+  <data name="Usable.Hair" xml:space="preserve"><value>将发型更改为第 {0} 款。</value></data>
+  <data name="Usable.Invulnerability" xml:space="preserve"><value>在设定时间内进入无敌状态。</value></data>
+  <data name="Usable.Invulnerability2" xml:space="preserve"><value>期间攻击力减半。</value></data>
+  <data name="Usable.LevelFrom" xml:space="preserve"><value>需要等级：{0}+</value></data>
+  <data name="Usable.LevelRange" xml:space="preserve"><value>需要等级：{0}-{1}</value></data>
+  <data name="Usable.MaleOnly" xml:space="preserve"><value>仅限男性角色使用</value></data>
+  <data name="Usable.Mature" xml:space="preserve"><value>使穿戴中正在强化的 {0} 立即成熟。</value></data>
+  <data name="Usable.Mercenary" xml:space="preserve"><value>召唤一名 {0} 守卫</value></data>
+  <data name="Usable.Mercenary2" xml:space="preserve"><value>攻城战中的城堡。</value></data>
+  <data name="Usable.Merchant" xml:space="preserve"><value>打开一个收购和修理商店。</value></data>
+  <data name="Usable.OrbDamage" xml:space="preserve"><value>附加攻击力：{0}</value></data>
+  <data name="Usable.OrbPercent" xml:space="preserve"><value>附加攻击力%：{0}%</value></data>
+  <data name="Usable.Pet" xml:space="preserve"><value>召唤一只 {0} 为你作战</value></data>
+  <data name="Usable.Pet2" xml:space="preserve"><value>持续 {0} 分钟，等级越高持续越久。</value></data>
+  <data name="Usable.PuzzleBag" xml:space="preserve"><value>花费 {0} 金币揭晓其中的拼图碎片。</value></data>
+  <data name="Usable.PuzzleBoard" xml:space="preserve"><value>将整套碎片拼放在拼图板上。</value></data>
+  <data name="Usable.PuzzlePiece" xml:space="preserve"><value>拼图碎片 {0}/{1}</value></data>
+  <data name="Usable.Recall" xml:space="preserve"><value>回城至 {0}</value></data>
+  <data name="Usable.Redistributed" xml:space="preserve"><value>可供重新分配。</value></data>
+  <data name="Usable.ResetAttribute" xml:space="preserve"><value>将 {0} 还原为初始值</value></data>
+  <data name="Usable.ResetAttribute2" xml:space="preserve"><value>并返还其属性点。</value></data>
+  <data name="Usable.ResetBoth" xml:space="preserve"><value>重置属性点与技能点</value></data>
+  <data name="Usable.ResetSkills" xml:space="preserve"><value>重置技能点</value></data>
+  <data name="Usable.ResetStats" xml:space="preserve"><value>重置属性点</value></data>
+  <data name="Usable.Restoration" xml:space="preserve"><value>在倒下位置原地复活</value></data>
+  <data name="Usable.Restoration2" xml:space="preserve"><value>城堡内死亡 {0} 秒后生效。</value></data>
+  <data name="Usable.Restores" xml:space="preserve"><value>恢复生命、魔法和耐力。</value></data>
+  <data name="Usable.SoccerHead" xml:space="preserve"><value>将你的头部变成足球，持续 {0}。</value></data>
+  <data name="Usable.SoulStone" xml:space="preserve"><value>释放一个敌对灵魂，持续 {0} 分钟。</value></data>
+  <data name="Usable.TeleportCore" xml:space="preserve"><value>传送到你选择的地图。</value></data>
+  <data name="Usable.TrainTier" xml:space="preserve"><value>将 {0} 阶职业技能全部修炼至满级。</value></data>
+  <data name="Usable.UnionCoreName" xml:space="preserve"><value>绑定名称：{0}</value></data>
+  <data name="Usable.VirtualLife" xml:space="preserve"><value>虚幻生命 Lv {0}</value></data>
+  <data name="WingGate.MoveThere" xml:space="preserve"><value>传送到那里吗？</value></data>
+  <data name="WingGate.Title" xml:space="preserve"><value>传送门</value></data>
+  <data name="Workbench.TakeBack" xml:space="preserve"><value>右键：取回</value></data>
 </root>
