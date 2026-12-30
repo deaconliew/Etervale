@@ -51,12 +51,22 @@ jobs:
           SDK="${ANDROID_SDK_ROOT:-$ANDROID_HOME}"
           echo "ANDROID_SDK=$SDK" >> "$GITHUB_ENV"
           yes | "$SDK/cmdline-tools/latest/bin/sdkmanager" --licenses > /dev/null || true
-          "$SDK/cmdline-tools/latest/bin/sdkmanager" \
-            "platforms;android-36" \
-            "platforms;android-37" \
-            "build-tools;37.0.0" \
-            "ndk;27.2.12479018" \
-            "cmake;3.22.1"
+          SDKM="$SDK/cmdline-tools/latest/bin/sdkmanager"
+          "$SDKM" "platforms;android-36" "ndk;27.2.12479018" "cmake;3.22.1"
+          echo "=== Available android-37 / build-tools 37 ==="
+          "$SDKM" --list --channel=3 | grep -E "platforms;android-37|build-tools;37" || true
+          P37=$("$SDKM" --list --channel=3 | awk '{print $1}' | grep -E '^platforms;android-37(\.0)?$' | head -n1 || true)
+          if [ -z "$P37" ]; then
+            P37=$("$SDKM" --list --channel=3 | awk '{print $1}' | grep -E '^platforms;android-37' | head -n1 || true)
+          fi
+          BT37=$("$SDKM" --list --channel=3 | awk '{print $1}' | grep -E '^build-tools;37\.0\.0$' | head -n1 || true)
+          if [ -z "$BT37" ]; then
+            BT37=$("$SDKM" --list --channel=3 | awk '{print $1}' | grep -E '^build-tools;37' | head -n1 || true)
+          fi
+          echo "Selected: P37=$P37 BT37=$BT37"
+          if [ -n "$P37" ]; then "$SDKM" --channel=3 "$P37"; fi
+          if [ -n "$BT37" ]; then "$SDKM" --channel=3 "$BT37"; fi
+          echo "BUILD_TOOLS_VER=${BT37#build-tools;}" >> "$GITHUB_ENV"
 
       - name: Download Noto Sans SC font for UI.spritefont
         shell: bash
@@ -85,7 +95,7 @@ jobs:
             --sdk "$ANDROID_SDK"
             --ndk "$ANDROID_SDK/ndk/27.2.12479018"
             --jdk "$JAVA_HOME"
-            --build-tools "37.0.0"
+            --build-tools "${BUILD_TOOLS_VER:-37.0.0}"
             --configuration "${{ inputs.configuration }}"
           )
           if [ "${{ inputs.local_server }}" = "true" ]; then
