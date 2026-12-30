@@ -9,7 +9,7 @@ on:
         options:
           - Debug
           - Release
-        default: Debug
+        default: Release
       local_server:
         description: "Enable offline local server"
         type: boolean
@@ -67,6 +67,20 @@ jobs:
           if [ -n "$P37" ]; then "$SDKM" --channel=3 "$P37"; fi
           if [ -n "$BT37" ]; then "$SDKM" --channel=3 "$BT37"; fi
           echo "BUILD_TOOLS_VER=${BT37#build-tools;}" >> "$GITHUB_ENV"
+          echo "=== Installed platforms ==="
+          ls -la "$SDK/platforms"
+          echo "=== Installed build-tools ==="
+          ls -la "$SDK/build-tools"
+          if [ ! -f "$SDK/platforms/android-37/android.jar" ]; then
+            P37_DIR=$(find "$SDK/platforms" -maxdepth 1 -type d -name "android-37*" | head -n1 || true)
+            if [ -n "$P37_DIR" ] && [ -f "$P37_DIR/android.jar" ]; then
+              ln -sfn "$P37_DIR" "$SDK/platforms/android-37"
+              echo "Linked android-37 -> $P37_DIR"
+            fi
+          fi
+          if [ ! -f "$SDK/platforms/android-37/android.jar" ]; then
+            echo "WARNING: android-37/android.jar still missing after sdkmanager."
+          fi
 
       - name: Download Noto Sans SC font for UI.spritefont
         shell: bash
@@ -98,7 +112,7 @@ jobs:
             --build-tools "${BUILD_TOOLS_VER:-37.0.0}"
             --configuration "${{ inputs.configuration }}"
           )
-          if [ "${{ inputs.local_server }}" = "true" ]; then
+          if [ "${{ inputs.local_server }}" = "true" ] && [ "${{ inputs.configuration }}" = "Release" ]; then
             ARGS+=(--local-server)
           fi
           python3 Android/tools/build_apk.py "${ARGS[@]}"
