@@ -61,7 +61,7 @@ public sealed partial class MainActivity : Activity
 
         var subtitle = new TextView(this)
         {
-            Text = "O teu mundo, a tua aventura.",
+            Text = "你的世界，你的冒险。",
             TextSize = 15,
             Gravity = Android.Views.GravityFlags.Center
         };
@@ -100,26 +100,26 @@ public sealed partial class MainActivity : Activity
             return button;
         }
 
-        var offline = Choice("Jogar offline",
-            "Continuar a aventura no teu próprio mundo.");
+        var offline = Choice("离线游玩",
+            "在你的本地世界中继续冒险。");
 
         var shareLan = new CheckBox(this)
         {
-            Text = "Permitir amigos na rede local"
+            Text = "允许局域网好友加入"
         };
 
         shareLan.SetTextColor(foreground);
         shareLan.SetPadding(Dp(8), 0, 0, Dp(12));
         column.AddView(shareLan);
 
-        var multiplayer = Choice("Multijogador local",
-            "Entrar no mundo de um amigo por IP.");
+        var multiplayer = Choice("局域网联机",
+            "通过 IP 加入好友的世界。");
 
-        var online = Choice("Jogar online",
-            "Conectar a um servidor Etervale.");
+        var online = Choice("在线联机",
+            "连接到 Etervale 服务器。");
 
-        var characters = Choice("Gerir personagens",
-            "Importar e exportar — Criar, importar e exportar.");
+        var characters = Choice("管理角色",
+            "创建、导入与导出角色备份。");
 
 #if ETERVALE_LOCAL_SERVER
         characters.Click += async (_, _) =>
@@ -144,7 +144,7 @@ public sealed partial class MainActivity : Activity
 
 #if !ETERVALE_LOCAL_SERVER
         offline.Enabled = shareLan.Enabled = characters.Enabled = false;
-        status.Text += " — Mundo local e gestão de contas não incluídos nesta compilação.";
+        status.Text += " — 当前构建未包含本地世界与账号管理。";
 #endif
 
         async Task LaunchAsync(bool local, bool lan, string? endpoint = null)
@@ -162,7 +162,7 @@ public sealed partial class MainActivity : Activity
 #else
             if (local)
             {
-                status.Text = "O servidor local não está incluído nesta compilação.";
+                status.Text = "当前构建未包含本地服务器。";
                 return;
             }
 #endif
@@ -190,7 +190,7 @@ public sealed partial class MainActivity : Activity
 #if ETERVALE_LOCAL_SERVER
                 if (local)
                 {
-                    status.Text = "A iniciar servidor local...";
+                    status.Text = "正在启动本地服务器...";
                     LauncherTrace("local.host.start");
                     localHost = await Task.Run(() => EtervaleAndroidServer.StartAsync(privateRoot, assetRoot, lan));
                     LauncherTrace("local.host.ready");
@@ -200,7 +200,7 @@ public sealed partial class MainActivity : Activity
                     }
                     if (lan && !await ShowLanAddressAsync(privateRoot))
                     {
-                        status.Text = "Mundo local cancelado.";
+                        status.Text = "已取消启动本地世界。";
                         return;
                     }
                     using var certificate = System.Security.Cryptography.X509Certificates.X509CertificateLoader.LoadPkcs12FromFile(
@@ -305,7 +305,7 @@ public sealed partial class MainActivity : Activity
 
             var addressLabel = new TextView(this)
             {
-                Text = "Endereço do servidor"
+                Text = "服务器地址"
             };
 
             var pinLabel = new TextView(this)
@@ -410,7 +410,7 @@ public sealed partial class MainActivity : Activity
 
                     if (string.IsNullOrWhiteSpace(value))
                         throw new ArgumentException(
-                            "Não existe uma ligação copiada.");
+                            "剪贴板中没有可用的连接地址。");
 
                     FillConnection(value);
                     message.Text = "Ligação importada.";
@@ -423,7 +423,7 @@ public sealed partial class MainActivity : Activity
 
             var copy = new Button(this)
             {
-                Text = "Copiar ligação"
+                Text = "复制连接"
             };
 
             copy.SetAllCaps(false);
@@ -443,7 +443,7 @@ public sealed partial class MainActivity : Activity
 
             var play = new Button(this)
             {
-                Text = "Jogar"
+                Text = "进入游戏"
             };
 
             play.SetAllCaps(false);
@@ -463,7 +463,7 @@ public sealed partial class MainActivity : Activity
             var builder = new AlertDialog.Builder(this);
             builder.SetTitle(lan ? "Mundo de um amigo" : "Servidor Etervale");
             builder.SetView(formScroll);
-            builder.SetNegativeButton("Cancelar", (_, _) => { });
+            builder.SetNegativeButton("取消", (_, _) => { });
 
             var dialog = builder.Show();
 
@@ -651,7 +651,7 @@ public sealed partial class MainActivity : Activity
 
             var copy = new Button(this)
             {
-                Text = "Copiar ligação"
+                Text = "复制连接"
             };
 
             copy.SetAllCaps(false);
@@ -673,7 +673,7 @@ public sealed partial class MainActivity : Activity
         {
             panel.AddView(new TextView(this)
             {
-                Text = "Nenhum endereço IPv4 disponível. Liga-te à rede local."
+                Text = "未检测到可用 IPv4 地址，请先连接局域网。"
             });
         }
 
@@ -686,12 +686,12 @@ public sealed partial class MainActivity : Activity
         var builder = new AlertDialog.Builder(this);
         builder.SetTitle("Partilhar mundo");
         builder.SetMessage(
-            "Escolhe o endereço da tua rede local e partilha a ligação completa.");
+            "选择你的局域网地址并分享完整连接。");
         builder.SetView(scroll);
         builder.SetCancelable(false);
-        builder.SetNegativeButton("Cancelar",
+        builder.SetNegativeButton("取消",
             (_, _) => result.TrySetResult(false));
-        builder.SetPositiveButton("Entrar no mundo",
+        builder.SetPositiveButton("进入世界",
             (_, _) => result.TrySetResult(true));
         builder.Show();
 

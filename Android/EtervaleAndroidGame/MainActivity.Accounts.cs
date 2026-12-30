@@ -74,9 +74,9 @@ public sealed partial class MainActivity
             return;
         }
         var builder = new AlertDialog.Builder(this);
-        builder.SetTitle("Contas e personagens");
+        builder.SetTitle("账号与角色");
         builder.SetMessage(message);
-        builder.SetPositiveButton("OK", (_, _) => { });
+        builder.SetPositiveButton("确定", (_, _) => { });
         builder.Show();
     }
 
@@ -86,7 +86,7 @@ public sealed partial class MainActivity
         var builder = new AlertDialog.Builder(this);
         builder.SetTitle(title);
         builder.SetItems(choices, (_, args) => completion.TrySetResult(args.Which));
-        builder.SetNegativeButton("Cancelar", (_, _) => completion.TrySetResult(-1));
+        builder.SetNegativeButton("取消", (_, _) => completion.TrySetResult(-1));
         var dialog = builder.Create() ?? throw new InvalidOperationException("Dialog unavailable.");
         dialog.DismissEvent += (_, _) => completion.TrySetResult(-1);
         dialog.Show();
@@ -98,14 +98,14 @@ public sealed partial class MainActivity
         var completion = new TaskCompletionSource<(string, string)?>(TaskCreationOptions.RunContinuationsAsynchronously);
         var panel = new LinearLayout(this) { Orientation = Orientation.Vertical };
         panel.SetPadding(24, 12, 24, 12);
-        var user = new EditText(this) { Hint = "Conta", InputType = Android.Text.InputTypes.ClassText | Android.Text.InputTypes.TextVariationVisiblePassword };
+        var user = new EditText(this) { Hint = "账号", InputType = Android.Text.InputTypes.ClassText | Android.Text.InputTypes.TextVariationVisiblePassword };
         user.SetSingleLine(true);
         var password = new EditText(this) { Hint = newAccount ? "Nova password (mín. 8 caracteres)" : "Password", InputType = Android.Text.InputTypes.ClassText | Android.Text.InputTypes.TextVariationPassword };
         password.SetSingleLine(true);
         var confirm = new EditText(this) { Hint = "Confirmar password", InputType = Android.Text.InputTypes.ClassText | Android.Text.InputTypes.TextVariationPassword };
         confirm.SetSingleLine(true);
         var message = new TextView(this);
-        var submit = new Button(this) { Text = newAccount ? "Criar conta" : "Continuar" };
+        var submit = new Button(this) { Text = newAccount ? "创建账号" : "继续" };
         submit.SetAllCaps(false);
         panel.AddView(user);
         panel.AddView(password);
@@ -120,7 +120,7 @@ public sealed partial class MainActivity
         var builder = new AlertDialog.Builder(this);
         builder.SetTitle(title);
         builder.SetView(scroll);
-        builder.SetNegativeButton("Cancelar", (_, _) => completion.TrySetResult(null));
+        builder.SetNegativeButton("取消", (_, _) => completion.TrySetResult(null));
         var dialog = builder.Create() ?? throw new InvalidOperationException("Dialog unavailable.");
         dialog.DismissEvent += (_, _) => completion.TrySetResult(null);
         submit.Click += (_, _) =>
@@ -129,7 +129,7 @@ public sealed partial class MainActivity
             var secret = password.Text ?? "";
             if (newAccount && (!AccountRegistration.IsValid(name, secret) || secret != confirm.Text))
             {
-                message.Text = "Conta: 3–32 letras ASCII, números, _ ou -. Password: mínimo 8 caracteres; confirma a password.";
+                message.Text = "账号：3–32 位英文字母、数字、_ 或 -；密码：至少 8 位并确认密码。";
                 return;
             }
             if (name.Length == 0 || secret.Length == 0)
@@ -160,7 +160,7 @@ public sealed partial class MainActivity
             LauncherTrace("remote.tls.probe.start");
             await AccountRegistrationClient.ProbeAsync(endpoint);
             LauncherTrace("remote.tls.probe.ok");
-            var choice = await AccountChoice("Servidor TLS validado", ["Entrar com conta existente", "Criar conta remota"]);
+            var choice = await AccountChoice("TLS 安全服务器", ["使用已有账号登录", "注册远程账号"]);
             if (choice == 0)
             {
                 return true;
@@ -169,7 +169,7 @@ public sealed partial class MainActivity
             {
                 return false;
             }
-            var credentials = await AccountCredentials("Criar conta remota", true);
+            var credentials = await AccountCredentials("注册远程账号", true);
             if (credentials is not { } value)
             {
                 return false;
@@ -179,10 +179,10 @@ public sealed partial class MainActivity
             LauncherTrace($"remote.register.result={result}");
             if (result != LoginFailure.None)
             {
-                AccountMessage("Registo recusado. O servidor pode ter o registo desativado, estar ocupado ou a conta já existir.");
+                AccountMessage("注册被拒绝：服务器可能关闭了注册、正忙或账号已存在。");
                 return false;
             }
-            return await AccountChoice("Conta criada. Entra com as novas credenciais no ecrã de login.", ["Jogar"]) == 0;
+            return await AccountChoice("账号创建成功，请使用新账号密码登录。", ["进入游戏"]) == 0;
         }
         catch (Exception ex)
         {
@@ -199,7 +199,7 @@ public sealed partial class MainActivity
 #if ETERVALE_LOCAL_SERVER
     private async Task<bool> CreateLocalAccountAsync()
     {
-        var credentials = await AccountCredentials("Criar conta local", true);
+        var credentials = await AccountCredentials("创建本地账号", true);
         if (credentials is not { } value)
         {
             return false;
@@ -225,9 +225,9 @@ public sealed partial class MainActivity
             LauncherTrace($"local.account.database exists={File.Exists(LocalWorldDatabase)}");
             if (!File.Exists(LocalWorldDatabase))
             {
-                throw new InvalidOperationException("A base de dados do mundo local ainda não está instalada.\n" + _dbImportNote);
+                throw new InvalidOperationException("本地世界数据库尚未安装。\n" + _dbImportNote);
             }
-            var choice = await AccountChoice("Mundo local", ["Entrar com conta existente", "Criar conta local"]);
+            var choice = await AccountChoice("本地世界", ["使用已有账号登录", "创建本地账号"]);
             if (choice == 0)
             {
                 return true;
@@ -240,7 +240,7 @@ public sealed partial class MainActivity
             {
                 return false;
             }
-            return await AccountChoice("Conta criada. Entra com as novas credenciais.", ["Jogar"]) == 0;
+            return await AccountChoice("账号创建成功，请使用新账号密码进入。", ["进入游戏"]) == 0;
         }
         catch (Exception ex)
         {
@@ -263,7 +263,7 @@ public sealed partial class MainActivity
         _accountOperation = true;
         try
         {
-            var choice = await AccountChoice("Gerir contas e personagens", ["Criar conta local", "Importar conta e personagens", "Exportar conta e personagens"]);
+            var choice = await AccountChoice("管理账号与角色", ["创建本地账号", "导入账号与角色", "导出账号与角色"]);
             if (choice < 0)
             {
                 return;
@@ -271,19 +271,19 @@ public sealed partial class MainActivity
             EnsureLocalWorldDatabase();
             if (!File.Exists(LocalWorldDatabase))
             {
-                throw new InvalidOperationException("A base de dados do mundo local ainda não está instalada.\n" + _dbImportNote);
+                throw new InvalidOperationException("本地世界数据库尚未安装。\n" + _dbImportNote);
             }
             LocalAccountTransfer.RequireNoPendingSaves(Path.Combine(LocalWorldRoot, "save-journal"));
             if (choice == 0)
             {
                 if (await CreateLocalAccountAsync())
                 {
-                    AccountMessage("Conta criada. Escolhe Jogar offline e entra com as novas credenciais.");
+                    AccountMessage("账号创建成功，请返回选择“离线游玩”并登录。");
                 }
             }
             else if (choice == 1)
             {
-                if (await AccountChoice("Importa apenas backups de uma origem que controlas. Será criada uma conta nova; nada será substituído.", ["Escolher ficheiro JSON"]) != 0)
+                if (await AccountChoice("请仅导入可信来源的备份文件。导入将创建新账号，不会覆盖原有数据。", ["选择 JSON 文件"]) != 0)
                 {
                     return;
                 }
@@ -292,7 +292,7 @@ public sealed partial class MainActivity
                 {
                     return;
                 }
-                var credentials = await AccountCredentials("Conta de destino", true);
+                var credentials = await AccountCredentials("目标账号", true);
                 if (credentials is not { } value)
                 {
                     return;
@@ -302,11 +302,11 @@ public sealed partial class MainActivity
                     using var input = ContentResolver?.OpenInputStream(uri) ?? throw new IOException("Cannot open backup.");
                     return LocalAccountTransfer.Import(LocalWorldDatabase, LocalAccountTransfer.ReadFile(input), value.User, value.Password);
                 });
-                AccountMessage($"Importação concluída: {count} personagens. Entra no mundo local com a nova conta.");
+                AccountMessage($"导入完成：共 {count} 个角色。请使用新账号进入本地世界。");
             }
             else if (choice == 2)
             {
-                var credentials = await AccountCredentials("Exportar conta local", false);
+                var credentials = await AccountCredentials("导出本地账号", false);
                 if (credentials is not { } value)
                 {
                     return;
@@ -323,7 +323,7 @@ public sealed partial class MainActivity
                     output.Write(bytes);
                     output.Flush();
                 });
-                AccountMessage("Backup exportado. Guarda-o num local seguro.");
+                AccountMessage("备份已导出，请妥善保存。");
             }
         }
         catch (Exception ex)
