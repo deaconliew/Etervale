@@ -20,33 +20,49 @@ public sealed partial class MainActivity
     private string LocalWorldRoot => Path.Combine(FilesDir!.AbsolutePath, "local-server");
     private string LocalWorldDatabase => Path.Combine(LocalWorldRoot, "pristontale.db");
 
+    private string _dbImportNote = "";
+
     private void EnsureLocalWorldDatabase()
     {
         if (File.Exists(LocalWorldDatabase))
         {
+            _dbImportNote = "already-exists";
             return;
         }
-        var extRoot = GetExternalFilesDir(null)?.AbsolutePath;
-        if (string.IsNullOrEmpty(extRoot))
+        var extRoot = GetExternalFilesDir(null)?.AbsolutePath ?? "";
+        var candidates = new List<string>();
+        if (!string.IsNullOrEmpty(extRoot))
         {
-            return;
+            candidates.Add(Path.Combine(extRoot, "pristontale.db"));
+            candidates.Add(Path.Combine(extRoot, "assets", "pristontale.db"));
+            candidates.Add(Path.Combine(extRoot, "local-world-import.db"));
         }
+        candidates.Add("/storage/emulated/0/Android/data/com.etervale.game/files/pristontale.db");
+        candidates.Add("/storage/emulated/0/Download/pristontale.db");
+
         Directory.CreateDirectory(LocalWorldRoot);
-        foreach (var candidate in new[]
+        var notes = new List<string>();
+        foreach (var candidate in candidates.Distinct())
         {
-            Path.Combine(extRoot, "pristontale.db"),
-            Path.Combine(extRoot, "assets", "pristontale.db"),
-            Path.Combine(extRoot, "local-world-import.db")
-        })
-        {
-            if (File.Exists(candidate))
+            try
             {
+                if (!File.Exists(candidate))
+                {
+                    notes.Add($"miss:{candidate}");
+                    continue;
+                }
                 var tmp = LocalWorldDatabase + ".new";
                 File.Copy(candidate, tmp, overwrite: true);
                 File.Move(tmp, LocalWorldDatabase, overwrite: true);
+                _dbImportNote = $"ok:{candidate}";
                 return;
             }
+            catch (Exception ex)
+            {
+                notes.Add($"err:{candidate}:{ex.GetType().Name}:{ex.Message}");
+            }
         }
+        _dbImportNote = string.Join(" | ", notes);
     }
 
 #endif
@@ -209,7 +225,7 @@ public sealed partial class MainActivity
             LauncherTrace($"local.account.database exists={File.Exists(LocalWorldDatabase)}");
             if (!File.Exists(LocalWorldDatabase))
             {
-                throw new InvalidOperationException("A base de dados do mundo local ainda não está instalada. Consulta a documentação.");
+                throw new InvalidOperationException("A base de dados do mundo local ainda não está instalada.\n" + _dbImportNote);
             }
             var choice = await AccountChoice("Mundo local", ["Entrar com conta existente", "Criar conta local"]);
             if (choice == 0)
@@ -255,7 +271,7 @@ public sealed partial class MainActivity
             EnsureLocalWorldDatabase();
             if (!File.Exists(LocalWorldDatabase))
             {
-                throw new InvalidOperationException("A base de dados do mundo local ainda não está instalada. Consulta a documentação de instalação.");
+                throw new InvalidOperationException("A base de dados do mundo local ainda não está instalada.\n" + _dbImportNote);
             }
             LocalAccountTransfer.RequireNoPendingSaves(Path.Combine(LocalWorldRoot, "save-journal"));
             if (choice == 0)
