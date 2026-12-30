@@ -6,10 +6,10 @@ internal static class MobileMenuLayout
 {
     private static readonly (MobileShortcutAction Action, string Label)[] Entries =
     [
-        (MobileShortcutAction.Run, "Run"), (MobileShortcutAction.Edit, "Edit"), (MobileShortcutAction.Graphics, "Gfx"),
-        (MobileShortcutAction.Map, "Map"), (MobileShortcutAction.Inventory, "Inv"), (MobileShortcutAction.Skills, "Skills"),
-        (MobileShortcutAction.Status, "Stats"), (MobileShortcutAction.Quest, "Quest"), (MobileShortcutAction.Party, "Party"),
-        (MobileShortcutAction.System, "Menu"), (MobileShortcutAction.Item, "Item")
+        (MobileShortcutAction.Run, "跑"), (MobileShortcutAction.Edit, "编辑"), (MobileShortcutAction.Graphics, "画质"),
+        (MobileShortcutAction.Map, "地图"), (MobileShortcutAction.Inventory, "背包"), (MobileShortcutAction.Skills, "技能"),
+        (MobileShortcutAction.Status, "属性"), (MobileShortcutAction.Quest, "任务"), (MobileShortcutAction.Party, "组队"),
+        (MobileShortcutAction.System, "菜单"), (MobileShortcutAction.Item, "物品")
     ];
 
     internal static int Count => Entries.Length;

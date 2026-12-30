@@ -109,7 +109,7 @@ public sealed partial class GameplayHud
         }
         if (MobileBackAvailable)
         {
-            DrawMobileButton(MobileMenuLayout.TopButton(layout, 0), MobileChatActions ? "Cancel" : "Back");
+            DrawMobileButton(MobileMenuLayout.TopButton(layout, 0), MobileChatActions ? "Cancel" : "返回");
         }
         if (MobileChatActions)
         {
