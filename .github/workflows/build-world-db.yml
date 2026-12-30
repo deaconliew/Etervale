@@ -1,0 +1,64 @@
+name: Build Local World DB
+
+on:
+  workflow_dispatch:
+
+jobs:
+  build-db:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python and tools
+        shell: bash
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y p7zip-full sqlite3
+          pip install --quiet gdown
+
+      - name: Install .NET 11 SDK
+        shell: bash
+        run: |
+          curl -fsSL https://dot.net/v1/dotnet-install.sh -o /tmp/dotnet-install.sh
+          bash /tmp/dotnet-install.sh --channel 11.0 --install-dir "$HOME/.dotnet"
+          echo "$HOME/.dotnet" >> "$GITHUB_PATH"
+          echo "DOTNET_ROOT=$HOME/.dotnet" >> "$GITHUB_ENV"
+
+      - name: Download and extract assets.7z
+        shell: bash
+        run: |
+          mkdir -p /tmp/game-data
+          gdown "https://drive.google.com/uc?id=1b9z7PrSsWzTBY_O-uoIOw4bK-vwKq4p1" -O /tmp/game-data/assets.7z
+          7z x /tmp/game-data/assets.7z -o/tmp/game-data/ -y
+          ls -la /tmp/game-data/
+          ls -la /tmp/game-data/assets/ || true
+
+      - name: Run PristonTale.WorldImport
+        shell: bash
+        run: |
+          mkdir -p data
+          ASSETS_DIR="/tmp/game-data/assets"
+          if [ ! -d "$ASSETS_DIR/GameServer" ]; then
+            FOUND=$(find /tmp/game-data -maxdepth 3 -type d -name "GameServer" | head -n1)
+            ASSETS_DIR="$(dirname "$FOUND")"
+          fi
+          echo "Using ASSETS_DIR=$ASSETS_DIR"
+          dotnet build tools/PristonTale.WorldImport -c Release -m:1 -warnaserror
+          dotnet run --project tools/PristonTale.WorldImport -c Release --no-build -- import \
+            --sqlite data/android-local.db --source "$ASSETS_DIR/GameServer" --assets "$ASSETS_DIR"
+          dotnet run --project tools/PristonTale.WorldImport -c Release --no-build -- verify \
+            --sqlite data/android-local.db
+          sqlite3 data/android-local.db ".backup 'data/pristontale.db'"
+          sqlite3 data/pristontale.db "PRAGMA integrity_check;"
+          ls -lh data/pristontale.db
+          sha256sum data/pristontale.db
+
+      - name: Upload pristontale.db
+        uses: actions/upload-artifact@v4
+        with:
+          name: pristontale-db
+          path: data/pristontale.db
+          if-no-files-found: error

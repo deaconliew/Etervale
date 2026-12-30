@@ -20,6 +20,21 @@ internal static class EtervaleAndroidServer
 
         if (!File.Exists(db))
         {
+            var extRoot = Path.GetDirectoryName(assetsRoot.TrimEnd(Path.DirectorySeparatorChar, Path.AltDirectorySeparatorChar)) ?? "";
+            foreach (var candidate in new[] { Path.Combine(extRoot, "pristontale.db"), Path.Combine(assetsRoot, "pristontale.db"), Path.Combine(extRoot, "local-world-import.db") })
+            {
+                if (File.Exists(candidate))
+                {
+                    var tmp = db + ".new";
+                    File.Copy(candidate, tmp, overwrite: true);
+                    File.Move(tmp, db, overwrite: true);
+                    break;
+                }
+            }
+        }
+
+        if (!File.Exists(db))
+        {
             throw new FileNotFoundException("Local world database missing", db);
         }
 
