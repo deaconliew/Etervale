@@ -20,6 +20,35 @@ public sealed partial class MainActivity
     private string LocalWorldRoot => Path.Combine(FilesDir!.AbsolutePath, "local-server");
     private string LocalWorldDatabase => Path.Combine(LocalWorldRoot, "pristontale.db");
 
+    private void EnsureLocalWorldDatabase()
+    {
+        if (File.Exists(LocalWorldDatabase))
+        {
+            return;
+        }
+        var extRoot = GetExternalFilesDir(null)?.AbsolutePath;
+        if (string.IsNullOrEmpty(extRoot))
+        {
+            return;
+        }
+        Directory.CreateDirectory(LocalWorldRoot);
+        foreach (var candidate in new[]
+        {
+            Path.Combine(extRoot, "pristontale.db"),
+            Path.Combine(extRoot, "assets", "pristontale.db"),
+            Path.Combine(extRoot, "local-world-import.db")
+        })
+        {
+            if (File.Exists(candidate))
+            {
+                var tmp = LocalWorldDatabase + ".new";
+                File.Copy(candidate, tmp, overwrite: true);
+                File.Move(tmp, LocalWorldDatabase, overwrite: true);
+                return;
+            }
+        }
+    }
+
 #endif
 
     private void AccountMessage(string message)
@@ -176,6 +205,7 @@ public sealed partial class MainActivity
         _accountOperation = true;
         try
         {
+            EnsureLocalWorldDatabase();
             LauncherTrace($"local.account.database exists={File.Exists(LocalWorldDatabase)}");
             if (!File.Exists(LocalWorldDatabase))
             {
@@ -222,6 +252,7 @@ public sealed partial class MainActivity
             {
                 return;
             }
+            EnsureLocalWorldDatabase();
             if (!File.Exists(LocalWorldDatabase))
             {
                 throw new InvalidOperationException("A base de dados do mundo local ainda não está instalada. Consulta a documentação de instalação.");
