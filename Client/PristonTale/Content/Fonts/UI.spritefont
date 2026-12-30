@@ -9,3728 +9,5600 @@
     <DefaultCharacter>?</DefaultCharacter>
     <CharacterRegions>
       <CharacterRegion>
-        <Start>&#32;</Start>
-        <End>&#126;</End>
+        <Start> </Start>
+        <End>~</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#160;</Start>
-        <End>&#383;</End>
+        <Start> </Start>
+        <End>ſ</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#8192;</Start>
-        <End>&#8292;</End>
+        <Start> </Start>
+        <End>⁤</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#8298;</Start>
-        <End>&#8303;</End>
+        <Start>⁪</Start>
+        <End>⁯</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#12289;</Start>
-        <End>&#12290;</End>
+        <Start>、</Start>
+        <End>。</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#19968;</Start>
-        <End>&#19968;</End>
+        <Start>《</Start>
+        <End>》</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#19977;</Start>
-        <End>&#19979;</End>
+        <Start>一</Start>
+        <End>丁</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#19981;</Start>
-        <End>&#19982;</End>
+        <Start>万</Start>
+        <End>万</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#19987;</Start>
-        <End>&#19988;</End>
+        <Start>三</Start>
+        <End>下</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#19990;</Start>
-        <End>&#19990;</End>
+        <Start>不</Start>
+        <End>与</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#19992;</Start>
-        <End>&#19992;</End>
+        <Start>专</Start>
+        <End>且</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#19994;</Start>
-        <End>&#19994;</End>
+        <Start>世</Start>
+        <End>世</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#20002;</Start>
-        <End>&#20002;</End>
+        <Start>丘</Start>
+        <End>丘</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#20004;</Start>
-        <End>&#20005;</End>
+        <Start>业</Start>
+        <End>业</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#20010;</Start>
-        <End>&#20010;</End>
+        <Start>东</Start>
+        <End>丝</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#20013;</Start>
-        <End>&#20013;</End>
+        <Start>丢</Start>
+        <End>丢</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#20020;</Start>
-        <End>&#20020;</End>
+        <Start>两</Start>
+        <End>严</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#20026;</Start>
-        <End>&#20027;</End>
+        <Start>个</Start>
+        <End>个</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#20037;</Start>
-        <End>&#20037;</End>
+        <Start>中</Start>
+        <End>中</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#20040;</Start>
-        <End>&#20041;</End>
+        <Start>丰</Start>
+        <End>丰</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#20043;</Start>
-        <End>&#20043;</End>
+        <Start>临</Start>
+        <End>临</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#20048;</Start>
-        <End>&#20048;</End>
+        <Start>为</Start>
+        <End>主</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#20064;</Start>
-        <End>&#20064;</End>
+        <Start>丽</Start>
+        <End>举</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#20070;</Start>
-        <End>&#20070;</End>
+        <Start>乃</Start>
+        <End>乃</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#20080;</Start>
-        <End>&#20081;</End>
+        <Start>久</Start>
+        <End>久</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#20102;</Start>
-        <End>&#20102;</End>
+        <Start>么</Start>
+        <End>义</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#20104;</Start>
-        <End>&#20104;</End>
+        <Start>之</Start>
+        <End>乌</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#20107;</Start>
-        <End>&#20108;</End>
+        <Start>乎</Start>
+        <End>乐</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#20110;</Start>
-        <End>&#20110;</End>
+        <Start>乖</Start>
+        <End>乖</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#20113;</Start>
-        <End>&#20113;</End>
+        <Start>九</Start>
+        <End>九</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#20122;</Start>
-        <End>&#20123;</End>
+        <Start>也</Start>
+        <End>乡</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#20129;</Start>
-        <End>&#20129;</End>
+        <Start>书</Start>
+        <End>书</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#20132;</Start>
-        <End>&#20132;</End>
+        <Start>买</Start>
+        <End>乱</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#20139;</Start>
-        <End>&#20139;</End>
+        <Start>了</Start>
+        <End>了</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#20154;</Start>
-        <End>&#20154;</End>
+        <Start>予</Start>
+        <End>争</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#20165;</Start>
-        <End>&#20165;</End>
+        <Start>事</Start>
+        <End>二</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#20167;</Start>
-        <End>&#20167;</End>
+        <Start>于</Start>
+        <End>于</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#20170;</Start>
-        <End>&#20170;</End>
+        <Start>云</Start>
+        <End>互</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#20173;</Start>
-        <End>&#20174;</End>
+        <Start>亚</Start>
+        <End>些</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#20179;</Start>
-        <End>&#20179;</End>
+        <Start>亡</Start>
+        <End>亡</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#20182;</Start>
-        <End>&#20182;</End>
+        <Start>交</Start>
+        <End>交</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#20184;</Start>
-        <End>&#20184;</End>
+        <Start>产</Start>
+        <End>产</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#20195;</Start>
-        <End>&#20195;</End>
+        <Start>享</Start>
+        <End>享</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#20197;</Start>
-        <End>&#20197;</End>
+        <Start>亲</Start>
+        <End>亲</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#20208;</Start>
-        <End>&#20208;</End>
+        <Start>人</Start>
+        <End>人</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#20214;</Start>
-        <End>&#20215;</End>
+        <Start>什</Start>
+        <End>什</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#20219;</Start>
-        <End>&#20219;</End>
+        <Start>仅</Start>
+        <End>仅</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#20221;</Start>
-        <End>&#20221;</End>
+        <Start>仇</Start>
+        <End>仇</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#20234;</Start>
-        <End>&#20234;</End>
+        <Start>今</Start>
+        <End>今</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#20237;</Start>
-        <End>&#20237;</End>
+        <Start>仍</Start>
+        <End>从</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#20248;</Start>
-        <End>&#20248;</End>
+        <Start>仓</Start>
+        <End>仔</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#20250;</Start>
-        <End>&#20250;</End>
+        <Start>他</Start>
+        <End>他</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#20256;</Start>
-        <End>&#20256;</End>
+        <Start>付</Start>
+        <End>仙</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#20260;</Start>
-        <End>&#20260;</End>
+        <Start>代</Start>
+        <End>代</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#20262;</Start>
-        <End>&#20262;</End>
+        <Start>以</Start>
+        <End>以</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#20276;</Start>
-        <End>&#20276;</End>
+        <Start>仪</Start>
+        <End>仪</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#20294;</Start>
-        <End>&#20294;</End>
+        <Start>们</Start>
+        <End>们</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#20301;</Start>
-        <End>&#20303;</End>
+        <Start>仰</Start>
+        <End>仰</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#20305;</Start>
-        <End>&#20305;</End>
+        <Start>件</Start>
+        <End>价</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#20307;</Start>
-        <End>&#20307;</End>
+        <Start>任</Start>
+        <End>任</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#20309;</Start>
-        <End>&#20309;</End>
+        <Start>份</Start>
+        <End>份</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#20313;</Start>
-        <End>&#20313;</End>
+        <Start>伊</Start>
+        <End>伊</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#20316;</Start>
-        <End>&#20316;</End>
+        <Start>伍</Start>
+        <End>伍</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#20320;</Start>
-        <End>&#20320;</End>
+        <Start>众</Start>
+        <End>会</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#20323;</Start>
-        <End>&#20323;</End>
+        <Start>伟</Start>
+        <End>传</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#20351;</Start>
-        <End>&#20351;</End>
+        <Start>伤</Start>
+        <End>伤</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#20379;</Start>
-        <End>&#20379;</End>
+        <Start>伦</Start>
+        <End>伦</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#20390;</Start>
-        <End>&#20391;</End>
+        <Start>伴</Start>
+        <End>伴</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#20405;</Start>
-        <End>&#20405;</End>
+        <Start>似</Start>
+        <End>伽</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#20445;</Start>
-        <End>&#20445;</End>
+        <Start>但</Start>
+        <End>但</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#20449;</Start>
-        <End>&#20449;</End>
+        <Start>位</Start>
+        <End>住</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#20462;</Start>
-        <End>&#20463;</End>
+        <Start>佑</Start>
+        <End>佑</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#20498;</Start>
-        <End>&#20498;</End>
+        <Start>体</Start>
+        <End>体</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#20505;</Start>
-        <End>&#20505;</End>
+        <Start>何</Start>
+        <End>何</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#20511;</Start>
-        <End>&#20511;</End>
+        <Start>余</Start>
+        <End>余</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#20540;</Start>
-        <End>&#20540;</End>
+        <Start>作</Start>
+        <End>作</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#20570;</Start>
-        <End>&#20570;</End>
+        <Start>你</Start>
+        <End>你</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#20599;</Start>
-        <End>&#20599;</End>
+        <Start>佣</Start>
+        <End>佣</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#20607;</Start>
-        <End>&#20608;</End>
+        <Start>佩</Start>
+        <End>佩</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#20648;</Start>
-        <End>&#20648;</End>
+        <Start>佳</Start>
+        <End>佳</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#20687;</Start>
-        <End>&#20687;</End>
+        <Start>使</Start>
+        <End>使</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#20769;</Start>
-        <End>&#20769;</End>
+        <Start>供</Start>
+        <End>供</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#20801;</Start>
-        <End>&#20801;</End>
+        <Start>依</Start>
+        <End>依</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#20803;</Start>
-        <End>&#20803;</End>
+        <Start>侠</Start>
+        <End>侠</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#20806;</Start>
-        <End>&#20806;</End>
+        <Start>侣</Start>
+        <End>侣</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#20808;</Start>
-        <End>&#20809;</End>
+        <Start>侦</Start>
+        <End>侧</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#20811;</Start>
-        <End>&#20811;</End>
+        <Start>侵</Start>
+        <End>侵</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#20813;</Start>
-        <End>&#20813;</End>
+        <Start>便</Start>
+        <End>便</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#20817;</Start>
-        <End>&#20817;</End>
+        <Start>俘</Start>
+        <End>俘</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#20820;</Start>
-        <End>&#20820;</End>
+        <Start>保</Start>
+        <End>保</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#20837;</Start>
-        <End>&#20837;</End>
+        <Start>信</Start>
+        <End>信</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#20840;</Start>
-        <End>&#20840;</End>
+        <Start>修</Start>
+        <End>俯</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#20843;</Start>
-        <End>&#20844;</End>
+        <Start>倒</Start>
+        <End>倒</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#20848;</Start>
-        <End>&#20849;</End>
+        <Start>候</Start>
+        <End>候</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#20851;</Start>
-        <End>&#20851;</End>
+        <Start>借</Start>
+        <End>借</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#20853;</Start>
-        <End>&#20856;</End>
+        <Start>值</Start>
+        <End>值</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#20860;</Start>
-        <End>&#20860;</End>
+        <Start>偏</Start>
+        <End>偏</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#20869;</Start>
-        <End>&#20869;</End>
+        <Start>做</Start>
+        <End>做</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#20872;</Start>
-        <End>&#20872;</End>
+        <Start>停</Start>
+        <End>停</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#20876;</Start>
-        <End>&#20877;</End>
+        <Start>健</Start>
+        <End>健</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#20882;</Start>
-        <End>&#20882;</End>
+        <Start>偶</Start>
+        <End>偷</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#20889;</Start>
-        <End>&#20889;</End>
+        <Start>偿</Start>
+        <End>傀</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#20891;</Start>
-        <End>&#20891;</End>
+        <Start>储</Start>
+        <End>储</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#20896;</Start>
-        <End>&#20896;</End>
+        <Start>傲</Start>
+        <End>傲</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#20901;</Start>
-        <End>&#20901;</End>
+        <Start>像</Start>
+        <End>像</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#20912;</Start>
-        <End>&#20912;</End>
+        <Start>僵</Start>
+        <End>僵</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#20914;</Start>
-        <End>&#20915;</End>
+        <Start>儡</Start>
+        <End>儡</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#20919;</Start>
-        <End>&#20919;</End>
+        <Start>儿</Start>
+        <End>儿</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#20923;</Start>
-        <End>&#20923;</End>
+        <Start>允</Start>
+        <End>允</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#20928;</Start>
-        <End>&#20928;</End>
+        <Start>元</Start>
+        <End>元</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#20934;</Start>
-        <End>&#20934;</End>
+        <Start>充</Start>
+        <End>兆</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#20943;</Start>
-        <End>&#20943;</End>
+        <Start>先</Start>
+        <End>光</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#20945;</Start>
-        <End>&#20945;</End>
+        <Start>克</Start>
+        <End>克</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#20957;</Start>
-        <End>&#20957;</End>
+        <Start>免</Start>
+        <End>免</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#20964;</Start>
-        <End>&#20964;</End>
+        <Start>兑</Start>
+        <End>兑</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#20975;</Start>
-        <End>&#20976;</End>
+        <Start>兔</Start>
+        <End>兔</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#20982;</Start>
-        <End>&#20982;</End>
+        <Start>入</Start>
+        <End>入</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#20986;</Start>
-        <End>&#20987;</End>
+        <Start>全</Start>
+        <End>全</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#20992;</Start>
-        <End>&#20992;</End>
+        <Start>八</Start>
+        <End>公</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#20995;</Start>
-        <End>&#20995;</End>
+        <Start>兰</Start>
+        <End>共</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#20998;</Start>
-        <End>&#20999;</End>
+        <Start>关</Start>
+        <End>兹</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#21015;</Start>
-        <End>&#21015;</End>
+        <Start>兼</Start>
+        <End>兼</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#21017;</Start>
-        <End>&#21019;</End>
+        <Start>内</Start>
+        <End>内</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#21021;</Start>
-        <End>&#21021;</End>
+        <Start>冈</Start>
+        <End>冈</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#21024;</Start>
-        <End>&#21024;</End>
+        <Start>册</Start>
+        <End>再</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#21028;</Start>
-        <End>&#21028;</End>
+        <Start>冒</Start>
+        <End>冒</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#21033;</Start>
-        <End>&#21033;</End>
+        <Start>写</Start>
+        <End>写</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#21035;</Start>
-        <End>&#21035;</End>
+        <Start>军</Start>
+        <End>军</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#21040;</Start>
-        <End>&#21040;</End>
+        <Start>冠</Start>
+        <End>冠</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#21046;</Start>
-        <End>&#21047;</End>
+        <Start>冥</Start>
+        <End>冥</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#21050;</Start>
-        <End>&#21051;</End>
+        <Start>冬</Start>
+        <End>冬</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#21066;</Start>
-        <End>&#21066;</End>
+        <Start>冰</Start>
+        <End>冰</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#21069;</Start>
-        <End>&#21069;</End>
+        <Start>冲</Start>
+        <End>决</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#21073;</Start>
-        <End>&#21073;</End>
+        <Start>冷</Start>
+        <End>冷</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#21095;</Start>
-        <End>&#21095;</End>
+        <Start>冻</Start>
+        <End>冻</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#21097;</Start>
-        <End>&#21097;</End>
+        <Start>净</Start>
+        <End>净</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#21103;</Start>
-        <End>&#21103;</End>
+        <Start>准</Start>
+        <End>准</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#21106;</Start>
-        <End>&#21106;</End>
+        <Start>凉</Start>
+        <End>凉</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#21128;</Start>
-        <End>&#21128;</End>
+        <Start>减</Start>
+        <End>减</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#21147;</Start>
-        <End>&#21147;</End>
+        <Start>凑</Start>
+        <End>凑</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#21151;</Start>
-        <End>&#21153;</End>
+        <Start>凝</Start>
+        <End>凝</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#21160;</Start>
-        <End>&#21161;</End>
+        <Start>几</Start>
+        <End>几</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#21169;</Start>
-        <End>&#21169;</End>
+        <Start>凤</Start>
+        <End>凤</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#21191;</Start>
-        <End>&#21191;</End>
+        <Start>凭</Start>
+        <End>凭</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#21215;</Start>
-        <End>&#21215;</End>
+        <Start>凯</Start>
+        <End>凰</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#21253;</Start>
-        <End>&#21253;</End>
+        <Start>凶</Start>
+        <End>凶</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#21269;</Start>
-        <End>&#21270;</End>
+        <Start>出</Start>
+        <End>击</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#21306;</Start>
-        <End>&#21306;</End>
+        <Start>刀</Start>
+        <End>刀</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#21313;</Start>
-        <End>&#21313;</End>
+        <Start>刃</Start>
+        <End>刃</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#21319;</Start>
-        <End>&#21319;</End>
+        <Start>分</Start>
+        <End>切</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#21322;</Start>
-        <End>&#21322;</End>
+        <Start>刑</Start>
+        <End>划</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#21333;</Start>
-        <End>&#21334;</End>
+        <Start>列</Start>
+        <End>列</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#21344;</Start>
-        <End>&#21345;</End>
+        <Start>则</Start>
+        <End>创</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#21355;</Start>
-        <End>&#21355;</End>
+        <Start>初</Start>
+        <End>初</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#21360;</Start>
-        <End>&#21360;</End>
+        <Start>删</Start>
+        <End>删</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#21363;</Start>
-        <End>&#21364;</End>
+        <Start>判</Start>
+        <End>判</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#21367;</Start>
-        <End>&#21368;</End>
+        <Start>利</Start>
+        <End>利</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#21381;</Start>
-        <End>&#21382;</End>
+        <Start>别</Start>
+        <End>别</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#21387;</Start>
-        <End>&#21387;</End>
+        <Start>到</Start>
+        <End>到</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#21407;</Start>
-        <End>&#21407;</End>
+        <Start>制</Start>
+        <End>券</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#21435;</Start>
-        <End>&#21435;</End>
+        <Start>刺</Start>
+        <End>刻</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#21442;</Start>
-        <End>&#21442;</End>
+        <Start>削</Start>
+        <End>削</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#21450;</Start>
-        <End>&#21453;</End>
+        <Start>前</Start>
+        <End>前</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#21457;</Start>
-        <End>&#21457;</End>
+        <Start>剑</Start>
+        <End>剑</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#21462;</Start>
-        <End>&#21464;</End>
+        <Start>剧</Start>
+        <End>剧</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#21475;</Start>
-        <End>&#21476;</End>
+        <Start>剩</Start>
+        <End>剩</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#21478;</Start>
-        <End>&#21478;</End>
+        <Start>副</Start>
+        <End>副</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#21482;</Start>
-        <End>&#21482;</End>
+        <Start>割</Start>
+        <End>割</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#21484;</Start>
-        <End>&#21484;</End>
+        <Start>劈</Start>
+        <End>劈</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#21487;</Start>
-        <End>&#21488;</End>
+        <Start>力</Start>
+        <End>力</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#21490;</Start>
-        <End>&#21491;</End>
+        <Start>劝</Start>
+        <End>务</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#21495;</Start>
-        <End>&#21496;</End>
+        <Start>动</Start>
+        <End>努</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#21508;</Start>
-        <End>&#21508;</End>
+        <Start>励</Start>
+        <End>励</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#21512;</Start>
-        <End>&#21512;</End>
+        <Start>劳</Start>
+        <End>劳</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#21516;</Start>
-        <End>&#21518;</End>
+        <Start>勇</Start>
+        <End>勇</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#21521;</Start>
-        <End>&#21521;</End>
+        <Start>勒</Start>
+        <End>勒</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#21527;</Start>
-        <End>&#21527;</End>
+        <Start>募</Start>
+        <End>募</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#21542;</Start>
-        <End>&#21543;</End>
+        <Start>包</Start>
+        <End>包</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#21547;</Start>
-        <End>&#21547;</End>
+        <Start>匕</Start>
+        <End>北</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#21551;</Start>
-        <End>&#21551;</End>
+        <Start>匙</Start>
+        <End>匙</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#21560;</Start>
-        <End>&#21560;</End>
+        <Start>匠</Start>
+        <End>匠</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#21564;</Start>
-        <End>&#21564;</End>
+        <Start>区</Start>
+        <End>医</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#21578;</Start>
-        <End>&#21578;</End>
+        <Start>十</Start>
+        <End>十</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#21592;</Start>
-        <End>&#21592;</End>
+        <Start>千</Start>
+        <End>千</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#21608;</Start>
-        <End>&#21608;</End>
+        <Start>升</Start>
+        <End>升</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#21628;</Start>
-        <End>&#21629;</End>
+        <Start>半</Start>
+        <End>半</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#21638;</Start>
-        <End>&#21638;</End>
+        <Start>华</Start>
+        <End>华</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#21644;</Start>
-        <End>&#21644;</End>
+        <Start>单</Start>
+        <End>南</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#21650;</Start>
-        <End>&#21650;</End>
+        <Start>占</Start>
+        <End>卢</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#21696;</Start>
-        <End>&#21697;</End>
+        <Start>卫</Start>
+        <End>卫</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#21703;</Start>
-        <End>&#21704;</End>
+        <Start>印</Start>
+        <End>危</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#21733;</Start>
-        <End>&#21733;</End>
+        <Start>即</Start>
+        <End>却</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#21738;</Start>
-        <End>&#21738;</End>
+        <Start>卷</Start>
+        <End>卸</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#21742;</Start>
-        <End>&#21742;</End>
+        <Start>厅</Start>
+        <End>历</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#21796;</Start>
-        <End>&#21796;</End>
+        <Start>厉</Start>
+        <End>厉</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#21806;</Start>
-        <End>&#21806;</End>
+        <Start>压</Start>
+        <End>厌</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#21830;</Start>
-        <End>&#21830;</End>
+        <Start>厚</Start>
+        <End>厚</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#21888;</Start>
-        <End>&#21888;</End>
+        <Start>原</Start>
+        <End>原</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#21916;</Start>
-        <End>&#21916;</End>
+        <Start>去</Start>
+        <End>去</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#21980;</Start>
-        <End>&#21980;</End>
+        <Start>参</Start>
+        <End>参</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#22120;</Start>
-        <End>&#22120;</End>
+        <Start>又</Start>
+        <End>反</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#22124;</Start>
-        <End>&#22124;</End>
+        <Start>发</Start>
+        <End>发</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#22235;</Start>
-        <End>&#22235;</End>
+        <Start>叔</Start>
+        <End>叔</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#22238;</Start>
-        <End>&#22238;</End>
+        <Start>取</Start>
+        <End>变</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#22242;</Start>
-        <End>&#22242;</End>
+        <Start>叠</Start>
+        <End>叠</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#22260;</Start>
-        <End>&#22260;</End>
+        <Start>口</Start>
+        <End>古</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#22266;</Start>
-        <End>&#22266;</End>
+        <Start>另</Start>
+        <End>另</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#22269;</Start>
-        <End>&#22270;</End>
+        <Start>只</Start>
+        <End>召</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#22303;</Start>
-        <End>&#22303;</End>
+        <Start>可</Start>
+        <End>台</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#22307;</Start>
-        <End>&#22307;</End>
+        <Start>史</Start>
+        <End>右</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#22312;</Start>
-        <End>&#22312;</End>
+        <Start>叶</Start>
+        <End>司</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#22320;</Start>
-        <End>&#22320;</End>
+        <Start>各</Start>
+        <End>各</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#22330;</Start>
-        <End>&#22330;</End>
+        <Start>合</Start>
+        <End>吉</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#22359;</Start>
-        <End>&#22359;</End>
+        <Start>同</Start>
+        <End>后</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#22362;</Start>
-        <End>&#22362;</End>
+        <Start>向</Start>
+        <End>向</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#22368;</Start>
-        <End>&#22368;</End>
+        <Start>吗</Start>
+        <End>吗</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#22402;</Start>
-        <End>&#22402;</End>
+        <Start>否</Start>
+        <End>吧</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#22411;</Start>
-        <End>&#22411;</End>
+        <Start>吩</Start>
+        <End>吩</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#22467;</Start>
-        <End>&#22467;</End>
+        <Start>含</Start>
+        <End>听</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#22478;</Start>
-        <End>&#22478;</End>
+        <Start>启</Start>
+        <End>启</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#22495;</Start>
-        <End>&#22495;</End>
+        <Start>吵</Start>
+        <End>吵</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#22522;</Start>
-        <End>&#22522;</End>
+        <Start>吸</Start>
+        <End>吹</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#22561;</Start>
-        <End>&#22561;</End>
+        <Start>吼</Start>
+        <End>吼</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#22612;</Start>
-        <End>&#22612;</End>
+        <Start>呆</Start>
+        <End>呆</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#22686;</Start>
-        <End>&#22686;</End>
+        <Start>告</Start>
+        <End>告</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#22763;</Start>
-        <End>&#22763;</End>
+        <Start>员</Start>
+        <End>员</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#22771;</Start>
-        <End>&#22771;</End>
+        <Start>呜</Start>
+        <End>呜</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#22788;</Start>
-        <End>&#22788;</End>
+        <Start>呢</Start>
+        <End>呢</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#22791;</Start>
-        <End>&#22791;</End>
+        <Start>周</Start>
+        <End>周</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#22797;</Start>
-        <End>&#22797;</End>
+        <Start>呵</Start>
+        <End>呵</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#22806;</Start>
-        <End>&#22806;</End>
+        <Start>呼</Start>
+        <End>命</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#22810;</Start>
-        <End>&#22810;</End>
+        <Start>咆</Start>
+        <End>咆</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#22815;</Start>
-        <End>&#22815;</End>
+        <Start>和</Start>
+        <End>和</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#22823;</Start>
-        <End>&#22823;</End>
+        <Start>咐</Start>
+        <End>咐</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#22825;</Start>
-        <End>&#22826;</End>
+        <Start>咒</Start>
+        <End>咒</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#22833;</Start>
-        <End>&#22833;</End>
+        <Start>咕</Start>
+        <End>咕</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#22836;</Start>
-        <End>&#22836;</End>
+        <Start>咳</Start>
+        <End>咳</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#22841;</Start>
-        <End>&#22841;</End>
+        <Start>哀</Start>
+        <End>品</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#22855;</Start>
-        <End>&#22855;</End>
+        <Start>哇</Start>
+        <End>哈</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#22870;</Start>
-        <End>&#22871;</End>
+        <Start>响</Start>
+        <End>响</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#22885;</Start>
-        <End>&#22885;</End>
+        <Start>哥</Start>
+        <End>哦</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#22899;</Start>
-        <End>&#22899;</End>
+        <Start>哨</Start>
+        <End>哨</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#22905;</Start>
-        <End>&#22905;</End>
+        <Start>哪</Start>
+        <End>哪</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#22909;</Start>
-        <End>&#22909;</End>
+        <Start>哮</Start>
+        <End>哮</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#22914;</Start>
-        <End>&#22914;</End>
+        <Start>唤</Start>
+        <End>唤</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#22982;</Start>
-        <End>&#22982;</End>
+        <Start>售</Start>
+        <End>唯</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#22987;</Start>
-        <End>&#22987;</End>
+        <Start>商</Start>
+        <End>商</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#22996;</Start>
-        <End>&#22996;</End>
+        <Start>啊</Start>
+        <End>啊</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#23041;</Start>
-        <End>&#23041;</End>
+        <Start>啦</Start>
+        <End>啧</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#23045;</Start>
-        <End>&#23045;</End>
+        <Start>喀</Start>
+        <End>喀</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#23068;</Start>
-        <End>&#23068;</End>
+        <Start>喂</Start>
+        <End>喂</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#23376;</Start>
-        <End>&#23376;</End>
+        <Start>善</Start>
+        <End>善</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#23383;</Start>
-        <End>&#23384;</End>
+        <Start>喊</Start>
+        <End>喊</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#23398;</Start>
-        <End>&#23398;</End>
+        <Start>喔</Start>
+        <End>喔</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#23432;</Start>
-        <End>&#23433;</End>
+        <Start>喘</Start>
+        <End>喘</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#23436;</Start>
-        <End>&#23436;</End>
+        <Start>喜</Start>
+        <End>喜</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#23439;</Start>
-        <End>&#23439;</End>
+        <Start>嗜</Start>
+        <End>嗜</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#23447;</Start>
-        <End>&#23447;</End>
+        <Start>嗨</Start>
+        <End>嗨</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#23450;</Start>
-        <End>&#23450;</End>
+        <Start>嗯</Start>
+        <End>嗯</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#23454;</Start>
-        <End>&#23454;</End>
+        <Start>嘛</Start>
+        <End>嘛</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#23456;</Start>
-        <End>&#23458;</End>
+        <Start>嘿</Start>
+        <End>嘿</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#23475;</Start>
-        <End>&#23475;</End>
+        <Start>噜</Start>
+        <End>噜</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#23478;</Start>
-        <End>&#23478;</End>
+        <Start>器</Start>
+        <End>器</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#23481;</Start>
-        <End>&#23481;</End>
+        <Start>噬</Start>
+        <End>噬</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#23494;</Start>
-        <End>&#23494;</End>
+        <Start>囊</Start>
+        <End>囊</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#23506;</Start>
-        <End>&#23506;</End>
+        <Start>囚</Start>
+        <End>四</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#23519;</Start>
-        <End>&#23519;</End>
+        <Start>回</Start>
+        <End>回</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#23545;</Start>
-        <End>&#23545;</End>
+        <Start>因</Start>
+        <End>因</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#23548;</Start>
-        <End>&#23548;</End>
+        <Start>团</Start>
+        <End>团</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#23553;</Start>
-        <End>&#23553;</End>
+        <Start>困</Start>
+        <End>困</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#23556;</Start>
-        <End>&#23556;</End>
+        <Start>围</Start>
+        <End>围</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#23558;</Start>
-        <End>&#23558;</End>
+        <Start>固</Start>
+        <End>固</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#23567;</Start>
-        <End>&#23567;</End>
+        <Start>国</Start>
+        <End>图</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#23569;</Start>
-        <End>&#23569;</End>
+        <Start>圆</Start>
+        <End>圆</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#23572;</Start>
-        <End>&#23572;</End>
+        <Start>土</Start>
+        <End>土</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#23574;</Start>
-        <End>&#23574;</End>
+        <Start>圣</Start>
+        <End>圣</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#23578;</Start>
-        <End>&#23578;</End>
+        <Start>在</Start>
+        <End>在</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#23588;</Start>
-        <End>&#23588;</End>
+        <Start>地</Start>
+        <End>地</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#23618;</Start>
-        <End>&#23618;</End>
+        <Start>场</Start>
+        <End>场</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#23626;</Start>
-        <End>&#23626;</End>
+        <Start>坎</Start>
+        <End>坐</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#23631;</Start>
-        <End>&#23631;</End>
+        <Start>块</Start>
+        <End>块</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#23637;</Start>
-        <End>&#23637;</End>
+        <Start>坚</Start>
+        <End>坛</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#23646;</Start>
-        <End>&#23646;</End>
+        <Start>坠</Start>
+        <End>坠</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#23665;</Start>
-        <End>&#23665;</End>
+        <Start>坦</Start>
+        <End>坦</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#23849;</Start>
-        <End>&#23849;</End>
+        <Start>垂</Start>
+        <End>垂</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#24029;</Start>
-        <End>&#24029;</End>
+        <Start>型</Start>
+        <End>型</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#24038;</Start>
-        <End>&#24038;</End>
+        <Start>垒</Start>
+        <End>垒</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#24040;</Start>
-        <End>&#24040;</End>
+        <Start>垢</Start>
+        <End>垢</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#24043;</Start>
-        <End>&#24043;</End>
+        <Start>埃</Start>
+        <End>埃</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#24046;</Start>
-        <End>&#24046;</End>
+        <Start>城</Start>
+        <End>城</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#24049;</Start>
-        <End>&#24050;</End>
+        <Start>域</Start>
+        <End>域</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#24052;</Start>
-        <End>&#24052;</End>
+        <Start>基</Start>
+        <End>基</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#24065;</Start>
-        <End>&#24065;</End>
+        <Start>堡</Start>
+        <End>堡</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#24067;</Start>
-        <End>&#24067;</End>
+        <Start>塌</Start>
+        <End>塌</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#24072;</Start>
-        <End>&#24072;</End>
+        <Start>塔</Start>
+        <End>塔</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#24076;</Start>
-        <End>&#24076;</End>
+        <Start>塞</Start>
+        <End>塞</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#24102;</Start>
-        <End>&#24103;</End>
+        <Start>境</Start>
+        <End>境</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#24110;</Start>
-        <End>&#24110;</End>
+        <Start>墓</Start>
+        <End>墓</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#24120;</Start>
-        <End>&#24120;</End>
+        <Start>墙</Start>
+        <End>墙</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#24133;</Start>
-        <End>&#24133;</End>
+        <Start>增</Start>
+        <End>墟</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#24179;</Start>
-        <End>&#24179;</End>
+        <Start>壁</Start>
+        <End>壁</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#24182;</Start>
-        <End>&#24182;</End>
+        <Start>士</Start>
+        <End>士</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#24184;</Start>
-        <End>&#24184;</End>
+        <Start>声</Start>
+        <End>声</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#24187;</Start>
-        <End>&#24187;</End>
+        <Start>壳</Start>
+        <End>壳</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#24189;</Start>
-        <End>&#24189;</End>
+        <Start>处</Start>
+        <End>处</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#24191;</Start>
-        <End>&#24191;</End>
+        <Start>备</Start>
+        <End>备</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#24199;</Start>
-        <End>&#24199;</End>
+        <Start>复</Start>
+        <End>复</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#24211;</Start>
-        <End>&#24212;</End>
+        <Start>夏</Start>
+        <End>夏</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#24215;</Start>
-        <End>&#24215;</End>
+        <Start>外</Start>
+        <End>外</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#24230;</Start>
-        <End>&#24230;</End>
+        <Start>多</Start>
+        <End>多</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#24237;</Start>
-        <End>&#24237;</End>
+        <Start>夜</Start>
+        <End>夜</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#24314;</Start>
-        <End>&#24314;</End>
+        <Start>够</Start>
+        <End>够</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#24320;</Start>
-        <End>&#24320;</End>
+        <Start>大</Start>
+        <End>大</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#24322;</Start>
-        <End>&#24323;</End>
+        <Start>天</Start>
+        <End>夫</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#24335;</Start>
-        <End>&#24335;</End>
+        <Start>央</Start>
+        <End>央</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#24339;</Start>
-        <End>&#24339;</End>
+        <Start>失</Start>
+        <End>失</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#24341;</Start>
-        <End>&#24341;</End>
+        <Start>头</Start>
+        <End>头</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#24343;</Start>
-        <End>&#24343;</End>
+        <Start>夹</Start>
+        <End>夺</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#24352;</Start>
-        <End>&#24352;</End>
+        <Start>奇</Start>
+        <End>奉</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#24359;</Start>
-        <End>&#24359;</End>
+        <Start>契</Start>
+        <End>契</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#24361;</Start>
-        <End>&#24361;</End>
+        <Start>奖</Start>
+        <End>套</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#24369;</Start>
-        <End>&#24369;</End>
+        <Start>奥</Start>
+        <End>奥</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#24377;</Start>
-        <End>&#24378;</End>
+        <Start>女</Start>
+        <End>奴</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#24402;</Start>
-        <End>&#24403;</End>
+        <Start>奶</Start>
+        <End>奶</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#24405;</Start>
-        <End>&#24405;</End>
+        <Start>她</Start>
+        <End>她</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#24418;</Start>
-        <End>&#24418;</End>
+        <Start>好</Start>
+        <End>好</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#24433;</Start>
-        <End>&#24433;</End>
+        <Start>如</Start>
+        <End>如</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#24448;</Start>
-        <End>&#24449;</End>
+        <Start>妈</Start>
+        <End>妈</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#24452;</Start>
-        <End>&#24453;</End>
+        <Start>妨</Start>
+        <End>妨</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#24466;</Start>
-        <End>&#24466;</End>
+        <Start>妮</Start>
+        <End>妮</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#24471;</Start>
-        <End>&#24471;</End>
+        <Start>妹</Start>
+        <End>妹</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#24481;</Start>
-        <End>&#24481;</End>
+        <Start>姆</Start>
+        <End>姆</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#24494;</Start>
-        <End>&#24494;</End>
+        <Start>始</Start>
+        <End>始</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#24503;</Start>
-        <End>&#24503;</End>
+        <Start>姐</Start>
+        <End>姐</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#24509;</Start>
-        <End>&#24509;</End>
+        <Start>委</Start>
+        <End>委</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#24515;</Start>
-        <End>&#24515;</End>
+        <Start>姬</Start>
+        <End>姬</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#24517;</Start>
-        <End>&#24517;</End>
+        <Start>威</Start>
+        <End>威</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#24525;</Start>
-        <End>&#24525;</End>
+        <Start>娅</Start>
+        <End>娅</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#24535;</Start>
-        <End>&#24535;</End>
+        <Start>娜</Start>
+        <End>娜</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#24537;</Start>
-        <End>&#24537;</End>
+        <Start>婆</Start>
+        <End>婆</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#24555;</Start>
-        <End>&#24555;</End>
+        <Start>婚</Start>
+        <End>婚</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#24577;</Start>
-        <End>&#24577;</End>
+        <Start>婪</Start>
+        <End>婪</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#24594;</Start>
-        <End>&#24594;</End>
+        <Start>嫩</Start>
+        <End>嫩</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#24615;</Start>
-        <End>&#24615;</End>
+        <Start>子</Start>
+        <End>子</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#24618;</Start>
-        <End>&#24618;</End>
+        <Start>孔</Start>
+        <End>孔</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#24656;</Start>
-        <End>&#24656;</End>
+        <Start>字</Start>
+        <End>存</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#24658;</Start>
-        <End>&#24658;</End>
+        <Start>学</Start>
+        <End>学</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#24674;</Start>
-        <End>&#24674;</End>
+        <Start>孩</Start>
+        <End>孩</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#24681;</Start>
-        <End>&#24681;</End>
+        <Start>宁</Start>
+        <End>宁</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#24685;</Start>
-        <End>&#24685;</End>
+        <Start>它</Start>
+        <End>它</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#24687;</Start>
-        <End>&#24687;</End>
+        <Start>宇</Start>
+        <End>安</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#24694;</Start>
-        <End>&#24694;</End>
+        <Start>完</Start>
+        <End>完</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#24764;</Start>
-        <End>&#24764;</End>
+        <Start>宏</Start>
+        <End>宏</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#24773;</Start>
-        <End>&#24773;</End>
+        <Start>宗</Start>
+        <End>定</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#24785;</Start>
-        <End>&#24785;</End>
+        <Start>宜</Start>
+        <End>实</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#24807;</Start>
-        <End>&#24807;</End>
+        <Start>宠</Start>
+        <End>客</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#24809;</Start>
-        <End>&#24809;</End>
+        <Start>室</Start>
+        <End>室</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#24811;</Start>
-        <End>&#24811;</End>
+        <Start>宫</Start>
+        <End>宫</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#24819;</Start>
-        <End>&#24819;</End>
+        <Start>害</Start>
+        <End>害</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#24847;</Start>
-        <End>&#24847;</End>
+        <Start>家</Start>
+        <End>家</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#24863;</Start>
-        <End>&#24863;</End>
+        <Start>容</Start>
+        <End>容</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#24930;</Start>
-        <End>&#24930;</End>
+        <Start>宽</Start>
+        <End>宾</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#25103;</Start>
-        <End>&#25106;</End>
+        <Start>寄</Start>
+        <End>寄</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#25110;</Start>
-        <End>&#25110;</End>
+        <Start>密</Start>
+        <End>密</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#25112;</Start>
-        <End>&#25112;</End>
+        <Start>富</Start>
+        <End>富</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#25140;</Start>
-        <End>&#25140;</End>
+        <Start>寒</Start>
+        <End>寒</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#25143;</Start>
-        <End>&#25143;</End>
+        <Start>察</Start>
+        <End>察</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#25151;</Start>
-        <End>&#25152;</End>
+        <Start>对</Start>
+        <End>对</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#25163;</Start>
-        <End>&#25163;</End>
+        <Start>寻</Start>
+        <End>导</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#25165;</Start>
-        <End>&#25165;</End>
+        <Start>封</Start>
+        <End>封</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#25171;</Start>
-        <End>&#25171;</End>
+        <Start>射</Start>
+        <End>射</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#25176;</Start>
-        <End>&#25176;</End>
+        <Start>将</Start>
+        <End>将</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#25191;</Start>
-        <End>&#25191;</End>
+        <Start>尊</Start>
+        <End>尊</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#25193;</Start>
-        <End>&#25193;</End>
+        <Start>小</Start>
+        <End>小</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#25195;</Start>
-        <End>&#25195;</End>
+        <Start>少</Start>
+        <End>少</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#25197;</Start>
-        <End>&#25197;</End>
+        <Start>尔</Start>
+        <End>尔</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#25214;</Start>
-        <End>&#25214;</End>
+        <Start>尖</Start>
+        <End>尖</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#25216;</Start>
-        <End>&#25216;</End>
+        <Start>尘</Start>
+        <End>尘</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#25237;</Start>
-        <End>&#25237;</End>
+        <Start>尚</Start>
+        <End>尚</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#25239;</Start>
-        <End>&#25239;</End>
+        <Start>尤</Start>
+        <End>尤</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#25252;</Start>
-        <End>&#25253;</End>
+        <Start>就</Start>
+        <End>就</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#25269;</Start>
-        <End>&#25269;</End>
+        <Start>尸</Start>
+        <End>尸</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#25277;</Start>
-        <End>&#25277;</End>
+        <Start>尼</Start>
+        <End>尾</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#25286;</Start>
-        <End>&#25286;</End>
+        <Start>层</Start>
+        <End>层</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#25289;</Start>
-        <End>&#25289;</End>
+        <Start>居</Start>
+        <End>居</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#25298;</Start>
-        <End>&#25298;</End>
+        <Start>届</Start>
+        <End>届</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#25307;</Start>
-        <End>&#25307;</End>
+        <Start>屏</Start>
+        <End>屏</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#25317;</Start>
-        <End>&#25317;</End>
+        <Start>展</Start>
+        <End>展</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#25321;</Start>
-        <End>&#25321;</End>
+        <Start>属</Start>
+        <End>属</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#25331;</Start>
-        <End>&#25331;</End>
+        <Start>屠</Start>
+        <End>屠</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#25340;</Start>
-        <End>&#25340;</End>
+        <Start>山</Start>
+        <End>山</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#25342;</Start>
-        <End>&#25343;</End>
+        <Start>岛</Start>
+        <End>岛</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#25345;</Start>
-        <End>&#25345;</End>
+        <Start>岩</Start>
+        <End>岩</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#25351;</Start>
-        <End>&#25351;</End>
+        <Start>岳</Start>
+        <End>岳</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#25353;</Start>
-        <End>&#25353;</End>
+        <Start>崇</Start>
+        <End>崇</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#25377;</Start>
-        <End>&#25377;</End>
+        <Start>崩</Start>
+        <End>崩</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#25381;</Start>
-        <End>&#25381;</End>
+        <Start>嵌</Start>
+        <End>嵌</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#25417;</Start>
-        <End>&#25417;</End>
+        <Start>川</Start>
+        <End>川</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#25424;</Start>
-        <End>&#25424;</End>
+        <Start>巢</Start>
+        <End>巢</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#25429;</Start>
-        <End>&#25429;</End>
+        <Start>工</Start>
+        <End>巨</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#25442;</Start>
-        <End>&#25442;</End>
+        <Start>巫</Start>
+        <End>巫</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#25463;</Start>
-        <End>&#25463;</End>
+        <Start>差</Start>
+        <End>差</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#25481;</Start>
-        <End>&#25481;</End>
+        <Start>己</Start>
+        <End>已</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#25484;</Start>
-        <End>&#25484;</End>
+        <Start>巴</Start>
+        <End>巴</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#25490;</Start>
-        <End>&#25490;</End>
+        <Start>巾</Start>
+        <End>巾</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#25504;</Start>
-        <End>&#25504;</End>
+        <Start>币</Start>
+        <End>布</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#25509;</Start>
-        <End>&#25509;</End>
+        <Start>帅</Start>
+        <End>帅</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#25511;</Start>
-        <End>&#25512;</End>
+        <Start>师</Start>
+        <End>师</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#25527;</Start>
-        <End>&#25527;</End>
+        <Start>希</Start>
+        <End>希</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#25552;</Start>
-        <End>&#25552;</End>
+        <Start>帕</Start>
+        <End>帕</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#25581;</Start>
-        <End>&#25581;</End>
+        <Start>帝</Start>
+        <End>帝</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#25588;</Start>
-        <End>&#25588;</End>
+        <Start>带</Start>
+        <End>帧</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#25658;</Start>
-        <End>&#25658;</End>
+        <Start>帮</Start>
+        <End>帮</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#25703;</Start>
-        <End>&#25703;</End>
+        <Start>常</Start>
+        <End>常</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#25749;</Start>
-        <End>&#25749;</End>
+        <Start>幅</Start>
+        <End>幅</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#25758;</Start>
-        <End>&#25758;</End>
+        <Start>干</Start>
+        <End>年</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#25764;</Start>
-        <End>&#25764;</End>
+        <Start>并</Start>
+        <End>并</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#25773;</Start>
-        <End>&#25773;</End>
+        <Start>幸</Start>
+        <End>幸</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#25797;</Start>
-        <End>&#25797;</End>
+        <Start>幻</Start>
+        <End>幻</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#25805;</Start>
-        <End>&#25805;</End>
+        <Start>幽</Start>
+        <End>幽</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#25903;</Start>
-        <End>&#25903;</End>
+        <Start>广</Start>
+        <End>广</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#25910;</Start>
-        <End>&#25910;</End>
+        <Start>庄</Start>
+        <End>庄</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#25913;</Start>
-        <End>&#25913;</End>
+        <Start>庆</Start>
+        <End>庇</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#25915;</Start>
-        <End>&#25915;</End>
+        <Start>序</Start>
+        <End>序</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#25918;</Start>
-        <End>&#25918;</End>
+        <Start>库</Start>
+        <End>底</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#25928;</Start>
-        <End>&#25928;</End>
+        <Start>店</Start>
+        <End>店</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#25932;</Start>
-        <End>&#25932;</End>
+        <Start>废</Start>
+        <End>废</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#25935;</Start>
-        <End>&#25935;</End>
+        <Start>度</Start>
+        <End>座</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#25945;</Start>
-        <End>&#25945;</End>
+        <Start>庭</Start>
+        <End>庭</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#25955;</Start>
-        <End>&#25955;</End>
+        <Start>廷</Start>
+        <End>廷</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#25968;</Start>
-        <End>&#25968;</End>
+        <Start>建</Start>
+        <End>建</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#25972;</Start>
-        <End>&#25972;</End>
+        <Start>开</Start>
+        <End>开</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#25991;</Start>
-        <End>&#25991;</End>
+        <Start>异</Start>
+        <End>弄</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#26007;</Start>
-        <End>&#26007;</End>
+        <Start>弊</Start>
+        <End>弊</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#26009;</Start>
-        <End>&#26009;</End>
+        <Start>式</Start>
+        <End>式</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#26023;</Start>
-        <End>&#26023;</End>
+        <Start>弓</Start>
+        <End>弓</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#26025;</Start>
-        <End>&#26025;</End>
+        <Start>引</Start>
+        <End>引</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#26029;</Start>
-        <End>&#26029;</End>
+        <Start>弗</Start>
+        <End>弗</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#26031;</Start>
-        <End>&#26032;</End>
+        <Start>弟</Start>
+        <End>张</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#26041;</Start>
-        <End>&#26041;</End>
+        <Start>弧</Start>
+        <End>弧</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#26045;</Start>
-        <End>&#26045;</End>
+        <Start>弩</Start>
+        <End>弩</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#26049;</Start>
-        <End>&#26049;</End>
+        <Start>弯</Start>
+        <End>弯</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#26059;</Start>
-        <End>&#26059;</End>
+        <Start>弱</Start>
+        <End>弱</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#26063;</Start>
-        <End>&#26063;</End>
+        <Start>弹</Start>
+        <End>强</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#26080;</Start>
-        <End>&#26080;</End>
+        <Start>归</Start>
+        <End>当</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#26085;</Start>
-        <End>&#26085;</End>
+        <Start>录</Start>
+        <End>录</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#26087;</Start>
-        <End>&#26087;</End>
+        <Start>形</Start>
+        <End>形</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#26102;</Start>
-        <End>&#26102;</End>
+        <Start>彩</Start>
+        <End>彩</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#26126;</Start>
-        <End>&#26126;</End>
+        <Start>影</Start>
+        <End>影</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#26131;</Start>
-        <End>&#26131;</End>
+        <Start>役</Start>
+        <End>役</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#26143;</Start>
-        <End>&#26143;</End>
+        <Start>彼</Start>
+        <End>彼</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#26152;</Start>
-        <End>&#26152;</End>
+        <Start>往</Start>
+        <End>征</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#26159;</Start>
-        <End>&#26159;</End>
+        <Start>径</Start>
+        <End>待</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#26174;</Start>
-        <End>&#26174;</End>
+        <Start>很</Start>
+        <End>很</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#26187;</Start>
-        <End>&#26187;</End>
+        <Start>律</Start>
+        <End>律</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#26195;</Start>
-        <End>&#26195;</End>
+        <Start>徒</Start>
+        <End>徒</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#26197;</Start>
-        <End>&#26197;</End>
+        <Start>得</Start>
+        <End>得</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#26222;</Start>
-        <End>&#26223;</End>
+        <Start>御</Start>
+        <End>御</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#26230;</Start>
-        <End>&#26230;</End>
+        <Start>微</Start>
+        <End>微</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#26234;</Start>
-        <End>&#26234;</End>
+        <Start>德</Start>
+        <End>德</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#26242;</Start>
-        <End>&#26242;</End>
+        <Start>徽</Start>
+        <End>徽</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#26263;</Start>
-        <End>&#26263;</End>
+        <Start>心</Start>
+        <End>心</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#26292;</Start>
-        <End>&#26292;</End>
+        <Start>必</Start>
+        <End>忆</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#26354;</Start>
-        <End>&#26354;</End>
+        <Start>忍</Start>
+        <End>忍</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#26356;</Start>
-        <End>&#26356;</End>
+        <Start>志</Start>
+        <End>忙</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#26368;</Start>
-        <End>&#26368;</End>
+        <Start>快</Start>
+        <End>快</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#26376;</Start>
-        <End>&#26377;</End>
+        <Start>念</Start>
+        <End>念</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#26381;</Start>
-        <End>&#26381;</End>
+        <Start>怀</Start>
+        <End>态</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#26399;</Start>
-        <End>&#26399;</End>
+        <Start>怎</Start>
+        <End>怎</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#26410;</Start>
-        <End>&#26410;</End>
+        <Start>怒</Start>
+        <End>怒</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#26412;</Start>
-        <End>&#26412;</End>
+        <Start>怕</Start>
+        <End>怖</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#26415;</Start>
-        <End>&#26415;</End>
+        <Start>思</Start>
+        <End>思</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#26426;</Start>
-        <End>&#26426;</End>
+        <Start>急</Start>
+        <End>急</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#26429;</Start>
-        <End>&#26429;</End>
+        <Start>性</Start>
+        <End>怨</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#26432;</Start>
-        <End>&#26432;</End>
+        <Start>怪</Start>
+        <End>怪</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#26434;</Start>
-        <End>&#26434;</End>
+        <Start>总</Start>
+        <End>总</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#26448;</Start>
-        <End>&#26449;</End>
+        <Start>恐</Start>
+        <End>恐</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#26454;</Start>
-        <End>&#26454;</End>
+        <Start>恒</Start>
+        <End>恒</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#26463;</Start>
-        <End>&#26463;</End>
+        <Start>恢</Start>
+        <End>恢</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#26465;</Start>
-        <End>&#26465;</End>
+        <Start>恩</Start>
+        <End>恩</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#26469;</Start>
-        <End>&#26469;</End>
+        <Start>恭</Start>
+        <End>恭</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#26494;</Start>
-        <End>&#26495;</End>
+        <Start>息</Start>
+        <End>息</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#26497;</Start>
-        <End>&#26497;</End>
+        <Start>恶</Start>
+        <End>恶</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#26519;</Start>
-        <End>&#26519;</End>
+        <Start>悚</Start>
+        <End>悚</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#26522;</Start>
-        <End>&#26522;</End>
+        <Start>悠</Start>
+        <End>悠</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#26524;</Start>
-        <End>&#26524;</End>
+        <Start>悬</Start>
+        <End>悬</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#26538;</Start>
-        <End>&#26538;</End>
+        <Start>悲</Start>
+        <End>悲</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#26550;</Start>
-        <End>&#26551;</End>
+        <Start>悼</Start>
+        <End>悼</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#26564;</Start>
-        <End>&#26564;</End>
+        <Start>情</Start>
+        <End>情</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#26579;</Start>
-        <End>&#26579;</End>
+        <Start>惊</Start>
+        <End>惊</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#26597;</Start>
-        <End>&#26597;</End>
+        <Start>惑</Start>
+        <End>惑</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#26609;</Start>
-        <End>&#26609;</End>
+        <Start>惧</Start>
+        <End>惩</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#26631;</Start>
-        <End>&#26631;</End>
+        <Start>惫</Start>
+        <End>惫</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#26639;</Start>
-        <End>&#26639;</End>
+        <Start>想</Start>
+        <End>想</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#26679;</Start>
-        <End>&#26680;</End>
+        <Start>惹</Start>
+        <End>惹</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#26684;</Start>
-        <End>&#26684;</End>
+        <Start>意</Start>
+        <End>意</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#26694;</Start>
-        <End>&#26694;</End>
+        <Start>感</Start>
+        <End>感</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#26700;</Start>
-        <End>&#26700;</End>
+        <Start>愤</Start>
+        <End>愤</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#26723;</Start>
-        <End>&#26723;</End>
+        <Start>愿</Start>
+        <End>愿</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#26800;</Start>
-        <End>&#26800;</End>
+        <Start>慈</Start>
+        <End>慈</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#26816;</Start>
-        <End>&#26816;</End>
+        <Start>慎</Start>
+        <End>慎</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#26840;</Start>
-        <End>&#26840;</End>
+        <Start>慢</Start>
+        <End>慢</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#27010;</Start>
-        <End>&#27010;</End>
+        <Start>慧</Start>
+        <End>慧</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#27133;</Start>
-        <End>&#27133;</End>
+        <Start>懒</Start>
+        <End>懒</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#27169;</Start>
-        <End>&#27169;</End>
+        <Start>戈</Start>
+        <End>戈</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#27425;</Start>
-        <End>&#27425;</End>
+        <Start>戎</Start>
+        <End>戒</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#27442;</Start>
-        <End>&#27442;</End>
+        <Start>或</Start>
+        <End>或</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#27454;</Start>
-        <End>&#27454;</End>
+        <Start>战</Start>
+        <End>战</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#27463;</Start>
-        <End>&#27463;</End>
+        <Start>戟</Start>
+        <End>戟</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#27468;</Start>
-        <End>&#27468;</End>
+        <Start>戮</Start>
+        <End>戮</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#27491;</Start>
-        <End>&#27494;</End>
+        <Start>戴</Start>
+        <End>戴</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#27515;</Start>
-        <End>&#27515;</End>
+        <Start>户</Start>
+        <End>户</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#27531;</Start>
-        <End>&#27531;</End>
+        <Start>房</Start>
+        <End>所</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#27573;</Start>
-        <End>&#27573;</End>
+        <Start>手</Start>
+        <End>手</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#27583;</Start>
-        <End>&#27583;</End>
+        <Start>才</Start>
+        <End>扎</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#27585;</Start>
-        <End>&#27585;</End>
+        <Start>打</Start>
+        <End>打</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#27589;</Start>
-        <End>&#27589;</End>
+        <Start>托</Start>
+        <End>托</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#27597;</Start>
-        <End>&#27597;</End>
+        <Start>扛</Start>
+        <End>扛</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#27599;</Start>
-        <End>&#27599;</End>
+        <Start>扣</Start>
+        <End>扣</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#27602;</Start>
-        <End>&#27602;</End>
+        <Start>执</Start>
+        <End>执</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#27604;</Start>
-        <End>&#27605;</End>
+        <Start>扩</Start>
+        <End>扩</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#27665;</Start>
-        <End>&#27665;</End>
+        <Start>扫</Start>
+        <End>扭</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#27668;</Start>
-        <End>&#27668;</End>
+        <Start>找</Start>
+        <End>技</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#27700;</Start>
-        <End>&#27700;</End>
+        <Start>把</Start>
+        <End>把</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#27704;</Start>
-        <End>&#27704;</End>
+        <Start>抓</Start>
+        <End>抓</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#27714;</Start>
-        <End>&#27714;</End>
+        <Start>投</Start>
+        <End>投</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#27745;</Start>
-        <End>&#27745;</End>
+        <Start>抗</Start>
+        <End>折</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#27760;</Start>
-        <End>&#27760;</End>
+        <Start>护</Start>
+        <End>报</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#27762;</Start>
-        <End>&#27762;</End>
+        <Start>抱</Start>
+        <End>抱</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#27785;</Start>
-        <End>&#27785;</End>
+        <Start>抵</Start>
+        <End>抵</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#27809;</Start>
-        <End>&#27809;</End>
+        <Start>押</Start>
+        <End>抽</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#27827;</Start>
-        <End>&#27827;</End>
+        <Start>担</Start>
+        <End>拆</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#27835;</Start>
-        <End>&#27835;</End>
+        <Start>拉</Start>
+        <End>拉</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#27849;</Start>
-        <End>&#27849;</End>
+        <Start>拒</Start>
+        <End>拒</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#27861;</Start>
-        <End>&#27861;</End>
+        <Start>拙</Start>
+        <End>拙</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#27874;</Start>
-        <End>&#27874;</End>
+        <Start>招</Start>
+        <End>拜</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#27880;</Start>
-        <End>&#27880;</End>
+        <Start>拥</Start>
+        <End>拥</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#27882;</Start>
-        <End>&#27882;</End>
+        <Start>择</Start>
+        <End>择</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#27901;</Start>
-        <End>&#27901;</End>
+        <Start>拯</Start>
+        <End>拯</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#27931;</Start>
-        <End>&#27931;</End>
+        <Start>拳</Start>
+        <End>拳</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#27934;</Start>
-        <End>&#27934;</End>
+        <Start>拼</Start>
+        <End>拼</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#27963;</Start>
-        <End>&#27963;</End>
+        <Start>拾</Start>
+        <End>拿</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#27969;</Start>
-        <End>&#27969;</End>
+        <Start>持</Start>
+        <End>持</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#28010;</Start>
-        <End>&#28010;</End>
+        <Start>指</Start>
+        <End>指</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#28040;</Start>
-        <End>&#28040;</End>
+        <Start>按</Start>
+        <End>按</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#28065;</Start>
-        <End>&#28065;</End>
+        <Start>挑</Start>
+        <End>挑</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#28120;</Start>
-        <End>&#28120;</End>
+        <Start>挡</Start>
+        <End>挡</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#28140;</Start>
-        <End>&#28140;</End>
+        <Start>挤</Start>
+        <End>挥</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#28145;</Start>
-        <End>&#28145;</End>
+        <Start>挺</Start>
+        <End>挺</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#28210;</Start>
-        <End>&#28210;</End>
+        <Start>捉</Start>
+        <End>捉</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#28216;</Start>
-        <End>&#28216;</End>
+        <Start>捐</Start>
+        <End>捐</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#28270;</Start>
-        <End>&#28270;</End>
+        <Start>捕</Start>
+        <End>捕</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#28291;</Start>
-        <End>&#28291;</End>
+        <Start>损</Start>
+        <End>损</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#28378;</Start>
-        <End>&#28378;</End>
+        <Start>换</Start>
+        <End>换</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#28385;</Start>
-        <End>&#28385;</End>
+        <Start>据</Start>
+        <End>据</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#28457;</Start>
-        <End>&#28457;</End>
+        <Start>捷</Start>
+        <End>捷</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#28608;</Start>
-        <End>&#28608;</End>
+        <Start>掉</Start>
+        <End>掉</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#28779;</Start>
-        <End>&#28779;</End>
+        <Start>掌</Start>
+        <End>掌</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#28781;</Start>
-        <End>&#28781;</End>
+        <Start>排</Start>
+        <End>排</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#28789;</Start>
-        <End>&#28789;</End>
+        <Start>掘</Start>
+        <End>掘</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#28796;</Start>
-        <End>&#28796;</End>
+        <Start>掠</Start>
+        <End>掠</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#28846;</Start>
-        <End>&#28846;</End>
+        <Start>探</Start>
+        <End>探</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#28856;</Start>
-        <End>&#28857;</End>
+        <Start>接</Start>
+        <End>接</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#28860;</Start>
-        <End>&#28860;</End>
+        <Start>控</Start>
+        <End>推</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#28872;</Start>
-        <End>&#28872;</End>
+        <Start>掷</Start>
+        <End>掷</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#28895;</Start>
-        <End>&#28895;</End>
+        <Start>提</Start>
+        <End>提</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#28903;</Start>
-        <End>&#28903;</End>
+        <Start>插</Start>
+        <End>插</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#28937;</Start>
-        <End>&#28937;</End>
+        <Start>握</Start>
+        <End>握</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#28976;</Start>
-        <End>&#28976;</End>
+        <Start>揭</Start>
+        <End>揭</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#28982;</Start>
-        <End>&#28982;</End>
+        <Start>援</Start>
+        <End>援</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#29066;</Start>
-        <End>&#29066;</End>
+        <Start>搭</Start>
+        <End>搭</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#29076;</Start>
-        <End>&#29076;</End>
+        <Start>携</Start>
+        <End>携</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#29087;</Start>
-        <End>&#29087;</End>
+        <Start>摆</Start>
+        <End>摆</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#29190;</Start>
-        <End>&#29190;</End>
+        <Start>摊</Start>
+        <End>摊</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#29226;</Start>
-        <End>&#29226;</End>
+        <Start>摧</Start>
+        <End>摧</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#29233;</Start>
-        <End>&#29233;</End>
+        <Start>撑</Start>
+        <End>撑</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#29255;</Start>
-        <End>&#29256;</End>
+        <Start>撕</Start>
+        <End>撕</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#29260;</Start>
-        <End>&#29260;</End>
+        <Start>撞</Start>
+        <End>撞</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#29289;</Start>
-        <End>&#29289;</End>
+        <Start>撤</Start>
+        <End>撤</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#29298;</Start>
-        <End>&#29298;</End>
+        <Start>播</Start>
+        <End>播</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#29305;</Start>
-        <End>&#29306;</End>
+        <Start>擅</Start>
+        <End>擅</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#29366;</Start>
-        <End>&#29366;</End>
+        <Start>操</Start>
+        <End>操</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#29378;</Start>
-        <End>&#29378;</End>
+        <Start>攒</Start>
+        <End>攒</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#29409;</Start>
-        <End>&#29409;</End>
+        <Start>支</Start>
+        <End>支</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#29417;</Start>
-        <End>&#29417;</End>
+        <Start>收</Start>
+        <End>收</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#29420;</Start>
-        <End>&#29420;</End>
+        <Start>改</Start>
+        <End>改</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#29436;</Start>
-        <End>&#29436;</End>
+        <Start>攻</Start>
+        <End>攻</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#29454;</Start>
-        <End>&#29454;</End>
+        <Start>放</Start>
+        <End>政</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#29467;</Start>
-        <End>&#29467;</End>
+        <Start>效</Start>
+        <End>效</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#29502;</Start>
-        <End>&#29502;</End>
+        <Start>敌</Start>
+        <End>敌</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#29575;</Start>
-        <End>&#29575;</End>
+        <Start>敏</Start>
+        <End>敏</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#29579;</Start>
-        <End>&#29579;</End>
+        <Start>救</Start>
+        <End>救</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#29609;</Start>
-        <End>&#29609;</End>
+        <Start>教</Start>
+        <End>教</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#29615;</Start>
-        <End>&#29616;</End>
+        <Start>敢</Start>
+        <End>散</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#29699;</Start>
-        <End>&#29699;</End>
+        <Start>数</Start>
+        <End>数</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#29702;</Start>
-        <End>&#29702;</End>
+        <Start>整</Start>
+        <End>整</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#29747;</Start>
-        <End>&#29747;</End>
+        <Start>文</Start>
+        <End>文</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#29790;</Start>
-        <End>&#29790;</End>
+        <Start>斗</Start>
+        <End>斗</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#29926;</Start>
-        <End>&#29926;</End>
+        <Start>料</Start>
+        <End>料</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#29942;</Start>
-        <End>&#29942;</End>
+        <Start>斥</Start>
+        <End>斥</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#29983;</Start>
-        <End>&#29983;</End>
+        <Start>斧</Start>
+        <End>斧</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#29992;</Start>
-        <End>&#29992;</End>
+        <Start>斩</Start>
+        <End>斩</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#30002;</Start>
-        <End>&#30002;</End>
+        <Start>断</Start>
+        <End>断</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#30005;</Start>
-        <End>&#30005;</End>
+        <Start>斯</Start>
+        <End>新</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#30007;</Start>
-        <End>&#30007;</End>
+        <Start>方</Start>
+        <End>方</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#30011;</Start>
-        <End>&#30011;</End>
+        <Start>施</Start>
+        <End>施</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#30028;</Start>
-        <End>&#30028;</End>
+        <Start>旁</Start>
+        <End>旁</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#30041;</Start>
-        <End>&#30041;</End>
+        <Start>旅</Start>
+        <End>旅</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#30097;</Start>
-        <End>&#30097;</End>
+        <Start>旋</Start>
+        <End>旋</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#30103;</Start>
-        <End>&#30103;</End>
+        <Start>族</Start>
+        <End>族</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#30130;</Start>
-        <End>&#30130;</End>
+        <Start>旗</Start>
+        <End>旗</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#30142;</Start>
-        <End>&#30142;</End>
+        <Start>无</Start>
+        <End>无</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#30171;</Start>
-        <End>&#30171;</End>
+        <Start>日</Start>
+        <End>日</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#30331;</Start>
-        <End>&#30331;</End>
+        <Start>旧</Start>
+        <End>早</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#30334;</Start>
-        <End>&#30334;</End>
+        <Start>时</Start>
+        <End>时</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#30340;</Start>
-        <End>&#30340;</End>
+        <Start>昂</Start>
+        <End>昂</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#30343;</Start>
-        <End>&#30343;</End>
+        <Start>昆</Start>
+        <End>昆</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#30408;</Start>
-        <End>&#30408;</End>
+        <Start>明</Start>
+        <End>昏</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#30410;</Start>
-        <End>&#30410;</End>
+        <Start>易</Start>
+        <End>易</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#30423;</Start>
-        <End>&#30423;</End>
+        <Start>星</Start>
+        <End>星</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#30431;</Start>
-        <End>&#30431;</End>
+        <Start>昨</Start>
+        <End>昨</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#30446;</Start>
-        <End>&#30446;</End>
+        <Start>是</Start>
+        <End>是</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#30450;</Start>
-        <End>&#30450;</End>
+        <Start>显</Start>
+        <End>显</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#30452;</Start>
-        <End>&#30452;</End>
+        <Start>晃</Start>
+        <End>晃</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#30456;</Start>
-        <End>&#30456;</End>
+        <Start>晋</Start>
+        <End>晋</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#30462;</Start>
-        <End>&#30462;</End>
+        <Start>晓</Start>
+        <End>晓</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#30475;</Start>
-        <End>&#30475;</End>
+        <Start>晕</Start>
+        <End>晕</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#30505;</Start>
-        <End>&#30505;</End>
+        <Start>晚</Start>
+        <End>晚</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#30524;</Start>
-        <End>&#30524;</End>
+        <Start>普</Start>
+        <End>景</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#30596;</Start>
-        <End>&#30596;</End>
+        <Start>晶</Start>
+        <End>晶</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#30683;</Start>
-        <End>&#30683;</End>
+        <Start>智</Start>
+        <End>智</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#30690;</Start>
-        <End>&#30690;</End>
+        <Start>暂</Start>
+        <End>暂</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#30693;</Start>
-        <End>&#30693;</End>
+        <Start>暗</Start>
+        <End>暗</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#30701;</Start>
-        <End>&#30701;</End>
+        <Start>暴</Start>
+        <End>暴</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#30707;</Start>
-        <End>&#30707;</End>
+        <Start>曲</Start>
+        <End>曲</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#30719;</Start>
-        <End>&#30719;</End>
+        <Start>更</Start>
+        <End>更</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#30721;</Start>
-        <End>&#30721;</End>
+        <Start>曾</Start>
+        <End>最</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#30733;</Start>
-        <End>&#30733;</End>
+        <Start>月</Start>
+        <End>有</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#30772;</Start>
-        <End>&#30772;</End>
+        <Start>朋</Start>
+        <End>朋</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#30784;</Start>
-        <End>&#30784;</End>
+        <Start>服</Start>
+        <End>服</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#30830;</Start>
-        <End>&#30830;</End>
+        <Start>朗</Start>
+        <End>朗</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#30862;</Start>
-        <End>&#30862;</End>
+        <Start>望</Start>
+        <End>望</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#30913;</Start>
-        <End>&#30913;</End>
+        <Start>期</Start>
+        <End>期</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#31034;</Start>
-        <End>&#31034;</End>
+        <Start>木</Start>
+        <End>木</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#31036;</Start>
-        <End>&#31036;</End>
+        <Start>未</Start>
+        <End>本</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#31048;</Start>
-        <End>&#31048;</End>
+        <Start>术</Start>
+        <End>术</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#31062;</Start>
-        <End>&#31062;</End>
+        <Start>朱</Start>
+        <End>朱</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#31069;</Start>
-        <End>&#31070;</End>
+        <Start>朴</Start>
+        <End>朴</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#31080;</Start>
-        <End>&#31080;</End>
+        <Start>机</Start>
+        <End>机</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#31085;</Start>
-        <End>&#31085;</End>
+        <Start>朽</Start>
+        <End>朽</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#31095;</Start>
-        <End>&#31095;</End>
+        <Start>杀</Start>
+        <End>杀</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#31105;</Start>
-        <End>&#31105;</End>
+        <Start>杂</Start>
+        <End>权</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#31119;</Start>
-        <End>&#31119;</End>
+        <Start>材</Start>
+        <End>村</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#31163;</Start>
-        <End>&#31163;</End>
+        <Start>杖</Start>
+        <End>杖</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#31169;</Start>
-        <End>&#31169;</End>
+        <Start>束</Start>
+        <End>束</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#31181;</Start>
-        <End>&#31181;</End>
+        <Start>条</Start>
+        <End>条</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#31186;</Start>
-        <End>&#31186;</End>
+        <Start>来</Start>
+        <End>来</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#31192;</Start>
-        <End>&#31192;</End>
+        <Start>杰</Start>
+        <End>杰</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#31215;</Start>
-        <End>&#31216;</End>
+        <Start>松</Start>
+        <End>板</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#31227;</Start>
-        <End>&#31227;</End>
+        <Start>极</Start>
+        <End>极</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#31243;</Start>
-        <End>&#31243;</End>
+        <Start>林</Start>
+        <End>林</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#31245;</Start>
-        <End>&#31246;</End>
+        <Start>枚</Start>
+        <End>枚</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#31302;</Start>
-        <End>&#31302;</End>
+        <Start>果</Start>
+        <End>果</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#31348;</Start>
-        <End>&#31348;</End>
+        <Start>枪</Start>
+        <End>枫</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#31354;</Start>
-        <End>&#31354;</End>
+        <Start>架</Start>
+        <End>枷</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#31359;</Start>
-        <End>&#31359;</End>
+        <Start>柄</Start>
+        <End>柄</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#31361;</Start>
-        <End>&#31361;</End>
+        <Start>某</Start>
+        <End>某</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#31383;</Start>
-        <End>&#31383;</End>
+        <Start>染</Start>
+        <End>染</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#31435;</Start>
-        <End>&#31435;</End>
+        <Start>查</Start>
+        <End>查</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#31449;</Start>
-        <End>&#31449;</End>
+        <Start>柱</Start>
+        <End>柱</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#31454;</Start>
-        <End>&#31454;</End>
+        <Start>标</Start>
+        <End>标</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#31456;</Start>
-        <End>&#31456;</End>
+        <Start>栏</Start>
+        <End>栏</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#31471;</Start>
-        <End>&#31471;</End>
+        <Start>树</Start>
+        <End>树</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#31526;</Start>
-        <End>&#31526;</End>
+        <Start>栗</Start>
+        <End>栗</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#31532;</Start>
-        <End>&#31532;</End>
+        <Start>样</Start>
+        <End>根</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#31561;</Start>
-        <End>&#31561;</End>
+        <Start>格</Start>
+        <End>格</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#31649;</Start>
-        <End>&#31649;</End>
+        <Start>框</Start>
+        <End>框</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#31661;</Start>
-        <End>&#31661;</End>
+        <Start>桌</Start>
+        <End>桌</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#31665;</Start>
-        <End>&#31665;</End>
+        <Start>档</Start>
+        <End>档</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#31859;</Start>
-        <End>&#31859;</End>
+        <Start>桥</Start>
+        <End>桥</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#31867;</Start>
-        <End>&#31867;</End>
+        <Start>梁</Start>
+        <End>梁</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#31934;</Start>
-        <End>&#31934;</End>
+        <Start>梅</Start>
+        <End>梅</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#31946;</Start>
-        <End>&#31946;</End>
+        <Start>梦</Start>
+        <End>梦</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#31958;</Start>
-        <End>&#31958;</End>
+        <Start>械</Start>
+        <End>械</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#31995;</Start>
-        <End>&#31995;</End>
+        <Start>检</Start>
+        <End>检</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#32032;</Start>
-        <End>&#32032;</End>
+        <Start>棉</Start>
+        <End>棉</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#32039;</Start>
-        <End>&#32039;</End>
+        <Start>棍</Start>
+        <End>棍</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#32321;</Start>
-        <End>&#32321;</End>
+        <Start>棒</Start>
+        <End>棒</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#32423;</Start>
-        <End>&#32423;</End>
+        <Start>棘</Start>
+        <End>棘</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#32435;</Start>
-        <End>&#32435;</End>
+        <Start>森</Start>
+        <End>森</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#32437;</Start>
-        <End>&#32437;</End>
+        <Start>棱</Start>
+        <End>棱</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#32445;</Start>
-        <End>&#32445;</End>
+        <Start>植</Start>
+        <End>植</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#32447;</Start>
-        <End>&#32447;</End>
+        <Start>概</Start>
+        <End>概</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#32451;</Start>
-        <End>&#32452;</End>
+        <Start>槽</Start>
+        <End>槽</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#32456;</Start>
-        <End>&#32456;</End>
+        <Start>模</Start>
+        <End>模</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#32463;</Start>
-        <End>&#32463;</End>
+        <Start>樱</Start>
+        <End>樱</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#32465;</Start>
-        <End>&#32465;</End>
+        <Start>橙</Start>
+        <End>橙</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#32467;</Start>
-        <End>&#32467;</End>
+        <Start>欠</Start>
+        <End>欣</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#32469;</Start>
-        <End>&#32469;</End>
+        <Start>欧</Start>
+        <End>欧</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#32473;</Start>
-        <End>&#32473;</End>
+        <Start>欲</Start>
+        <End>欲</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#32477;</Start>
-        <End>&#32477;</End>
+        <Start>欺</Start>
+        <End>欺</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#32487;</Start>
-        <End>&#32487;</End>
+        <Start>款</Start>
+        <End>款</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#32493;</Start>
-        <End>&#32493;</End>
+        <Start>歇</Start>
+        <End>歇</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#32509;</Start>
-        <End>&#32509;</End>
+        <Start>歉</Start>
+        <End>歉</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#32531;</Start>
-        <End>&#32531;</End>
+        <Start>歌</Start>
+        <End>歌</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#32534;</Start>
-        <End>&#32534;</End>
+        <Start>止</Start>
+        <End>武</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#32538;</Start>
-        <End>&#32538;</End>
+        <Start>死</Start>
+        <End>死</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#32544;</Start>
-        <End>&#32544;</End>
+        <Start>殊</Start>
+        <End>残</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#32553;</Start>
-        <End>&#32553;</End>
+        <Start>段</Start>
+        <End>段</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#32580;</Start>
-        <End>&#32580;</End>
+        <Start>殿</Start>
+        <End>殿</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#32602;</Start>
-        <End>&#32602;</End>
+        <Start>毁</Start>
+        <End>毁</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#32622;</Start>
-        <End>&#32622;</End>
+        <Start>毅</Start>
+        <End>毅</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#32654;</Start>
-        <End>&#32654;</End>
+        <Start>母</Start>
+        <End>母</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#32705;</Start>
-        <End>&#32705;</End>
+        <Start>每</Start>
+        <End>每</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#32763;</Start>
-        <End>&#32764;</End>
+        <Start>毒</Start>
+        <End>毒</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#32771;</Start>
-        <End>&#32771;</End>
+        <Start>比</Start>
+        <End>毕</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#32773;</Start>
-        <End>&#32773;</End>
+        <Start>毛</Start>
+        <End>毛</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#32780;</Start>
-        <End>&#32780;</End>
+        <Start>氏</Start>
+        <End>氏</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#32784;</Start>
-        <End>&#32784;</End>
+        <Start>民</Start>
+        <End>民</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#32791;</Start>
-        <End>&#32791;</End>
+        <Start>气</Start>
+        <End>气</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#32819;</Start>
-        <End>&#32819;</End>
+        <Start>水</Start>
+        <End>水</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#32842;</Start>
-        <End>&#32844;</End>
+        <Start>永</Start>
+        <End>永</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#32852;</Start>
-        <End>&#32852;</End>
+        <Start>求</Start>
+        <End>求</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#32858;</Start>
-        <End>&#32858;</End>
+        <Start>汉</Start>
+        <End>汉</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#32874;</Start>
-        <End>&#32874;</End>
+        <Start>汗</Start>
+        <End>汗</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#32920;</Start>
-        <End>&#32920;</End>
+        <Start>污</Start>
+        <End>污</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#32937;</Start>
-        <End>&#32937;</End>
+        <Start>汰</Start>
+        <End>汰</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#32961;</Start>
-        <End>&#32961;</End>
+        <Start>汲</Start>
+        <End>汲</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#32972;</Start>
-        <End>&#32972;</End>
+        <Start>沉</Start>
+        <End>沉</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#32988;</Start>
-        <End>&#32988;</End>
+        <Start>沌</Start>
+        <End>沌</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#33021;</Start>
-        <End>&#33021;</End>
+        <Start>沐</Start>
+        <End>沐</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#33033;</Start>
-        <End>&#33033;</End>
+        <Start>沙</Start>
+        <End>沙</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#33039;</Start>
-        <End>&#33039;</End>
+        <Start>没</Start>
+        <End>没</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#33050;</Start>
-        <End>&#33050;</End>
+        <Start>河</Start>
+        <End>河</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#33080;</Start>
-        <End>&#33080;</End>
+        <Start>油</Start>
+        <End>油</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#33152;</Start>
-        <End>&#33152;</End>
+        <Start>治</Start>
+        <End>沼</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#33218;</Start>
-        <End>&#33218;</End>
+        <Start>泉</Start>
+        <End>泉</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#33258;</Start>
-        <End>&#33258;</End>
+        <Start>法</Start>
+        <End>法</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#33267;</Start>
-        <End>&#33268;</End>
+        <Start>波</Start>
+        <End>波</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#33292;</Start>
-        <End>&#33292;</End>
+        <Start>泥</Start>
+        <End>泥</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#33310;</Start>
-        <End>&#33310;</End>
+        <Start>注</Start>
+        <End>注</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#33394;</Start>
-        <End>&#33394;</End>
+        <Start>泪</Start>
+        <End>泪</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#33457;</Start>
-        <End>&#33457;</End>
+        <Start>泰</Start>
+        <End>泰</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#33509;</Start>
-        <End>&#33510;</End>
+        <Start>泽</Start>
+        <End>泽</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#33521;</Start>
-        <End>&#33521;</End>
+        <Start>洁</Start>
+        <End>洁</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#33539;</Start>
-        <End>&#33539;</End>
+        <Start>洗</Start>
+        <End>洗</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#33616;</Start>
-        <End>&#33616;</End>
+        <Start>洛</Start>
+        <End>洛</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#33633;</Start>
-        <End>&#33633;</End>
+        <Start>洞</Start>
+        <End>洞</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#33647;</Start>
-        <End>&#33647;</End>
+        <Start>活</Start>
+        <End>活</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#33673;</Start>
-        <End>&#33673;</End>
+        <Start>派</Start>
+        <End>派</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#33719;</Start>
-        <End>&#33719;</End>
+        <Start>流</Start>
+        <End>流</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#33756;</Start>
-        <End>&#33756;</End>
+        <Start>浅</Start>
+        <End>浆</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#33778;</Start>
-        <End>&#33778;</End>
+        <Start>测</Start>
+        <End>测</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#33832;</Start>
-        <End>&#33832;</End>
+        <Start>浑</Start>
+        <End>浑</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#33853;</Start>
-        <End>&#33853;</End>
+        <Start>浓</Start>
+        <End>浓</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#33945;</Start>
-        <End>&#33945;</End>
+        <Start>浪</Start>
+        <End>浪</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#33988;</Start>
-        <End>&#33988;</End>
+        <Start>浮</Start>
+        <End>浮</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#34109;</Start>
-        <End>&#34109;</End>
+        <Start>浴</Start>
+        <End>浴</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#34382;</Start>
-        <End>&#34382;</End>
+        <Start>海</Start>
+        <End>海</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#34394;</Start>
-        <End>&#34394;</End>
+        <Start>消</Start>
+        <End>消</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#34701;</Start>
-        <End>&#34701;</End>
+        <Start>涌</Start>
+        <End>涌</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#34746;</Start>
-        <End>&#34746;</End>
+        <Start>涡</Start>
+        <End>涡</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#34880;</Start>
-        <End>&#34880;</End>
+        <Start>淘</Start>
+        <End>淘</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#34892;</Start>
-        <End>&#34892;</End>
+        <Start>淬</Start>
+        <End>淬</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#34917;</Start>
-        <End>&#34917;</End>
+        <Start>深</Start>
+        <End>深</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#34920;</Start>
-        <End>&#34920;</End>
+        <Start>混</Start>
+        <End>混</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#34955;</Start>
-        <End>&#34955;</End>
+        <Start>清</Start>
+        <End>清</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#34957;</Start>
-        <End>&#34957;</End>
+        <Start>渊</Start>
+        <End>渊</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#34966;</Start>
-        <End>&#34966;</End>
+        <Start>温</Start>
+        <End>温</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#34987;</Start>
-        <End>&#34987;</End>
+        <Start>渲</Start>
+        <End>渲</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#34989;</Start>
-        <End>&#34989;</End>
+        <Start>游</Start>
+        <End>游</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#35010;</Start>
-        <End>&#35010;</End>
+        <Start>湖</Start>
+        <End>湖</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#35013;</Start>
-        <End>&#35013;</End>
+        <Start>湮</Start>
+        <End>湮</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#35199;</Start>
-        <End>&#35199;</End>
+        <Start>溃</Start>
+        <End>溃</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#35201;</Start>
-        <End>&#35201;</End>
+        <Start>源</Start>
+        <End>源</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#35270;</Start>
-        <End>&#35270;</End>
+        <Start>溜</Start>
+        <End>溜</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#35272;</Start>
-        <End>&#35272;</End>
+        <Start>滕</Start>
+        <End>滕</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#35282;</Start>
-        <End>&#35282;</End>
+        <Start>滚</Start>
+        <End>滚</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#35299;</Start>
-        <End>&#35299;</End>
+        <Start>满</Start>
+        <End>满</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#35328;</Start>
-        <End>&#35328;</End>
+        <Start>滩</Start>
+        <End>滩</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#35748;</Start>
-        <End>&#35748;</End>
+        <Start>滴</Start>
+        <End>滴</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#35757;</Start>
-        <End>&#35757;</End>
+        <Start>漠</Start>
+        <End>漠</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#35760;</Start>
-        <End>&#35760;</End>
+        <Start>漩</Start>
+        <End>漩</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#35768;</Start>
-        <End>&#35768;</End>
+        <Start>漫</Start>
+        <End>漫</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#35774;</Start>
-        <End>&#35774;</End>
+        <Start>潘</Start>
+        <End>潘</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#35781;</Start>
-        <End>&#35782;</End>
+        <Start>潜</Start>
+        <End>潜</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#35797;</Start>
-        <End>&#35797;</End>
+        <Start>激</Start>
+        <End>激</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#35805;</Start>
-        <End>&#35805;</End>
+        <Start>火</Start>
+        <End>火</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#35813;</Start>
-        <End>&#35813;</End>
+        <Start>灭</Start>
+        <End>灭</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#35821;</Start>
-        <End>&#35821;</End>
+        <Start>灰</Start>
+        <End>灰</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#35823;</Start>
-        <End>&#35823;</End>
+        <Start>灵</Start>
+        <End>灵</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#35831;</Start>
-        <End>&#35831;</End>
+        <Start>灼</Start>
+        <End>灼</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#35835;</Start>
-        <End>&#35835;</End>
+        <Start>灾</Start>
+        <End>灾</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#35843;</Start>
-        <End>&#35843;</End>
+        <Start>炫</Start>
+        <End>炫</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#35874;</Start>
-        <End>&#35874;</End>
+        <Start>炮</Start>
+        <End>炮</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#36125;</Start>
-        <End>&#36125;</End>
+        <Start>炸</Start>
+        <End>点</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#36127;</Start>
-        <End>&#36127;</End>
+        <Start>炼</Start>
+        <End>炼</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#36131;</Start>
-        <End>&#36131;</End>
+        <Start>烈</Start>
+        <End>烈</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#36133;</Start>
-        <End>&#36134;</End>
+        <Start>烙</Start>
+        <End>烙</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#36136;</Start>
-        <End>&#36136;</End>
+        <Start>烟</Start>
+        <End>烟</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#36141;</Start>
-        <End>&#36141;</End>
+        <Start>烦</Start>
+        <End>烧</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#36153;</Start>
-        <End>&#36153;</End>
+        <Start>烬</Start>
+        <End>热</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#36156;</Start>
-        <End>&#36156;</End>
+        <Start>焉</Start>
+        <End>焉</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#36171;</Start>
-        <End>&#36171;</End>
+        <Start>焰</Start>
+        <End>焰</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#36187;</Start>
-        <End>&#36187;</End>
+        <Start>然</Start>
+        <End>然</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#36192;</Start>
-        <End>&#36192;</End>
+        <Start>熊</Start>
+        <End>熊</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#36203;</Start>
-        <End>&#36203;</End>
+        <Start>熔</Start>
+        <End>熔</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#36208;</Start>
-        <End>&#36208;</End>
+        <Start>熟</Start>
+        <End>熟</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#36215;</Start>
-        <End>&#36215;</End>
+        <Start>燕</Start>
+        <End>燕</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#36229;</Start>
-        <End>&#36229;</End>
+        <Start>爆</Start>
+        <End>爆</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#36234;</Start>
-        <End>&#36234;</End>
+        <Start>爪</Start>
+        <End>爪</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#36275;</Start>
-        <End>&#36275;</End>
+        <Start>爬</Start>
+        <End>爬</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#36291;</Start>
-        <End>&#36291;</End>
+        <Start>爱</Start>
+        <End>爱</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#36305;</Start>
-        <End>&#36305;</End>
+        <Start>爵</Start>
+        <End>爷</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#36317;</Start>
-        <End>&#36317;</End>
+        <Start>片</Start>
+        <End>版</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#36386;</Start>
-        <End>&#36386;</End>
+        <Start>牌</Start>
+        <End>牌</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#36523;</Start>
-        <End>&#36523;</End>
+        <Start>牙</Start>
+        <End>牙</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#36527;</Start>
-        <End>&#36527;</End>
+        <Start>牛</Start>
+        <End>牛</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#36716;</Start>
-        <End>&#36716;</End>
+        <Start>牢</Start>
+        <End>牢</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#36731;</Start>
-        <End>&#36731;</End>
+        <Start>牧</Start>
+        <End>牧</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#36733;</Start>
-        <End>&#36733;</End>
+        <Start>物</Start>
+        <End>物</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#36753;</Start>
-        <End>&#36753;</End>
+        <Start>牲</Start>
+        <End>牲</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#36755;</Start>
-        <End>&#36755;</End>
+        <Start>特</Start>
+        <End>牺</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#36767;</Start>
-        <End>&#36767;</End>
+        <Start>犬</Start>
+        <End>犬</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#36776;</Start>
-        <End>&#36776;</End>
+        <Start>犯</Start>
+        <End>犯</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#36793;</Start>
-        <End>&#36793;</End>
+        <Start>状</Start>
+        <End>状</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#36798;</Start>
-        <End>&#36798;</End>
+        <Start>狂</Start>
+        <End>狂</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#36805;</Start>
-        <End>&#36805;</End>
+        <Start>狄</Start>
+        <End>狄</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#36807;</Start>
-        <End>&#36807;</End>
+        <Start>狐</Start>
+        <End>狐</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#36816;</Start>
-        <End>&#36817;</End>
+        <Start>狡</Start>
+        <End>狡</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#36820;</Start>
-        <End>&#36820;</End>
+        <Start>狩</Start>
+        <End>狩</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#36824;</Start>
-        <End>&#36825;</End>
+        <Start>独</Start>
+        <End>独</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#36827;</Start>
-        <End>&#36828;</End>
+        <Start>狮</Start>
+        <End>狮</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#36830;</Start>
-        <End>&#36831;</End>
+        <Start>狱</Start>
+        <End>狱</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#36842;</Start>
-        <End>&#36843;</End>
+        <Start>狼</Start>
+        <End>狼</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#36855;</Start>
-        <End>&#36855;</End>
+        <Start>猎</Start>
+        <End>猎</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#36864;</Start>
-        <End>&#36866;</End>
+        <Start>猛</Start>
+        <End>猛</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#36873;</Start>
-        <End>&#36873;</End>
+        <Start>献</Start>
+        <End>献</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#36879;</Start>
-        <End>&#36879;</End>
+        <Start>猾</Start>
+        <End>猾</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#36882;</Start>
-        <End>&#36882;</End>
+        <Start>率</Start>
+        <End>率</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#36890;</Start>
-        <End>&#36890;</End>
+        <Start>王</Start>
+        <End>王</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#36895;</Start>
-        <End>&#36896;</End>
+        <Start>玛</Start>
+        <End>玛</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#36926;</Start>
-        <End>&#36926;</End>
+        <Start>玩</Start>
+        <End>玩</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#36947;</Start>
-        <End>&#36947;</End>
+        <Start>玫</Start>
+        <End>玫</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#36951;</Start>
-        <End>&#36951;</End>
+        <Start>环</Start>
+        <End>现</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#36991;</Start>
-        <End>&#36992;</End>
+        <Start>珍</Start>
+        <End>珍</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#37027;</Start>
-        <End>&#37027;</End>
+        <Start>珠</Start>
+        <End>珠</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#37096;</Start>
-        <End>&#37096;</End>
+        <Start>球</Start>
+        <End>球</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#37117;</Start>
-        <End>&#37117;</End>
+        <Start>理</Start>
+        <End>理</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#37197;</Start>
-        <End>&#37197;</End>
+        <Start>琳</Start>
+        <End>琳</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#37322;</Start>
-        <End>&#37322;</End>
+        <Start>瑞</Start>
+        <End>瑟</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#37324;</Start>
-        <End>&#37327;</End>
+        <Start>瑰</Start>
+        <End>瑰</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#37329;</Start>
-        <End>&#37329;</End>
+        <Start>瓜</Start>
+        <End>瓜</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#38024;</Start>
-        <End>&#38025;</End>
+        <Start>瓦</Start>
+        <End>瓦</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#38047;</Start>
-        <End>&#38047;</End>
+        <Start>瓶</Start>
+        <End>瓶</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#38050;</Start>
-        <End>&#38050;</End>
+        <Start>甘</Start>
+        <End>甘</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#38081;</Start>
-        <End>&#38081;</End>
+        <Start>生</Start>
+        <End>生</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#38136;</Start>
-        <End>&#38136;</End>
+        <Start>用</Start>
+        <End>用</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#38142;</Start>
-        <End>&#38142;</End>
+        <Start>由</Start>
+        <End>甲</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#38144;</Start>
-        <End>&#38145;</End>
+        <Start>电</Start>
+        <End>电</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#38155;</Start>
-        <End>&#38155;</End>
+        <Start>男</Start>
+        <End>男</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#38169;</Start>
-        <End>&#38169;</End>
+        <Start>画</Start>
+        <End>画</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#38180;</Start>
-        <End>&#38180;</End>
+        <Start>界</Start>
+        <End>界</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#38190;</Start>
-        <End>&#38191;</End>
+        <Start>畏</Start>
+        <End>畏</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#38203;</Start>
-        <End>&#38203;</End>
+        <Start>畔</Start>
+        <End>畔</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#38215;</Start>
-        <End>&#38215;</End>
+        <Start>留</Start>
+        <End>留</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#38255;</Start>
-        <End>&#38255;</End>
+        <Start>畸</Start>
+        <End>畸</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#38271;</Start>
-        <End>&#38271;</End>
+        <Start>疑</Start>
+        <End>疑</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#38376;</Start>
-        <End>&#38376;</End>
+        <Start>疗</Start>
+        <End>疗</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#38378;</Start>
-        <End>&#38378;</End>
+        <Start>疯</Start>
+        <End>疯</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#38381;</Start>
-        <End>&#38382;</End>
+        <Start>疲</Start>
+        <End>疲</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#38386;</Start>
-        <End>&#38386;</End>
+        <Start>疼</Start>
+        <End>疼</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#38388;</Start>
-        <End>&#38388;</End>
+        <Start>疾</Start>
+        <End>疾</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#38431;</Start>
-        <End>&#38431;</End>
+        <Start>痛</Start>
+        <End>痛</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#38449;</Start>
-        <End>&#38454;</End>
+        <Start>登</Start>
+        <End>登</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#38463;</Start>
-        <End>&#38463;</End>
+        <Start>白</Start>
+        <End>百</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#38468;</Start>
-        <End>&#38468;</End>
+        <Start>的</Start>
+        <End>的</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#38477;</Start>
-        <End>&#38477;</End>
+        <Start>皇</Start>
+        <End>皇</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#38480;</Start>
-        <End>&#38480;</End>
+        <Start>皮</Start>
+        <End>皮</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#38500;</Start>
-        <End>&#38500;</End>
+        <Start>盈</Start>
+        <End>盈</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#38504;</Start>
-        <End>&#38505;</End>
+        <Start>益</Start>
+        <End>益</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#38519;</Start>
-        <End>&#38519;</End>
+        <Start>监</Start>
+        <End>盒</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#38543;</Start>
-        <End>&#38544;</End>
+        <Start>盖</Start>
+        <End>盗</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#38596;</Start>
-        <End>&#38596;</End>
+        <Start>盟</Start>
+        <End>盟</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#38598;</Start>
-        <End>&#38599;</End>
+        <Start>目</Start>
+        <End>目</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#38613;</Start>
-        <End>&#38613;</End>
+        <Start>盲</Start>
+        <End>盲</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#38632;</Start>
-        <End>&#38632;</End>
+        <Start>直</Start>
+        <End>直</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#38634;</Start>
-        <End>&#38634;</End>
+        <Start>相</Start>
+        <End>盹</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#38647;</Start>
-        <End>&#38647;</End>
+        <Start>盾</Start>
+        <End>盾</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#38654;</Start>
-        <End>&#38654;</End>
+        <Start>省</Start>
+        <End>省</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#38656;</Start>
-        <End>&#38656;</End>
+        <Start>看</Start>
+        <End>看</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#38662;</Start>
-        <End>&#38663;</End>
+        <Start>真</Start>
+        <End>真</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#38684;</Start>
-        <End>&#38684;</End>
+        <Start>眨</Start>
+        <End>眩</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#38745;</Start>
-        <End>&#38745;</End>
+        <Start>眸</Start>
+        <End>眸</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#38750;</Start>
-        <End>&#38750;</End>
+        <Start>眼</Start>
+        <End>眼</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#38752;</Start>
-        <End>&#38752;</End>
+        <Start>着</Start>
+        <End>着</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#38754;</Start>
-        <End>&#38754;</End>
+        <Start>睡</Start>
+        <End>睡</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#38772;</Start>
-        <End>&#38772;</End>
+        <Start>瞄</Start>
+        <End>瞄</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#38899;</Start>
-        <End>&#38899;</End>
+        <Start>瞌</Start>
+        <End>瞌</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#39029;</Start>
-        <End>&#39030;</End>
+        <Start>瞬</Start>
+        <End>瞬</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#39033;</Start>
-        <End>&#39033;</End>
+        <Start>矛</Start>
+        <End>矛</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#39035;</Start>
-        <End>&#39035;</End>
+        <Start>矢</Start>
+        <End>矢</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#39044;</Start>
-        <End>&#39044;</End>
+        <Start>知</Start>
+        <End>知</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#39046;</Start>
-        <End>&#39046;</End>
+        <Start>短</Start>
+        <End>短</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#39057;</Start>
-        <End>&#39057;</End>
+        <Start>石</Start>
+        <End>石</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#39069;</Start>
-        <End>&#39069;</End>
+        <Start>矿</Start>
+        <End>矿</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#39076;</Start>
-        <End>&#39076;</End>
+        <Start>码</Start>
+        <End>码</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#39118;</Start>
-        <End>&#39118;</End>
+        <Start>砍</Start>
+        <End>砍</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#39134;</Start>
-        <End>&#39134;</End>
+        <Start>研</Start>
+        <End>研</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#39278;</Start>
-        <End>&#39278;</End>
+        <Start>破</Start>
+        <End>破</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#39318;</Start>
-        <End>&#39318;</End>
+        <Start>础</Start>
+        <End>础</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#39537;</Start>
-        <End>&#39537;</End>
+        <Start>硬</Start>
+        <End>硬</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#39564;</Start>
-        <End>&#39564;</End>
+        <Start>确</Start>
+        <End>确</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#39569;</Start>
-        <End>&#39569;</End>
+        <Start>碍</Start>
+        <End>碎</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#39592;</Start>
-        <End>&#39592;</End>
+        <Start>碰</Start>
+        <End>碰</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#39640;</Start>
-        <End>&#39640;</End>
+        <Start>磁</Start>
+        <End>磁</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#39740;</Start>
-        <End>&#39740;</End>
+        <Start>磋</Start>
+        <End>磋</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#39746;</Start>
-        <End>&#39746;</End>
+        <Start>磨</Start>
+        <End>磨</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#39764;</Start>
-        <End>&#39764;</End>
+        <Start>示</Start>
+        <End>示</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#40560;</Start>
-        <End>&#40560;</End>
+        <Start>礼</Start>
+        <End>礼</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#40654;</Start>
-        <End>&#40654;</End>
+        <Start>祈</Start>
+        <End>祈</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#40664;</Start>
-        <End>&#40664;</End>
+        <Start>祖</Start>
+        <End>祖</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#40723;</Start>
-        <End>&#40723;</End>
+        <Start>祝</Start>
+        <End>神</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#40736;</Start>
-        <End>&#40736;</End>
+        <Start>祥</Start>
+        <End>祥</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#40831;</Start>
-        <End>&#40831;</End>
+        <Start>票</Start>
+        <End>票</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#40857;</Start>
-        <End>&#40857;</End>
+        <Start>祭</Start>
+        <End>祭</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#65281;</Start>
-        <End>&#65281;</End>
+        <Start>祷</Start>
+        <End>祸</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#65288;</Start>
-        <End>&#65289;</End>
+        <Start>禁</Start>
+        <End>禁</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#65292;</Start>
-        <End>&#65292;</End>
+        <Start>福</Start>
+        <End>福</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#65306;</Start>
-        <End>&#65307;</End>
+        <Start>离</Start>
+        <End>离</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>&#65311;</Start>
-        <End>&#65311;</End>
+        <Start>私</Start>
+        <End>私</End>
+      </CharacterRegion>
+      <CharacterRegion>
+        <Start>种</Start>
+        <End>种</End>
+      </CharacterRegion>
+      <CharacterRegion>
+        <Start>科</Start>
+        <End>秒</End>
+      </CharacterRegion>
+      <CharacterRegion>
+        <Start>秘</Start>
+        <End>秘</End>
+      </CharacterRegion>
+      <CharacterRegion>
+        <Start>秩</Start>
+        <End>秩</End>
+      </CharacterRegion>
+      <CharacterRegion>
+        <Start>积</Start>
+        <End>称</End>
+      </CharacterRegion>
+      <CharacterRegion>
+        <Start>移</Start>
+        <End>移</End>
+      </CharacterRegion>
+      <CharacterRegion>
+        <Start>稀</Start>
+        <End>稀</End>
+      </CharacterRegion>
+      <CharacterRegion>
+        <Start>程</Start>
+        <End>程</End>
+      </CharacterRegion>
+      <CharacterRegion>
+        <Start>稍</Start>
+        <End>税</End>
+      </CharacterRegion>
+      <CharacterRegion>
+        <Start>稳</Start>
+        <End>稳</End>
+      </CharacterRegion>
+      <CharacterRegion>
+        <Start>穆</Start>
+        <End>穆</End>
+      </CharacterRegion>
+      <CharacterRegion>
+        <Start>穴</Start>
+        <End>穴</End>
+      </CharacterRegion>
+      <CharacterRegion>
+        <Start>究</Start>
+        <End>究</End>
+      </CharacterRegion>
+      <CharacterRegion>
+        <Start>空</Start>
+        <End>空</End>
+      </CharacterRegion>
+      <CharacterRegion>
+        <Start>穿</Start>
+        <End>穿</End>
+      </CharacterRegion>
+      <CharacterRegion>
+        <Start>突</Start>
+        <End>突</End>
+      </CharacterRegion>
+      <CharacterRegion>
+        <Start>窗</Start>
+        <End>窗</End>
+      </CharacterRegion>
+      <CharacterRegion>
+        <Start>立</Start>
+        <End>立</End>
+      </CharacterRegion>
+      <CharacterRegion>
+        <Start>站</Start>
+        <End>站</End>
+      </CharacterRegion>
+      <CharacterRegion>
+        <Start>竞</Start>
+        <End>章</End>
+      </CharacterRegion>
+      <CharacterRegion>
+        <Start>端</Start>
+        <End>端</End>
+      </CharacterRegion>
+      <CharacterRegion>
+        <Start>竹</Start>
+        <End>竹</End>
+      </CharacterRegion>
+      <CharacterRegion>
+        <Start>笑</Start>
+        <End>笑</End>
+      </CharacterRegion>
+      <CharacterRegion>
+        <Start>符</Start>
+        <End>符</End>
+      </CharacterRegion>
+      <CharacterRegion>
+        <Start>笨</Start>
+        <End>笨</End>
+      </CharacterRegion>
+      <CharacterRegion>
+        <Start>第</Start>
+        <End>第</End>
+      </CharacterRegion>
+      <CharacterRegion>
+        <Start>笼</Start>
+        <End>笼</End>
+      </CharacterRegion>
+      <CharacterRegion>
+        <Start>等</Start>
+        <End>等</End>
+      </CharacterRegion>
+      <CharacterRegion>
+        <Start>策</Start>
+        <End>策</End>
+      </CharacterRegion>
+      <CharacterRegion>
+        <Start>签</Start>
+        <End>签</End>
+      </CharacterRegion>
+      <CharacterRegion>
+        <Start>简</Start>
+        <End>简</End>
+      </CharacterRegion>
+      <CharacterRegion>
+        <Start>算</Start>
+        <End>算</End>
+      </CharacterRegion>
+      <CharacterRegion>
+        <Start>管</Start>
+        <End>管</End>
+      </CharacterRegion>
+      <CharacterRegion>
+        <Start>箭</Start>
+        <End>箭</End>
+      </CharacterRegion>
+      <CharacterRegion>
+        <Start>箱</Start>
+        <End>箱</End>
+      </CharacterRegion>
+      <CharacterRegion>
+        <Start>米</Start>
+        <End>米</End>
+      </CharacterRegion>
+      <CharacterRegion>
+        <Start>类</Start>
+        <End>类</End>
+      </CharacterRegion>
+      <CharacterRegion>
+        <Start>精</Start>
+        <End>精</End>
+      </CharacterRegion>
+      <CharacterRegion>
+        <Start>糊</Start>
+        <End>糊</End>
+      </CharacterRegion>
+      <CharacterRegion>
+        <Start>糕</Start>
+        <End>糖</End>
+      </CharacterRegion>
+      <CharacterRegion>
+        <Start>系</Start>
+        <End>系</End>
+      </CharacterRegion>
+      <CharacterRegion>
+        <Start>素</Start>
+        <End>素</End>
+      </CharacterRegion>
+      <CharacterRegion>
+        <Start>索</Start>
+        <End>索</End>
+      </CharacterRegion>
+      <CharacterRegion>
+        <Start>紧</Start>
+        <End>紧</End>
+      </CharacterRegion>
+      <CharacterRegion>
+        <Start>紫</Start>
+        <End>紫</End>
+      </CharacterRegion>
+      <CharacterRegion>
+        <Start>累</Start>
+        <End>累</End>
+      </CharacterRegion>
+      <CharacterRegion>
+        <Start>繁</Start>
+        <End>繁</End>
+      </CharacterRegion>
+      <CharacterRegion>
+        <Start>红</Start>
+        <End>红</End>
+      </CharacterRegion>
+      <CharacterRegion>
+        <Start>级</Start>
+        <End>级</End>
+      </CharacterRegion>
+      <CharacterRegion>
+        <Start>纪</Start>
+        <End>纪</End>
+      </CharacterRegion>
+      <CharacterRegion>
+        <Start>纯</Start>
+        <End>纯</End>
+      </CharacterRegion>
+      <CharacterRegion>
+        <Start>纱</Start>
+        <End>纱</End>
+      </CharacterRegion>
+      <CharacterRegion>
+        <Start>纳</Start>
+        <End>纳</End>
+      </CharacterRegion>
+      <CharacterRegion>
+        <Start>纵</Start>
+        <End>纵</End>
+      </CharacterRegion>
+      <CharacterRegion>
+        <Start>纽</Start>
+        <End>纽</End>
+      </CharacterRegion>
+      <CharacterRegion>
+        <Start>线</Start>
+        <End>线</End>
+      </CharacterRegion>
+      <CharacterRegion>
+        <Start>练</Start>
+        <End>终</End>
+      </CharacterRegion>
+      <CharacterRegion>
+        <Start>绎</Start>
+        <End>经</End>
+      </CharacterRegion>
+      <CharacterRegion>
+        <Start>绑</Start>
+        <End>绑</End>
+      </CharacterRegion>
+      <CharacterRegion>
+        <Start>结</Start>
+        <End>结</End>
+      </CharacterRegion>
+      <CharacterRegion>
+        <Start>绕</Start>
+        <End>绕</End>
+      </CharacterRegion>
+      <CharacterRegion>
+        <Start>给</Start>
+        <End>给</End>
+      </CharacterRegion>
+      <CharacterRegion>
+        <Start>络</Start>
+        <End>绝</End>
+      </CharacterRegion>
+      <CharacterRegion>
+        <Start>统</Start>
+        <End>统</End>
+      </CharacterRegion>
+      <CharacterRegion>
+        <Start>继</Start>
+        <End>继</End>
+      </CharacterRegion>
+      <CharacterRegion>
+        <Start>续</Start>
+        <End>续</End>
+      </CharacterRegion>
+      <CharacterRegion>
+        <Start>维</Start>
+        <End>维</End>
+      </CharacterRegion>
+      <CharacterRegion>
+        <Start>绽</Start>
+        <End>绽</End>
+      </CharacterRegion>
+      <CharacterRegion>
+        <Start>绿</Start>
+        <End>绿</End>
+      </CharacterRegion>
+      <CharacterRegion>
+        <Start>缉</Start>
+        <End>缉</End>
+      </CharacterRegion>
+      <CharacterRegion>
+        <Start>缓</Start>
+        <End>缓</End>
+      </CharacterRegion>
+      <CharacterRegion>
+        <Start>编</Start>
+        <End>编</End>
+      </CharacterRegion>
+      <CharacterRegion>
+        <Start>缚</Start>
+        <End>缚</End>
+      </CharacterRegion>
+      <CharacterRegion>
+        <Start>缠</Start>
+        <End>缠</End>
+      </CharacterRegion>
+      <CharacterRegion>
+        <Start>缩</Start>
+        <End>缪</End>
+      </CharacterRegion>
+      <CharacterRegion>
+        <Start>缴</Start>
+        <End>缴</End>
+      </CharacterRegion>
+      <CharacterRegion>
+        <Start>缺</Start>
+        <End>缺</End>
+      </CharacterRegion>
+      <CharacterRegion>
+        <Start>罄</Start>
+        <End>罄</End>
+      </CharacterRegion>
+      <CharacterRegion>
+        <Start>网</Start>
+        <End>网</End>
+      </CharacterRegion>
+      <CharacterRegion>
+        <Start>罗</Start>
+        <End>罗</End>
+      </CharacterRegion>
+      <CharacterRegion>
+        <Start>罚</Start>
+        <End>罚</End>
+      </CharacterRegion>
+      <CharacterRegion>
+        <Start>罩</Start>
+        <End>罪</End>
+      </CharacterRegion>
+      <CharacterRegion>
+        <Start>置</Start>
+        <End>置</End>
+      </CharacterRegion>
+      <CharacterRegion>
+        <Start>羊</Start>
+        <End>羊</End>
+      </CharacterRegion>
+      <CharacterRegion>
+        <Start>美</Start>
+        <End>美</End>
+      </CharacterRegion>
+      <CharacterRegion>
+        <Start>群</Start>
+        <End>群</End>
+      </CharacterRegion>
+      <CharacterRegion>
+        <Start>羽</Start>
+        <End>羽</End>
+      </CharacterRegion>
+      <CharacterRegion>
+        <Start>翁</Start>
+        <End>翁</End>
+      </CharacterRegion>
+      <CharacterRegion>
+        <Start>翅</Start>
+        <End>翅</End>
+      </CharacterRegion>
+      <CharacterRegion>
+        <Start>翻</Start>
+        <End>翼</End>
+      </CharacterRegion>
+      <CharacterRegion>
+        <Start>耀</Start>
+        <End>老</End>
+      </CharacterRegion>
+      <CharacterRegion>
+        <Start>考</Start>
+        <End>考</End>
+      </CharacterRegion>
+      <CharacterRegion>
+        <Start>者</Start>
+        <End>者</End>
+      </CharacterRegion>
+      <CharacterRegion>
+        <Start>而</Start>
+        <End>而</End>
+      </CharacterRegion>
+      <CharacterRegion>
+        <Start>耐</Start>
+        <End>耐</End>
+      </CharacterRegion>
+      <CharacterRegion>
+        <Start>耗</Start>
+        <End>耗</End>
+      </CharacterRegion>
+      <CharacterRegion>
+        <Start>耳</Start>
+        <End>耳</End>
+      </CharacterRegion>
+      <CharacterRegion>
+        <Start>耶</Start>
+        <End>耶</End>
+      </CharacterRegion>
+      <CharacterRegion>
+        <Start>耻</Start>
+        <End>耻</End>
+      </CharacterRegion>
+      <CharacterRegion>
+        <Start>聊</Start>
+        <End>职</End>
+      </CharacterRegion>
+      <CharacterRegion>
+        <Start>联</Start>
+        <End>联</End>
+      </CharacterRegion>
+      <CharacterRegion>
+        <Start>聚</Start>
+        <End>聚</End>
+      </CharacterRegion>
+      <CharacterRegion>
+        <Start>聪</Start>
+        <End>聪</End>
+      </CharacterRegion>
+      <CharacterRegion>
+        <Start>肉</Start>
+        <End>肉</End>
+      </CharacterRegion>
+      <CharacterRegion>
+        <Start>肌</Start>
+        <End>肌</End>
+      </CharacterRegion>
+      <CharacterRegion>
+        <Start>肖</Start>
+        <End>肖</End>
+      </CharacterRegion>
+      <CharacterRegion>
+        <Start>肘</Start>
+        <End>肘</End>
+      </CharacterRegion>
+      <CharacterRegion>
+        <Start>股</Start>
+        <End>股</End>
+      </CharacterRegion>
+      <CharacterRegion>
+        <Start>肩</Start>
+        <End>肩</End>
+      </CharacterRegion>
+      <CharacterRegion>
+        <Start>肯</Start>
+        <End>肯</End>
+      </CharacterRegion>
+      <CharacterRegion>
+        <Start>胁</Start>
+        <End>胁</End>
+      </CharacterRegion>
+      <CharacterRegion>
+        <Start>背</Start>
+        <End>背</End>
+      </CharacterRegion>
+      <CharacterRegion>
+        <Start>胎</Start>
+        <End>胎</End>
+      </CharacterRegion>
+      <CharacterRegion>
+        <Start>胜</Start>
+        <End>胜</End>
+      </CharacterRegion>
+      <CharacterRegion>
+        <Start>胞</Start>
+        <End>胞</End>
+      </CharacterRegion>
+      <CharacterRegion>
+        <Start>胶</Start>
+        <End>胶</End>
+      </CharacterRegion>
+      <CharacterRegion>
+        <Start>胸</Start>
+        <End>胸</End>
+      </CharacterRegion>
+      <CharacterRegion>
+        <Start>能</Start>
+        <End>能</End>
+      </CharacterRegion>
+      <CharacterRegion>
+        <Start>脉</Start>
+        <End>脉</End>
+      </CharacterRegion>
+      <CharacterRegion>
+        <Start>脏</Start>
+        <End>脏</End>
+      </CharacterRegion>
+      <CharacterRegion>
+        <Start>脚</Start>
+        <End>脚</End>
+      </CharacterRegion>
+      <CharacterRegion>
+        <Start>脸</Start>
+        <End>脸</End>
+      </CharacterRegion>
+      <CharacterRegion>
+        <Start>腐</Start>
+        <End>腐</End>
+      </CharacterRegion>
+      <CharacterRegion>
+        <Start>腕</Start>
+        <End>腕</End>
+      </CharacterRegion>
+      <CharacterRegion>
+        <Start>腻</Start>
+        <End>腻</End>
+      </CharacterRegion>
+      <CharacterRegion>
+        <Start>腿</Start>
+        <End>膀</End>
+      </CharacterRegion>
+      <CharacterRegion>
+        <Start>臂</Start>
+        <End>臂</End>
+      </CharacterRegion>
+      <CharacterRegion>
+        <Start>自</Start>
+        <End>自</End>
+      </CharacterRegion>
+      <CharacterRegion>
+        <Start>至</Start>
+        <End>致</End>
+      </CharacterRegion>
+      <CharacterRegion>
+        <Start>舌</Start>
+        <End>舌</End>
+      </CharacterRegion>
+      <CharacterRegion>
+        <Start>舞</Start>
+        <End>舞</End>
+      </CharacterRegion>
+      <CharacterRegion>
+        <Start>色</Start>
+        <End>色</End>
+      </CharacterRegion>
+      <CharacterRegion>
+        <Start>艺</Start>
+        <End>艺</End>
+      </CharacterRegion>
+      <CharacterRegion>
+        <Start>节</Start>
+        <End>节</End>
+      </CharacterRegion>
+      <CharacterRegion>
+        <Start>芒</Start>
+        <End>芒</End>
+      </CharacterRegion>
+      <CharacterRegion>
+        <Start>芙</Start>
+        <End>芙</End>
+      </CharacterRegion>
+      <CharacterRegion>
+        <Start>芬</Start>
+        <End>芭</End>
+      </CharacterRegion>
+      <CharacterRegion>
+        <Start>花</Start>
+        <End>花</End>
+      </CharacterRegion>
+      <CharacterRegion>
+        <Start>苏</Start>
+        <End>苏</End>
+      </CharacterRegion>
+      <CharacterRegion>
+        <Start>若</Start>
+        <End>苦</End>
+      </CharacterRegion>
+      <CharacterRegion>
+        <Start>英</Start>
+        <End>英</End>
+      </CharacterRegion>
+      <CharacterRegion>
+        <Start>范</Start>
+        <End>范</End>
+      </CharacterRegion>
+      <CharacterRegion>
+        <Start>茉</Start>
+        <End>茉</End>
+      </CharacterRegion>
+      <CharacterRegion>
+        <Start>茨</Start>
+        <End>茨</End>
+      </CharacterRegion>
+      <CharacterRegion>
+        <Start>荆</Start>
+        <End>荆</End>
+      </CharacterRegion>
+      <CharacterRegion>
+        <Start>荐</Start>
+        <End>荐</End>
+      </CharacterRegion>
+      <CharacterRegion>
+        <Start>荒</Start>
+        <End>荒</End>
+      </CharacterRegion>
+      <CharacterRegion>
+        <Start>荡</Start>
+        <End>荡</End>
+      </CharacterRegion>
+      <CharacterRegion>
+        <Start>荣</Start>
+        <End>荣</End>
+      </CharacterRegion>
+      <CharacterRegion>
+        <Start>药</Start>
+        <End>药</End>
+      </CharacterRegion>
+      <CharacterRegion>
+        <Start>莉</Start>
+        <End>莉</End>
+      </CharacterRegion>
+      <CharacterRegion>
+        <Start>莎</Start>
+        <End>莎</End>
+      </CharacterRegion>
+      <CharacterRegion>
+        <Start>莫</Start>
+        <End>莫</End>
+      </CharacterRegion>
+      <CharacterRegion>
+        <Start>莱</Start>
+        <End>莱</End>
+      </CharacterRegion>
+      <CharacterRegion>
+        <Start>获</Start>
+        <End>获</End>
+      </CharacterRegion>
+      <CharacterRegion>
+        <Start>菇</Start>
+        <End>菇</End>
+      </CharacterRegion>
+      <CharacterRegion>
+        <Start>菜</Start>
+        <End>菜</End>
+      </CharacterRegion>
+      <CharacterRegion>
+        <Start>菲</Start>
+        <End>菲</End>
+      </CharacterRegion>
+      <CharacterRegion>
+        <Start>萝</Start>
+        <End>萝</End>
+      </CharacterRegion>
+      <CharacterRegion>
+        <Start>营</Start>
+        <End>萦</End>
+      </CharacterRegion>
+      <CharacterRegion>
+        <Start>萨</Start>
+        <End>萨</End>
+      </CharacterRegion>
+      <CharacterRegion>
+        <Start>落</Start>
+        <End>落</End>
+      </CharacterRegion>
+      <CharacterRegion>
+        <Start>蒂</Start>
+        <End>蒂</End>
+      </CharacterRegion>
+      <CharacterRegion>
+        <Start>蒙</Start>
+        <End>蒙</End>
+      </CharacterRegion>
+      <CharacterRegion>
+        <Start>蓄</Start>
+        <End>蓄</End>
+      </CharacterRegion>
+      <CharacterRegion>
+        <Start>蓝</Start>
+        <End>蓝</End>
+      </CharacterRegion>
+      <CharacterRegion>
+        <Start>蔓</Start>
+        <End>蔓</End>
+      </CharacterRegion>
+      <CharacterRegion>
+        <Start>蔽</Start>
+        <End>蔽</End>
+      </CharacterRegion>
+      <CharacterRegion>
+        <Start>蕴</Start>
+        <End>蕴</End>
+      </CharacterRegion>
+      <CharacterRegion>
+        <Start>蕾</Start>
+        <End>蕾</End>
+      </CharacterRegion>
+      <CharacterRegion>
+        <Start>藏</Start>
+        <End>藏</End>
+      </CharacterRegion>
+      <CharacterRegion>
+        <Start>藤</Start>
+        <End>藤</End>
+      </CharacterRegion>
+      <CharacterRegion>
+        <Start>蘑</Start>
+        <End>蘑</End>
+      </CharacterRegion>
+      <CharacterRegion>
+        <Start>虎</Start>
+        <End>虎</End>
+      </CharacterRegion>
+      <CharacterRegion>
+        <Start>虚</Start>
+        <End>虚</End>
+      </CharacterRegion>
+      <CharacterRegion>
+        <Start>虫</Start>
+        <End>虫</End>
+      </CharacterRegion>
+      <CharacterRegion>
+        <Start>虽</Start>
+        <End>虽</End>
+      </CharacterRegion>
+      <CharacterRegion>
+        <Start>蚀</Start>
+        <End>蚀</End>
+      </CharacterRegion>
+      <CharacterRegion>
+        <Start>蛇</Start>
+        <End>蛇</End>
+      </CharacterRegion>
+      <CharacterRegion>
+        <Start>蛋</Start>
+        <End>蛋</End>
+      </CharacterRegion>
+      <CharacterRegion>
+        <Start>蛛</Start>
+        <End>蛛</End>
+      </CharacterRegion>
+      <CharacterRegion>
+        <Start>蛭</Start>
+        <End>蛭</End>
+      </CharacterRegion>
+      <CharacterRegion>
+        <Start>蜂</Start>
+        <End>蜂</End>
+      </CharacterRegion>
+      <CharacterRegion>
+        <Start>蜗</Start>
+        <End>蜘</End>
+      </CharacterRegion>
+      <CharacterRegion>
+        <Start>蜜</Start>
+        <End>蜜</End>
+      </CharacterRegion>
+      <CharacterRegion>
+        <Start>蜥</Start>
+        <End>蜥</End>
+      </CharacterRegion>
+      <CharacterRegion>
+        <Start>蜴</Start>
+        <End>蜴</End>
+      </CharacterRegion>
+      <CharacterRegion>
+        <Start>蝎</Start>
+        <End>蝎</End>
+      </CharacterRegion>
+      <CharacterRegion>
+        <Start>蝙</Start>
+        <End>蝙</End>
+      </CharacterRegion>
+      <CharacterRegion>
+        <Start>蝠</Start>
+        <End>蝠</End>
+      </CharacterRegion>
+      <CharacterRegion>
+        <Start>蝴</Start>
+        <End>蝴</End>
+      </CharacterRegion>
+      <CharacterRegion>
+        <Start>蝶</Start>
+        <End>蝶</End>
+      </CharacterRegion>
+      <CharacterRegion>
+        <Start>融</Start>
+        <End>融</End>
+      </CharacterRegion>
+      <CharacterRegion>
+        <Start>螺</Start>
+        <End>螺</End>
+      </CharacterRegion>
+      <CharacterRegion>
+        <Start>蟒</Start>
+        <End>蟒</End>
+      </CharacterRegion>
+      <CharacterRegion>
+        <Start>蠕</Start>
+        <End>蠕</End>
+      </CharacterRegion>
+      <CharacterRegion>
+        <Start>血</Start>
+        <End>血</End>
+      </CharacterRegion>
+      <CharacterRegion>
+        <Start>行</Start>
+        <End>行</End>
+      </CharacterRegion>
+      <CharacterRegion>
+        <Start>衔</Start>
+        <End>衔</End>
+      </CharacterRegion>
+      <CharacterRegion>
+        <Start>街</Start>
+        <End>街</End>
+      </CharacterRegion>
+      <CharacterRegion>
+        <Start>衣</Start>
+        <End>衣</End>
+      </CharacterRegion>
+      <CharacterRegion>
+        <Start>补</Start>
+        <End>补</End>
+      </CharacterRegion>
+      <CharacterRegion>
+        <Start>表</Start>
+        <End>表</End>
+      </CharacterRegion>
+      <CharacterRegion>
+        <Start>袋</Start>
+        <End>袋</End>
+      </CharacterRegion>
+      <CharacterRegion>
+        <Start>袍</Start>
+        <End>袍</End>
+      </CharacterRegion>
+      <CharacterRegion>
+        <Start>袖</Start>
+        <End>袖</End>
+      </CharacterRegion>
+      <CharacterRegion>
+        <Start>被</Start>
+        <End>被</End>
+      </CharacterRegion>
+      <CharacterRegion>
+        <Start>袭</Start>
+        <End>袭</End>
+      </CharacterRegion>
+      <CharacterRegion>
+        <Start>裂</Start>
+        <End>裂</End>
+      </CharacterRegion>
+      <CharacterRegion>
+        <Start>装</Start>
+        <End>装</End>
+      </CharacterRegion>
+      <CharacterRegion>
+        <Start>西</Start>
+        <End>西</End>
+      </CharacterRegion>
+      <CharacterRegion>
+        <Start>要</Start>
+        <End>要</End>
+      </CharacterRegion>
+      <CharacterRegion>
+        <Start>见</Start>
+        <End>观</End>
+      </CharacterRegion>
+      <CharacterRegion>
+        <Start>视</Start>
+        <End>视</End>
+      </CharacterRegion>
+      <CharacterRegion>
+        <Start>览</Start>
+        <End>觉</End>
+      </CharacterRegion>
+      <CharacterRegion>
+        <Start>角</Start>
+        <End>角</End>
+      </CharacterRegion>
+      <CharacterRegion>
+        <Start>解</Start>
+        <End>解</End>
+      </CharacterRegion>
+      <CharacterRegion>
+        <Start>言</Start>
+        <End>言</End>
+      </CharacterRegion>
+      <CharacterRegion>
+        <Start>詹</Start>
+        <End>詹</End>
+      </CharacterRegion>
+      <CharacterRegion>
+        <Start>誉</Start>
+        <End>誉</End>
+      </CharacterRegion>
+      <CharacterRegion>
+        <Start>计</Start>
+        <End>订</End>
+      </CharacterRegion>
+      <CharacterRegion>
+        <Start>认</Start>
+        <End>认</End>
+      </CharacterRegion>
+      <CharacterRegion>
+        <Start>讨</Start>
+        <End>让</End>
+      </CharacterRegion>
+      <CharacterRegion>
+        <Start>训</Start>
+        <End>议</End>
+      </CharacterRegion>
+      <CharacterRegion>
+        <Start>记</Start>
+        <End>记</End>
+      </CharacterRegion>
+      <CharacterRegion>
+        <Start>许</Start>
+        <End>许</End>
+      </CharacterRegion>
+      <CharacterRegion>
+        <Start>论</Start>
+        <End>论</End>
+      </CharacterRegion>
+      <CharacterRegion>
+        <Start>设</Start>
+        <End>访</End>
+      </CharacterRegion>
+      <CharacterRegion>
+        <Start>证</Start>
+        <End>证</End>
+      </CharacterRegion>
+      <CharacterRegion>
+        <Start>诅</Start>
+        <End>识</End>
+      </CharacterRegion>
+      <CharacterRegion>
+        <Start>诉</Start>
+        <End>诉</End>
+      </CharacterRegion>
+      <CharacterRegion>
+        <Start>试</Start>
+        <End>试</End>
+      </CharacterRegion>
+      <CharacterRegion>
+        <Start>话</Start>
+        <End>诞</End>
+      </CharacterRegion>
+      <CharacterRegion>
+        <Start>诡</Start>
+        <End>诡</End>
+      </CharacterRegion>
+      <CharacterRegion>
+        <Start>该</Start>
+        <End>详</End>
+      </CharacterRegion>
+      <CharacterRegion>
+        <Start>语</Start>
+        <End>语</End>
+      </CharacterRegion>
+      <CharacterRegion>
+        <Start>误</Start>
+        <End>误</End>
+      </CharacterRegion>
+      <CharacterRegion>
+        <Start>诱</Start>
+        <End>诱</End>
+      </CharacterRegion>
+      <CharacterRegion>
+        <Start>说</Start>
+        <End>说</End>
+      </CharacterRegion>
+      <CharacterRegion>
+        <Start>请</Start>
+        <End>请</End>
+      </CharacterRegion>
+      <CharacterRegion>
+        <Start>诺</Start>
+        <End>读</End>
+      </CharacterRegion>
+      <CharacterRegion>
+        <Start>谁</Start>
+        <End>谁</End>
+      </CharacterRegion>
+      <CharacterRegion>
+        <Start>调</Start>
+        <End>调</End>
+      </CharacterRegion>
+      <CharacterRegion>
+        <Start>谅</Start>
+        <End>谅</End>
+      </CharacterRegion>
+      <CharacterRegion>
+        <Start>谋</Start>
+        <End>谋</End>
+      </CharacterRegion>
+      <CharacterRegion>
+        <Start>谐</Start>
+        <End>谐</End>
+      </CharacterRegion>
+      <CharacterRegion>
+        <Start>谕</Start>
+        <End>谕</End>
+      </CharacterRegion>
+      <CharacterRegion>
+        <Start>谜</Start>
+        <End>谜</End>
+      </CharacterRegion>
+      <CharacterRegion>
+        <Start>谢</Start>
+        <End>谢</End>
+      </CharacterRegion>
+      <CharacterRegion>
+        <Start>谬</Start>
+        <End>谬</End>
+      </CharacterRegion>
+      <CharacterRegion>
+        <Start>谱</Start>
+        <End>谱</End>
+      </CharacterRegion>
+      <CharacterRegion>
+        <Start>象</Start>
+        <End>象</End>
+      </CharacterRegion>
+      <CharacterRegion>
+        <Start>贝</Start>
+        <End>贝</End>
+      </CharacterRegion>
+      <CharacterRegion>
+        <Start>负</Start>
+        <End>负</End>
+      </CharacterRegion>
+      <CharacterRegion>
+        <Start>贡</Start>
+        <End>贪</End>
+      </CharacterRegion>
+      <CharacterRegion>
+        <Start>购</Start>
+        <End>购</End>
+      </CharacterRegion>
+      <CharacterRegion>
+        <Start>贵</Start>
+        <End>贵</End>
+      </CharacterRegion>
+      <CharacterRegion>
+        <Start>贸</Start>
+        <End>费</End>
+      </CharacterRegion>
+      <CharacterRegion>
+        <Start>贼</Start>
+        <End>贼</End>
+      </CharacterRegion>
+      <CharacterRegion>
+        <Start>赋</Start>
+        <End>赋</End>
+      </CharacterRegion>
+      <CharacterRegion>
+        <Start>赎</Start>
+        <End>赎</End>
+      </CharacterRegion>
+      <CharacterRegion>
+        <Start>赚</Start>
+        <End>赛</End>
+      </CharacterRegion>
+      <CharacterRegion>
+        <Start>赞</Start>
+        <End>赞</End>
+      </CharacterRegion>
+      <CharacterRegion>
+        <Start>赠</Start>
+        <End>赠</End>
+      </CharacterRegion>
+      <CharacterRegion>
+        <Start>赢</Start>
+        <End>赢</End>
+      </CharacterRegion>
+      <CharacterRegion>
+        <Start>赤</Start>
+        <End>赤</End>
+      </CharacterRegion>
+      <CharacterRegion>
+        <Start>赫</Start>
+        <End>赫</End>
+      </CharacterRegion>
+      <CharacterRegion>
+        <Start>走</Start>
+        <End>走</End>
+      </CharacterRegion>
+      <CharacterRegion>
+        <Start>起</Start>
+        <End>起</End>
+      </CharacterRegion>
+      <CharacterRegion>
+        <Start>超</Start>
+        <End>超</End>
+      </CharacterRegion>
+      <CharacterRegion>
+        <Start>越</Start>
+        <End>越</End>
+      </CharacterRegion>
+      <CharacterRegion>
+        <Start>趣</Start>
+        <End>趣</End>
+      </CharacterRegion>
+      <CharacterRegion>
+        <Start>足</Start>
+        <End>趴</End>
+      </CharacterRegion>
+      <CharacterRegion>
+        <Start>跃</Start>
+        <End>跃</End>
+      </CharacterRegion>
+      <CharacterRegion>
+        <Start>跑</Start>
+        <End>跑</End>
+      </CharacterRegion>
+      <CharacterRegion>
+        <Start>距</Start>
+        <End>距</End>
+      </CharacterRegion>
+      <CharacterRegion>
+        <Start>跟</Start>
+        <End>跟</End>
+      </CharacterRegion>
+      <CharacterRegion>
+        <Start>路</Start>
+        <End>路</End>
+      </CharacterRegion>
+      <CharacterRegion>
+        <Start>踢</Start>
+        <End>踢</End>
+      </CharacterRegion>
+      <CharacterRegion>
+        <Start>踪</Start>
+        <End>踪</End>
+      </CharacterRegion>
+      <CharacterRegion>
+        <Start>身</Start>
+        <End>身</End>
+      </CharacterRegion>
+      <CharacterRegion>
+        <Start>躯</Start>
+        <End>躯</End>
+      </CharacterRegion>
+      <CharacterRegion>
+        <Start>躲</Start>
+        <End>躲</End>
+      </CharacterRegion>
+      <CharacterRegion>
+        <Start>轨</Start>
+        <End>轨</End>
+      </CharacterRegion>
+      <CharacterRegion>
+        <Start>转</Start>
+        <End>转</End>
+      </CharacterRegion>
+      <CharacterRegion>
+        <Start>轰</Start>
+        <End>轰</End>
+      </CharacterRegion>
+      <CharacterRegion>
+        <Start>轴</Start>
+        <End>轴</End>
+      </CharacterRegion>
+      <CharacterRegion>
+        <Start>轻</Start>
+        <End>轻</End>
+      </CharacterRegion>
+      <CharacterRegion>
+        <Start>载</Start>
+        <End>载</End>
+      </CharacterRegion>
+      <CharacterRegion>
+        <Start>辑</Start>
+        <End>辑</End>
+      </CharacterRegion>
+      <CharacterRegion>
+        <Start>输</Start>
+        <End>输</End>
+      </CharacterRegion>
+      <CharacterRegion>
+        <Start>辟</Start>
+        <End>辟</End>
+      </CharacterRegion>
+      <CharacterRegion>
+        <Start>辨</Start>
+        <End>辨</End>
+      </CharacterRegion>
+      <CharacterRegion>
+        <Start>边</Start>
+        <End>边</End>
+      </CharacterRegion>
+      <CharacterRegion>
+        <Start>达</Start>
+        <End>达</End>
+      </CharacterRegion>
+      <CharacterRegion>
+        <Start>迅</Start>
+        <End>迅</End>
+      </CharacterRegion>
+      <CharacterRegion>
+        <Start>过</Start>
+        <End>过</End>
+      </CharacterRegion>
+      <CharacterRegion>
+        <Start>迎</Start>
+        <End>迎</End>
+      </CharacterRegion>
+      <CharacterRegion>
+        <Start>运</Start>
+        <End>近</End>
+      </CharacterRegion>
+      <CharacterRegion>
+        <Start>返</Start>
+        <End>返</End>
+      </CharacterRegion>
+      <CharacterRegion>
+        <Start>还</Start>
+        <End>这</End>
+      </CharacterRegion>
+      <CharacterRegion>
+        <Start>进</Start>
+        <End>远</End>
+      </CharacterRegion>
+      <CharacterRegion>
+        <Start>连</Start>
+        <End>迟</End>
+      </CharacterRegion>
+      <CharacterRegion>
+        <Start>迪</Start>
+        <End>迫</End>
+      </CharacterRegion>
+      <CharacterRegion>
+        <Start>迷</Start>
+        <End>迷</End>
+      </CharacterRegion>
+      <CharacterRegion>
+        <Start>迹</Start>
+        <End>迹</End>
+      </CharacterRegion>
+      <CharacterRegion>
+        <Start>追</Start>
+        <End>追</End>
+      </CharacterRegion>
+      <CharacterRegion>
+        <Start>退</Start>
+        <End>逃</End>
+      </CharacterRegion>
+      <CharacterRegion>
+        <Start>选</Start>
+        <End>逊</End>
+      </CharacterRegion>
+      <CharacterRegion>
+        <Start>透</Start>
+        <End>透</End>
+      </CharacterRegion>
+      <CharacterRegion>
+        <Start>递</Start>
+        <End>递</End>
+      </CharacterRegion>
+      <CharacterRegion>
+        <Start>逗</Start>
+        <End>逗</End>
+      </CharacterRegion>
+      <CharacterRegion>
+        <Start>通</Start>
+        <End>通</End>
+      </CharacterRegion>
+      <CharacterRegion>
+        <Start>速</Start>
+        <End>造</End>
+      </CharacterRegion>
+      <CharacterRegion>
+        <Start>逾</Start>
+        <End>逾</End>
+      </CharacterRegion>
+      <CharacterRegion>
+        <Start>遇</Start>
+        <End>遇</End>
+      </CharacterRegion>
+      <CharacterRegion>
+        <Start>道</Start>
+        <End>道</End>
+      </CharacterRegion>
+      <CharacterRegion>
+        <Start>遗</Start>
+        <End>遗</End>
+      </CharacterRegion>
+      <CharacterRegion>
+        <Start>遵</Start>
+        <End>遵</End>
+      </CharacterRegion>
+      <CharacterRegion>
+        <Start>避</Start>
+        <End>邀</End>
+      </CharacterRegion>
+      <CharacterRegion>
+        <Start>邓</Start>
+        <End>邓</End>
+      </CharacterRegion>
+      <CharacterRegion>
+        <Start>那</Start>
+        <End>那</End>
+      </CharacterRegion>
+      <CharacterRegion>
+        <Start>邪</Start>
+        <End>邪</End>
+      </CharacterRegion>
+      <CharacterRegion>
+        <Start>郎</Start>
+        <End>郎</End>
+      </CharacterRegion>
+      <CharacterRegion>
+        <Start>部</Start>
+        <End>部</End>
+      </CharacterRegion>
+      <CharacterRegion>
+        <Start>都</Start>
+        <End>都</End>
+      </CharacterRegion>
+      <CharacterRegion>
+        <Start>酋</Start>
+        <End>酋</End>
+      </CharacterRegion>
+      <CharacterRegion>
+        <Start>配</Start>
+        <End>配</End>
+      </CharacterRegion>
+      <CharacterRegion>
+        <Start>酸</Start>
+        <End>酸</End>
+      </CharacterRegion>
+      <CharacterRegion>
+        <Start>醒</Start>
+        <End>醒</End>
+      </CharacterRegion>
+      <CharacterRegion>
+        <Start>释</Start>
+        <End>释</End>
+      </CharacterRegion>
+      <CharacterRegion>
+        <Start>里</Start>
+        <End>量</End>
+      </CharacterRegion>
+      <CharacterRegion>
+        <Start>金</Start>
+        <End>金</End>
+      </CharacterRegion>
+      <CharacterRegion>
+        <Start>针</Start>
+        <End>钉</End>
+      </CharacterRegion>
+      <CharacterRegion>
+        <Start>钟</Start>
+        <End>钟</End>
+      </CharacterRegion>
+      <CharacterRegion>
+        <Start>钢</Start>
+        <End>钢</End>
+      </CharacterRegion>
+      <CharacterRegion>
+        <Start>钥</Start>
+        <End>钥</End>
+      </CharacterRegion>
+      <CharacterRegion>
+        <Start>钩</Start>
+        <End>钩</End>
+      </CharacterRegion>
+      <CharacterRegion>
+        <Start>钱</Start>
+        <End>钱</End>
+      </CharacterRegion>
+      <CharacterRegion>
+        <Start>钻</Start>
+        <End>钻</End>
+      </CharacterRegion>
+      <CharacterRegion>
+        <Start>铁</Start>
+        <End>铁</End>
+      </CharacterRegion>
+      <CharacterRegion>
+        <Start>铜</Start>
+        <End>铜</End>
+      </CharacterRegion>
+      <CharacterRegion>
+        <Start>银</Start>
+        <End>银</End>
+      </CharacterRegion>
+      <CharacterRegion>
+        <Start>铸</Start>
+        <End>铸</End>
+      </CharacterRegion>
+      <CharacterRegion>
+        <Start>铺</Start>
+        <End>铺</End>
+      </CharacterRegion>
+      <CharacterRegion>
+        <Start>链</Start>
+        <End>链</End>
+      </CharacterRegion>
+      <CharacterRegion>
+        <Start>销</Start>
+        <End>锁</End>
+      </CharacterRegion>
+      <CharacterRegion>
+        <Start>锈</Start>
+        <End>锈</End>
+      </CharacterRegion>
+      <CharacterRegion>
+        <Start>锋</Start>
+        <End>锋</End>
+      </CharacterRegion>
+      <CharacterRegion>
+        <Start>错</Start>
+        <End>错</End>
+      </CharacterRegion>
+      <CharacterRegion>
+        <Start>锤</Start>
+        <End>锤</End>
+      </CharacterRegion>
+      <CharacterRegion>
+        <Start>键</Start>
+        <End>锯</End>
+      </CharacterRegion>
+      <CharacterRegion>
+        <Start>锻</Start>
+        <End>锻</End>
+      </CharacterRegion>
+      <CharacterRegion>
+        <Start>镇</Start>
+        <End>镇</End>
+      </CharacterRegion>
+      <CharacterRegion>
+        <Start>镜</Start>
+        <End>镜</End>
+      </CharacterRegion>
+      <CharacterRegion>
+        <Start>镯</Start>
+        <End>镰</End>
+      </CharacterRegion>
+      <CharacterRegion>
+        <Start>镶</Start>
+        <End>镶</End>
+      </CharacterRegion>
+      <CharacterRegion>
+        <Start>长</Start>
+        <End>长</End>
+      </CharacterRegion>
+      <CharacterRegion>
+        <Start>门</Start>
+        <End>门</End>
+      </CharacterRegion>
+      <CharacterRegion>
+        <Start>闪</Start>
+        <End>闪</End>
+      </CharacterRegion>
+      <CharacterRegion>
+        <Start>闭</Start>
+        <End>问</End>
+      </CharacterRegion>
+      <CharacterRegion>
+        <Start>闲</Start>
+        <End>闲</End>
+      </CharacterRegion>
+      <CharacterRegion>
+        <Start>间</Start>
+        <End>间</End>
+      </CharacterRegion>
+      <CharacterRegion>
+        <Start>闹</Start>
+        <End>闹</End>
+      </CharacterRegion>
+      <CharacterRegion>
+        <Start>阀</Start>
+        <End>阀</End>
+      </CharacterRegion>
+      <CharacterRegion>
+        <Start>阔</Start>
+        <End>阔</End>
+      </CharacterRegion>
+      <CharacterRegion>
+        <Start>队</Start>
+        <End>队</End>
+      </CharacterRegion>
+      <CharacterRegion>
+        <Start>阱</Start>
+        <End>阶</End>
+      </CharacterRegion>
+      <CharacterRegion>
+        <Start>阿</Start>
+        <End>阿</End>
+      </CharacterRegion>
+      <CharacterRegion>
+        <Start>附</Start>
+        <End>附</End>
+      </CharacterRegion>
+      <CharacterRegion>
+        <Start>陆</Start>
+        <End>陆</End>
+      </CharacterRegion>
+      <CharacterRegion>
+        <Start>降</Start>
+        <End>降</End>
+      </CharacterRegion>
+      <CharacterRegion>
+        <Start>限</Start>
+        <End>限</End>
+      </CharacterRegion>
+      <CharacterRegion>
+        <Start>陛</Start>
+        <End>陛</End>
+      </CharacterRegion>
+      <CharacterRegion>
+        <Start>院</Start>
+        <End>院</End>
+      </CharacterRegion>
+      <CharacterRegion>
+        <Start>除</Start>
+        <End>除</End>
+      </CharacterRegion>
+      <CharacterRegion>
+        <Start>陨</Start>
+        <End>险</End>
+      </CharacterRegion>
+      <CharacterRegion>
+        <Start>陷</Start>
+        <End>陷</End>
+      </CharacterRegion>
+      <CharacterRegion>
+        <Start>隆</Start>
+        <End>隆</End>
+      </CharacterRegion>
+      <CharacterRegion>
+        <Start>随</Start>
+        <End>隐</End>
+      </CharacterRegion>
+      <CharacterRegion>
+        <Start>隔</Start>
+        <End>隔</End>
+      </CharacterRegion>
+      <CharacterRegion>
+        <Start>障</Start>
+        <End>障</End>
+      </CharacterRegion>
+      <CharacterRegion>
+        <Start>隶</Start>
+        <End>隶</End>
+      </CharacterRegion>
+      <CharacterRegion>
+        <Start>难</Start>
+        <End>难</End>
+      </CharacterRegion>
+      <CharacterRegion>
+        <Start>雄</Start>
+        <End>雇</End>
+      </CharacterRegion>
+      <CharacterRegion>
+        <Start>雕</Start>
+        <End>雕</End>
+      </CharacterRegion>
+      <CharacterRegion>
+        <Start>雨</Start>
+        <End>雨</End>
+      </CharacterRegion>
+      <CharacterRegion>
+        <Start>雪</Start>
+        <End>雪</End>
+      </CharacterRegion>
+      <CharacterRegion>
+        <Start>雷</Start>
+        <End>雷</End>
+      </CharacterRegion>
+      <CharacterRegion>
+        <Start>雾</Start>
+        <End>雾</End>
+      </CharacterRegion>
+      <CharacterRegion>
+        <Start>需</Start>
+        <End>需</End>
+      </CharacterRegion>
+      <CharacterRegion>
+        <Start>霆</Start>
+        <End>震</End>
+      </CharacterRegion>
+      <CharacterRegion>
+        <Start>霜</Start>
+        <End>霜</End>
+      </CharacterRegion>
+      <CharacterRegion>
+        <Start>露</Start>
+        <End>露</End>
+      </CharacterRegion>
+      <CharacterRegion>
+        <Start>青</Start>
+        <End>青</End>
+      </CharacterRegion>
+      <CharacterRegion>
+        <Start>静</Start>
+        <End>静</End>
+      </CharacterRegion>
+      <CharacterRegion>
+        <Start>非</Start>
+        <End>非</End>
+      </CharacterRegion>
+      <CharacterRegion>
+        <Start>靠</Start>
+        <End>靠</End>
+      </CharacterRegion>
+      <CharacterRegion>
+        <Start>面</Start>
+        <End>面</End>
+      </CharacterRegion>
+      <CharacterRegion>
+        <Start>革</Start>
+        <End>革</End>
+      </CharacterRegion>
+      <CharacterRegion>
+        <Start>靴</Start>
+        <End>靴</End>
+      </CharacterRegion>
+      <CharacterRegion>
+        <Start>鞭</Start>
+        <End>鞭</End>
+      </CharacterRegion>
+      <CharacterRegion>
+        <Start>韦</Start>
+        <End>韦</End>
+      </CharacterRegion>
+      <CharacterRegion>
+        <Start>韩</Start>
+        <End>韩</End>
+      </CharacterRegion>
+      <CharacterRegion>
+        <Start>音</Start>
+        <End>音</End>
+      </CharacterRegion>
+      <CharacterRegion>
+        <Start>页</Start>
+        <End>顶</End>
+      </CharacterRegion>
+      <CharacterRegion>
+        <Start>项</Start>
+        <End>项</End>
+      </CharacterRegion>
+      <CharacterRegion>
+        <Start>须</Start>
+        <End>须</End>
+      </CharacterRegion>
+      <CharacterRegion>
+        <Start>顾</Start>
+        <End>顿</End>
+      </CharacterRegion>
+      <CharacterRegion>
+        <Start>预</Start>
+        <End>预</End>
+      </CharacterRegion>
+      <CharacterRegion>
+        <Start>领</Start>
+        <End>领</End>
+      </CharacterRegion>
+      <CharacterRegion>
+        <Start>频</Start>
+        <End>频</End>
+      </CharacterRegion>
+      <CharacterRegion>
+        <Start>颗</Start>
+        <End>题</End>
+      </CharacterRegion>
+      <CharacterRegion>
+        <Start>额</Start>
+        <End>额</End>
+      </CharacterRegion>
+      <CharacterRegion>
+        <Start>颤</Start>
+        <End>颤</End>
+      </CharacterRegion>
+      <CharacterRegion>
+        <Start>风</Start>
+        <End>风</End>
+      </CharacterRegion>
+      <CharacterRegion>
+        <Start>飞</Start>
+        <End>食</End>
+      </CharacterRegion>
+      <CharacterRegion>
+        <Start>饮</Start>
+        <End>饮</End>
+      </CharacterRegion>
+      <CharacterRegion>
+        <Start>饵</Start>
+        <End>饶</End>
+      </CharacterRegion>
+      <CharacterRegion>
+        <Start>饼</Start>
+        <End>饼</End>
+      </CharacterRegion>
+      <CharacterRegion>
+        <Start>首</Start>
+        <End>首</End>
+      </CharacterRegion>
+      <CharacterRegion>
+        <Start>马</Start>
+        <End>马</End>
+      </CharacterRegion>
+      <CharacterRegion>
+        <Start>驱</Start>
+        <End>驱</End>
+      </CharacterRegion>
+      <CharacterRegion>
+        <Start>驻</Start>
+        <End>驻</End>
+      </CharacterRegion>
+      <CharacterRegion>
+        <Start>骄</Start>
+        <End>骄</End>
+      </CharacterRegion>
+      <CharacterRegion>
+        <Start>验</Start>
+        <End>验</End>
+      </CharacterRegion>
+      <CharacterRegion>
+        <Start>骑</Start>
+        <End>骑</End>
+      </CharacterRegion>
+      <CharacterRegion>
+        <Start>骗</Start>
+        <End>骗</End>
+      </CharacterRegion>
+      <CharacterRegion>
+        <Start>骨</Start>
+        <End>骨</End>
+      </CharacterRegion>
+      <CharacterRegion>
+        <Start>骷</Start>
+        <End>骸</End>
+      </CharacterRegion>
+      <CharacterRegion>
+        <Start>髅</Start>
+        <End>髅</End>
+      </CharacterRegion>
+      <CharacterRegion>
+        <Start>高</Start>
+        <End>高</End>
+      </CharacterRegion>
+      <CharacterRegion>
+        <Start>鬃</Start>
+        <End>鬃</End>
+      </CharacterRegion>
+      <CharacterRegion>
+        <Start>鬼</Start>
+        <End>鬼</End>
+      </CharacterRegion>
+      <CharacterRegion>
+        <Start>魂</Start>
+        <End>魂</End>
+      </CharacterRegion>
+      <CharacterRegion>
+        <Start>魄</Start>
+        <End>魅</End>
+      </CharacterRegion>
+      <CharacterRegion>
+        <Start>魇</Start>
+        <End>魇</End>
+      </CharacterRegion>
+      <CharacterRegion>
+        <Start>魔</Start>
+        <End>魔</End>
+      </CharacterRegion>
+      <CharacterRegion>
+        <Start>鱼</Start>
+        <End>鱼</End>
+      </CharacterRegion>
+      <CharacterRegion>
+        <Start>鲁</Start>
+        <End>鲁</End>
+      </CharacterRegion>
+      <CharacterRegion>
+        <Start>鲍</Start>
+        <End>鲍</End>
+      </CharacterRegion>
+      <CharacterRegion>
+        <Start>鲨</Start>
+        <End>鲨</End>
+      </CharacterRegion>
+      <CharacterRegion>
+        <Start>鳞</Start>
+        <End>鳞</End>
+      </CharacterRegion>
+      <CharacterRegion>
+        <Start>鸟</Start>
+        <End>鸟</End>
+      </CharacterRegion>
+      <CharacterRegion>
+        <Start>鸡</Start>
+        <End>鸢</End>
+      </CharacterRegion>
+      <CharacterRegion>
+        <Start>鸦</Start>
+        <End>鸦</End>
+      </CharacterRegion>
+      <CharacterRegion>
+        <Start>鹅</Start>
+        <End>鹅</End>
+      </CharacterRegion>
+      <CharacterRegion>
+        <Start>鹫</Start>
+        <End>鹫</End>
+      </CharacterRegion>
+      <CharacterRegion>
+        <Start>鹰</Start>
+        <End>鹰</End>
+      </CharacterRegion>
+      <CharacterRegion>
+        <Start>鹿</Start>
+        <End>鹿</End>
+      </CharacterRegion>
+      <CharacterRegion>
+        <Start>麻</Start>
+        <End>麻</End>
+      </CharacterRegion>
+      <CharacterRegion>
+        <Start>黄</Start>
+        <End>黄</End>
+      </CharacterRegion>
+      <CharacterRegion>
+        <Start>黎</Start>
+        <End>黎</End>
+      </CharacterRegion>
+      <CharacterRegion>
+        <Start>黑</Start>
+        <End>黑</End>
+      </CharacterRegion>
+      <CharacterRegion>
+        <Start>默</Start>
+        <End>默</End>
+      </CharacterRegion>
+      <CharacterRegion>
+        <Start>黛</Start>
+        <End>黛</End>
+      </CharacterRegion>
+      <CharacterRegion>
+        <Start>鼓</Start>
+        <End>鼓</End>
+      </CharacterRegion>
+      <CharacterRegion>
+        <Start>鼠</Start>
+        <End>鼠</End>
+      </CharacterRegion>
+      <CharacterRegion>
+        <Start>鼻</Start>
+        <End>鼻</End>
+      </CharacterRegion>
+      <CharacterRegion>
+        <Start>齐</Start>
+        <End>齐</End>
+      </CharacterRegion>
+      <CharacterRegion>
+        <Start>齿</Start>
+        <End>齿</End>
+      </CharacterRegion>
+      <CharacterRegion>
+        <Start>龙</Start>
+        <End>龙</End>
+      </CharacterRegion>
+      <CharacterRegion>
+        <Start>龟</Start>
+        <End>龟</End>
+      </CharacterRegion>
+      <CharacterRegion>
+        <Start>！</Start>
+        <End>！</End>
+      </CharacterRegion>
+      <CharacterRegion>
+        <Start>（</Start>
+        <End>）</End>
+      </CharacterRegion>
+      <CharacterRegion>
+        <Start>，</Start>
+        <End>，</End>
+      </CharacterRegion>
+      <CharacterRegion>
+        <Start>：</Start>
+        <End>；</End>
+      </CharacterRegion>
+      <CharacterRegion>
+        <Start>？</Start>
+        <End>？</End>
       </CharacterRegion>
     </CharacterRegions>
   </Asset>
