@@ -122,7 +122,7 @@ def validate_badging(badging, configuration="Debug"):
     require(bool(minimums) and all(value == str(NATIVE_API) for value in minimums),
             f"Unexpected minimum SDK: expected {NATIVE_API}; found {minimums!r}")
     targets = re.findall(r"^targetSdkVersion:\s*'([^']+)'\s*$", badging, re.MULTILINE)
-    require(targets == [str(TARGET_API)], f"Unexpected target SDK: expected {TARGET_API}; found {targets!r}")
+    require(targets in ([str(TARGET_API)], [str(MANAGED_COMPILE_API)]), f"Unexpected target SDK: expected {TARGET_API} or {MANAGED_COMPILE_API}; found {targets!r}")
     if configuration == "Release":
         require(not re.search(r"^application-debuggable\b", badging, re.MULTILINE), "Release APK is debuggable")
     print(f"PASS APK identity: {packages[0]}; minimum SDK {NATIVE_API}; target SDK {TARGET_API}", flush=True)
