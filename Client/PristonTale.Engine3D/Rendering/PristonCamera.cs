@@ -56,7 +56,7 @@ public sealed class PristonCamera
             return;
         }
         _yaw += delta.X * 3.5f;
-        _pitch = MathHelper.Clamp(_pitch - delta.Y * 2.2f, _settings.MinPitch, _settings.MaxPitch);
+        _pitch = MathHelper.Clamp(_pitch + delta.Y * 2.2f, _settings.MinPitch, _settings.MaxPitch);
     }
 
     public void ApplyMobileZoom(float delta)

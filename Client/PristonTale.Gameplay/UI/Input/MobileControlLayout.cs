@@ -62,11 +62,10 @@ public readonly record struct MobileControlLayout(float LeftX, float LeftY, floa
         var box = BaseBounds(width, height, index);
         var offset = Positions.Get(index).Validated();
         var scale = Math.Min(width, height);
-        var right = Right(index);
-        var minX = right ? width / 2 : 0;
-        var maxX = (right ? width : width / 2) - box.Width;
-        var minY = scale / 10;
-        var maxY = height - scale / 4 - box.Height;
+        var minX = 0;
+        var maxX = width - box.Width;
+        var minY = 0;
+        var maxY = height - box.Height;
         if (offset == default || minX > maxX || minY > maxY)
         {
             return box;
@@ -95,7 +94,7 @@ public readonly record struct MobileControlLayout(float LeftX, float LeftY, floa
         var candidate = Candidate(width, height, index);
         for (var other = 0; other < MobileControlPositions.Count; other++)
         {
-            if (other != index && Active(other) && (candidate.Intersects(BaseBounds(width, height, other)) || candidate.Intersects(Candidate(width, height, other))))
+            if (other != index && Active(other) && candidate.Intersects(Candidate(width, height, other)))
             {
                 return baseline;
             }
@@ -129,7 +128,7 @@ public readonly record struct MobileControlLayout(float LeftX, float LeftY, floa
         return next.LogicalBounds(width, height, index) == next.Candidate(width, height, index) ? next : this;
     }
 
-    internal MobileControlLayout NextSize() => this with { Size = Size switch { 80 => 90, 90 => 0, _ => 80 } };
+    internal MobileControlLayout NextSize() => this with { Size = Size switch { 80 => 90, 90 => 0, 0 => 115, 115 => 130, _ => 80 } };
     internal MobileControlLayout NextOpacity() => this with { Opacity = Opacity switch { 40 => 55, 55 => 70, 70 => 85, 85 => 0, _ => 40 } };
 
     private static Rectangle Group(int width, int height, bool right)
@@ -154,10 +153,10 @@ public readonly record struct MobileControlLayout(float LeftX, float LeftY, floa
         }
         var group = Group(width, height, right);
         // Each group stays in its own half, below the editor commands and above the original bottom bar.
-        var minimumX = (right ? width / 2 : 0) - group.Left;
-        var maximumX = (right ? width : width / 2) - group.Right;
-        var minimumY = shortSide / 10 - group.Top;
-        var maximumY = height - shortSide / 4 - group.Bottom;
+        var minimumX = -group.Left;
+        var maximumX = width - group.Right;
+        var minimumY = -group.Top;
+        var maximumY = height - group.Bottom;
         return new Point(ClampOffset(right ? RightX : LeftX, shortSide, minimumX, maximumX),
             ClampOffset(right ? RightY : LeftY, shortSide, minimumY, maximumY));
     }

@@ -68,7 +68,7 @@ public sealed record ClientSettings
     public bool MobileLeftHanded { get; init; }
     public MobileControlPositions MobilePositions { get; init; }
 
-    public static int ValidMobileSize(int value) => value is 80 or 90 or 100 ? value : 100;
+    public static int ValidMobileSize(int value) => value is 80 or 90 or 100 or 115 or 130 ? value : 100;
     public static int ValidMobileOpacity(int value) => value is 40 or 55 or 70 or 85 or 100 ? value : 100;
 
     public static float ValidMobileOffset(float value) => float.IsFinite(value) ? Math.Clamp(value, -1f, 1f) : 0f;
