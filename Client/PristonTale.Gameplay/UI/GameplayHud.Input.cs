@@ -222,6 +222,13 @@ public sealed partial class GameplayHud
         if (_shop.Contains(pointer) && !invCoversPointer)
         {
             _inventoryOnTop = false;
+            ClickShop(state, pointer);
+            return;
+        }
+
+        if (_inventorySlide.Visible && HudInventoryLayout.Window(PanelOrigin(layout, _inventorySlide)).Contains(pointer))
+        {
+            _inventoryOnTop = true;
         }
 
         if (_systemMenu)
