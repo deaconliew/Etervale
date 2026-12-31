@@ -76,6 +76,7 @@ public sealed class HudTextFiles(string assetRoot, Encoding encoding, IClientLog
             }
             else if (AssetFiles.Exists(path))
             {
+                _ = encoding;
                 lines = Decode(AssetFiles.ReadAllBytes(path), Encoding.UTF8);
             }
             else
