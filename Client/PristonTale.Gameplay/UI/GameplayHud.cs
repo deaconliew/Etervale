@@ -621,6 +621,7 @@ public sealed partial class GameplayHud : IDisposable
 
         if (warehouseAction.Kind != HudWarehouseActionKind.None)
         {
+            BringToFront(HudWindowLayer.Service);
             ApplyWarehouseAction(state, warehouseAction);
         }
         else if (actedBench is not null)

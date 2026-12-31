@@ -20,7 +20,7 @@ public readonly record struct HudLayout(int Scale, int Width, int Height, int Vi
         viewportHeight = Math.Max(1, viewportHeight);
         if (mobile)
         {
-            var fit = Math.Min(viewportWidth / (float)DesignWidth, viewportHeight / (float)DesignHeight) * 1.15f;
+            var fit = Math.Min(viewportWidth / (float)DesignWidth, viewportHeight / (float)DesignHeight) * 1.25f;
             return new HudLayout(1, Math.Max(1, (int)MathF.Floor(viewportWidth / fit)),
                 Math.Max(1, (int)MathF.Floor(viewportHeight / fit)), viewportWidth, viewportHeight) { PixelScale = fit, Mobile = true };
         }
