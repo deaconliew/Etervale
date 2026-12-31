@@ -100,6 +100,7 @@ public sealed class HudShopWindow : IHudServiceWindow
 
     public HudShopAction Click(Point pointer)
     {
+        var prevSelected = Selected;
         Selected = null;
         if (!Contains(pointer))
         {
@@ -144,8 +145,9 @@ public sealed class HudShopWindow : IHudServiceWindow
         {
             return HudShopAction.RepairAll;
         }
-        else if (Selected is not null && !_buyButtonBounds.IsEmpty && _buyButtonBounds.Contains(pointer))
+        else if (prevSelected is not null && !_buyButtonBounds.IsEmpty && _buyButtonBounds.Contains(pointer))
         {
+            Selected = prevSelected;
             return HudShopAction.Buy;
         }
         else if (OfferAt(pointer) is { } offer)
