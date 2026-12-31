@@ -39,6 +39,7 @@ public sealed class HudShopWindow : IHudServiceWindow
     private readonly HudNumberText _price = new();
     private readonly HudNumberText _money = new();
     private ShopOffer _hovered;
+    private Rectangle _buyButtonBounds;
     private HudShopButton? _hoveredButton;
 
     private sealed record Placed(ShopOffer Offer, int Anchor);
@@ -74,6 +75,8 @@ public sealed class HudShopWindow : IHudServiceWindow
         Tab = Enumerable.Range(0, _pages.Length).FirstOrDefault(tab => _pages[tab].Count > 0);
         Page = 0;
         Mode = HudShopMode.Buy;
+        Selected = null;
+        _buyButtonBounds = Rectangle.Empty;
         _slide.Open = true;
     }
 
@@ -81,6 +84,8 @@ public sealed class HudShopWindow : IHudServiceWindow
     {
         _slide.Open = false;
         _hovered = null;
+        Selected = null;
+        _buyButtonBounds = Rectangle.Empty;
     }
 
     public void Advance(double seconds) => _slide.Advance(seconds);
@@ -139,10 +144,14 @@ public sealed class HudShopWindow : IHudServiceWindow
         {
             return HudShopAction.RepairAll;
         }
+        else if (Selected is not null && !_buyButtonBounds.IsEmpty && _buyButtonBounds.Contains(pointer))
+        {
+            return HudShopAction.Buy;
+        }
         else if (OfferAt(pointer) is { } offer)
         {
             Selected = offer;
-            return HudShopAction.Buy;
+            return HudShopAction.Consumed;
         }
 
         return HudShopAction.Consumed;
@@ -168,7 +177,7 @@ public sealed class HudShopWindow : IHudServiceWindow
             foreach (var placed in _pages[Tab][Page])
             {
                 var bounds = HudStoreLayout.Cell(origin, placed.Anchor, placed.Offer.Width, placed.Offer.Height);
-                if (ReferenceEquals(placed.Offer, _hovered))
+                if (ReferenceEquals(placed.Offer, _hovered) || ReferenceEquals(placed.Offer, Selected))
                 {
                     painter.Fill(bounds, HudPlacementColors.Selection);
                 }
@@ -179,7 +188,8 @@ public sealed class HudShopWindow : IHudServiceWindow
 
         painter.Sprite(HudNpcArt.Gold, HudStoreLayout.GoldPlate(origin).X, HudStoreLayout.GoldPlate(origin).Y);
         var upper = HudStoreLayout.UpperBar(origin);
-        painter.TextCentered(_price.Of(_hovered?.Price ?? 0, _hovered is not null), upper.Left, upper.Right, upper.Y + 3);
+        var shownOffer = Selected ?? _hovered;
+        painter.TextCentered(_price.Of(shownOffer?.Price ?? 0, shownOffer is not null), upper.Left, upper.Right, upper.Y + 3);
         var lower = HudStoreLayout.LowerBar(origin);
         painter.TextCentered(_money.Of(state?.Money ?? 0), lower.Left, lower.Right, lower.Y + 3);
     }
@@ -193,19 +203,31 @@ public sealed class HudShopWindow : IHudServiceWindow
             return;
         }
 
-        if (_hovered is null)
+        var offer = Selected ?? _hovered;
+        if (offer is null)
         {
+            _buyButtonBounds = Rectangle.Empty;
             return;
         }
 
-        var offer = _hovered;
         if (!ReferenceEquals(offer, _pricedOffer))
         {
             (_pricedOffer, _priceText) = (offer, ClientText.Format("Shop.Price", offer.Price.ToString("N0", System.Globalization.CultureInfo.InvariantCulture)));
         }
 
-        var action = ClientText.Get("Shop.ClickBuy");
-        HudItemTooltip.Draw(painter, layout, pointer, offer.Name, _priceText, action);
+        var anchor = Selected is not null ? new Point(layout.Width / 2, Math.Max(200, layout.Height - 100)) : pointer;
+        HudItemTooltip.Draw(painter, layout, anchor, offer.Name, _priceText, ClientText.Get("Shop.ClickBuy"));
+        if (Selected is not null)
+        {
+            _buyButtonBounds = new Rectangle(anchor.X - 42, anchor.Y, 84, 30);
+            painter.Fill(_buyButtonBounds, new Color(110, 210, 120));
+            painter.Fill(new Rectangle(_buyButtonBounds.X + 1, _buyButtonBounds.Y + 1, _buyButtonBounds.Width - 2, _buyButtonBounds.Height - 2), new Color(18, 42, 24, 230));
+            painter.TextCentered("购买", _buyButtonBounds.Left, _buyButtonBounds.Right, _buyButtonBounds.Y + 8, Color.White);
+        }
+        else
+        {
+            _buyButtonBounds = Rectangle.Empty;
+        }
     }
 
     private void DrawTabs(HudPainter painter, Point origin)
