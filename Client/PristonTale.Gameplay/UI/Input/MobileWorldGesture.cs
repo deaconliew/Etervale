@@ -18,6 +18,7 @@ internal sealed class MobileWorldGesture
     private Vector2 _start;
     private Point? _tap;
     private float _zoom;
+    private Vector2 _orbitDelta;
 
     public void Begin(TouchContact contact, Vector2 point)
     {
@@ -55,6 +56,10 @@ internal sealed class MobileWorldGesture
             {
                 _dragged = true;
             }
+            if (_count == 1 && _dragged && contact.Phase == TouchPhase.Move)
+            {
+                _orbitDelta += (point - finger.Position) / scale;
+            }
             if (_count == 2 && contact.Phase == TouchPhase.Move)
             {
                 for (var other = 0; other < _fingers.Length; other++)
@@ -85,6 +90,13 @@ internal sealed class MobileWorldGesture
         return false;
     }
 
+    public Vector2 TakeOrbitDelta()
+    {
+        var delta = _orbitDelta;
+        _orbitDelta = Vector2.Zero;
+        return delta;
+    }
+
     public Point? TakeTap()
     {
         var tap = _tap;
@@ -96,6 +108,7 @@ internal sealed class MobileWorldGesture
     {
         var zoom = _zoom;
         _zoom = 0f;
+        _orbitDelta = Vector2.Zero;
         return zoom;
     }
 

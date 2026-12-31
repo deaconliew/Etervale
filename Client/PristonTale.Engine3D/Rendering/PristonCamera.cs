@@ -49,6 +49,16 @@ public sealed class PristonCamera
         _pitch = MathHelper.Clamp(_pitch - Math.Clamp(axis.Y, -1f, 1f) * dt, _settings.MinPitch, _settings.MaxPitch);
     }
 
+    public void ApplyMobileOrbitDelta(Vector2 delta)
+    {
+        if (!float.IsFinite(delta.X) || !float.IsFinite(delta.Y))
+        {
+            return;
+        }
+        _yaw += delta.X * 3.5f;
+        _pitch = MathHelper.Clamp(_pitch - delta.Y * 2.2f, _settings.MinPitch, _settings.MaxPitch);
+    }
+
     public void ApplyMobileZoom(float delta)
     {
         if (float.IsFinite(delta))

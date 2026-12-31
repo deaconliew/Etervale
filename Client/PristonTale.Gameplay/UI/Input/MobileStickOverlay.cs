@@ -50,7 +50,6 @@ internal sealed class MobileStickOverlay : IDisposable
 
         batch.Begin();
         DrawStick(batch, sticks.Layout.StickBounds(viewport.Width, viewport.Height, false), sticks.Movement, sticks.Layout.Alpha);
-        DrawStick(batch, sticks.Layout.StickBounds(viewport.Width, viewport.Height, true), sticks.Orbit, sticks.Layout.Alpha);
         for (var i = 0; i < MobileShortcutBar.Count; i++)
         {
             if (MobileShortcutBar.IsDirect(i))

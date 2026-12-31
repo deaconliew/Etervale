@@ -210,6 +210,7 @@ public sealed class GameplayScreen : GameScreen
             _scene.MobileControls = true;
             _scene.MobileMove = input.Sticks.Movement;
             _scene.MobileOrbit = input.Sticks.Orbit;
+            _scene.MobileOrbitDelta += input.Sticks.TakeOrbitDelta();
             _scene.MobileZoom = input.Sticks.TakeZoom();
             _scene.MobileTap = input.Sticks.TakeWorldTap();
             _scene.MobileSkillRight = _hud.Bindings.MobileSkillRight;

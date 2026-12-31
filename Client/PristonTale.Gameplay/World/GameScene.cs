@@ -475,6 +475,11 @@ public sealed partial class GameScene : IDisposable, IHudPortraitScene
             if (MobileControls && CameraInputEnabled && !MovementLocked && !KeyboardCaptured)
             {
                 _camera.ApplyMobileOrbit(MobileOrbit, frameDt);
+                if (MobileOrbitDelta != Vector2.Zero)
+                {
+                    _camera.ApplyMobileOrbitDelta(MobileOrbitDelta);
+                    MobileOrbitDelta = Vector2.Zero;
+                }
                 _camera.ApplyMobileZoom(MobileZoom);
             }
             UpdateCamera(gameTime);

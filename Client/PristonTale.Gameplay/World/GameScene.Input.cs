@@ -36,6 +36,7 @@ public sealed partial class GameScene
     internal bool MobileControls { get; set; }
     internal Vector2 MobileMove { get; set; }
     internal Vector2 MobileOrbit { get; set; }
+    internal Vector2 MobileOrbitDelta { get; set; }
     private bool _mobileMoving;
 
     private void UpdateMobileMovement(MouseState mouse)

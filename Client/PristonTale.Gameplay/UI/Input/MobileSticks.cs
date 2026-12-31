@@ -23,6 +23,7 @@ public sealed class MobileSticks
     private readonly MobileWorldGesture _world = new();
     public Func<Point, bool> WorldTouchAllowed { get; set; }
     public float TakeZoom() => Math.Clamp(_pinch.Take() + _world.TakeZoom(), -0.15f, 0.15f);
+    public Vector2 TakeOrbitDelta() => _world.TakeOrbitDelta();
     public Point? TakeWorldTap() => _world.TakeTap();
     public MobileShortcutAction HeldShortcuts => _shortcuts.Held();
     private readonly MobileControlEditor _editor = new();
@@ -46,7 +47,7 @@ public sealed class MobileSticks
 
     public bool Enabled { get; private set; }
     public Vector2 Movement => _movement.Axis;
-    public Vector2 Orbit => _pinch.Active ? Vector2.Zero : _camera.Axis;
+    public Vector2 Orbit => Vector2.Zero;
     public MobileShortcutAction TakeShortcuts() => _shortcuts.Take();
 
     public void SetEnabled(bool enabled)
@@ -142,11 +143,8 @@ public sealed class MobileSticks
             return true;
         }
 
-        var cameraBounds = Layout.StickBounds(width, height, true);
-        if (_pinch.Active && cameraBounds.Contains((int)point.X, (int)point.Y))
-        {
-            return true;
-        }
+        // 右摇杆已改为划屏转视角，不再拦截右侧触摸。
+        var cameraBounds = Rectangle.Empty;
         if (_camera.Held && cameraBounds.Contains((int)point.X, (int)point.Y))
         {
             _pinch.BeginSecond(contact, point);
