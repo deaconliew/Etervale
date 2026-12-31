@@ -625,6 +625,7 @@ public sealed partial class GameplayHud : IDisposable
         }
         else if (actedBench is not null)
         {
+            BringToFront(HudWindowLayer.Service);
             ApplyWorkAction(actedBench, state, benchAction);
         }
         else if (clicked && !mobileClick)
