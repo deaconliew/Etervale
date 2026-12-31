@@ -181,6 +181,10 @@
         <End>享</End>
       </CharacterRegion>
       <CharacterRegion>
+        <Start>亮</Start>
+        <End>亮</End>
+      </CharacterRegion>
+      <CharacterRegion>
         <Start>亲</Start>
         <End>亲</End>
       </CharacterRegion>
@@ -259,6 +263,10 @@
       <CharacterRegion>
         <Start>伍</Start>
         <End>伍</End>
+      </CharacterRegion>
+      <CharacterRegion>
+        <Start>休</Start>
+        <End>休</End>
       </CharacterRegion>
       <CharacterRegion>
         <Start>众</Start>
@@ -539,6 +547,10 @@
       <CharacterRegion>
         <Start>冲</Start>
         <End>决</End>
+      </CharacterRegion>
+      <CharacterRegion>
+        <Start>况</Start>
+        <End>况</End>
       </CharacterRegion>
       <CharacterRegion>
         <Start>冷</Start>
@@ -853,7 +865,7 @@
         <End>司</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>各</Start>
+        <Start>吃</Start>
         <End>各</End>
       </CharacterRegion>
       <CharacterRegion>
@@ -899,6 +911,10 @@
       <CharacterRegion>
         <Start>吼</Start>
         <End>吼</End>
+      </CharacterRegion>
+      <CharacterRegion>
+        <Start>呀</Start>
+        <End>呀</End>
       </CharacterRegion>
       <CharacterRegion>
         <Start>呆</Start>
@@ -966,7 +982,7 @@
       </CharacterRegion>
       <CharacterRegion>
         <Start>响</Start>
-        <End>响</End>
+        <End>哎</End>
       </CharacterRegion>
       <CharacterRegion>
         <Start>哥</Start>
@@ -983,6 +999,10 @@
       <CharacterRegion>
         <Start>哮</Start>
         <End>哮</End>
+      </CharacterRegion>
+      <CharacterRegion>
+        <Start>哼</Start>
+        <End>哼</End>
       </CharacterRegion>
       <CharacterRegion>
         <Start>唤</Start>
@@ -1030,7 +1050,7 @@
       </CharacterRegion>
       <CharacterRegion>
         <Start>喜</Start>
-        <End>喜</End>
+        <End>喝</End>
       </CharacterRegion>
       <CharacterRegion>
         <Start>嗜</Start>
@@ -1047,6 +1067,10 @@
       <CharacterRegion>
         <Start>嘛</Start>
         <End>嘛</End>
+      </CharacterRegion>
+      <CharacterRegion>
+        <Start>嘟</Start>
+        <End>嘟</End>
       </CharacterRegion>
       <CharacterRegion>
         <Start>嘿</Start>
@@ -1127,6 +1151,10 @@
       <CharacterRegion>
         <Start>场</Start>
         <End>场</End>
+      </CharacterRegion>
+      <CharacterRegion>
+        <Start>均</Start>
+        <End>均</End>
       </CharacterRegion>
       <CharacterRegion>
         <Start>坎</Start>
@@ -1291,6 +1319,10 @@
       <CharacterRegion>
         <Start>契</Start>
         <End>契</End>
+      </CharacterRegion>
+      <CharacterRegion>
+        <Start>奔</Start>
+        <End>奔</End>
       </CharacterRegion>
       <CharacterRegion>
         <Start>奖</Start>
@@ -1673,6 +1705,10 @@
         <End>幅</End>
       </CharacterRegion>
       <CharacterRegion>
+        <Start>幕</Start>
+        <End>幕</End>
+      </CharacterRegion>
+      <CharacterRegion>
         <Start>干</Start>
         <End>年</End>
       </CharacterRegion>
@@ -1945,6 +1981,10 @@
         <End>恶</End>
       </CharacterRegion>
       <CharacterRegion>
+        <Start>悄</Start>
+        <End>悄</End>
+      </CharacterRegion>
+      <CharacterRegion>
         <Start>悚</Start>
         <End>悚</End>
       </CharacterRegion>
@@ -2047,6 +2087,10 @@
       <CharacterRegion>
         <Start>戟</Start>
         <End>戟</End>
+      </CharacterRegion>
+      <CharacterRegion>
+        <Start>截</Start>
+        <End>截</End>
       </CharacterRegion>
       <CharacterRegion>
         <Start>戮</Start>
@@ -2225,7 +2269,7 @@
         <End>损</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>换</Start>
+        <Start>捡</Start>
         <End>换</End>
       </CharacterRegion>
       <CharacterRegion>
@@ -2499,6 +2543,10 @@
       <CharacterRegion>
         <Start>是</Start>
         <End>是</End>
+      </CharacterRegion>
+      <CharacterRegion>
+        <Start>昼</Start>
+        <End>昼</End>
       </CharacterRegion>
       <CharacterRegion>
         <Start>显</Start>
@@ -2781,6 +2829,10 @@
         <End>植</End>
       </CharacterRegion>
       <CharacterRegion>
+        <Start>楚</Start>
+        <End>楚</End>
+      </CharacterRegion>
+      <CharacterRegion>
         <Start>概</Start>
         <End>概</End>
       </CharacterRegion>
@@ -2875,6 +2927,10 @@
       <CharacterRegion>
         <Start>比</Start>
         <End>毕</End>
+      </CharacterRegion>
+      <CharacterRegion>
+        <Start>毙</Start>
+        <End>毙</End>
       </CharacterRegion>
       <CharacterRegion>
         <Start>毛</Start>
@@ -3481,6 +3537,10 @@
         <End>留</End>
       </CharacterRegion>
       <CharacterRegion>
+        <Start>略</Start>
+        <End>略</End>
+      </CharacterRegion>
+      <CharacterRegion>
         <Start>畸</Start>
         <End>畸</End>
       </CharacterRegion>
@@ -3853,6 +3913,10 @@
         <End>等</End>
       </CharacterRegion>
       <CharacterRegion>
+        <Start>答</Start>
+        <End>答</End>
+      </CharacterRegion>
+      <CharacterRegion>
         <Start>策</Start>
         <End>策</End>
       </CharacterRegion>
@@ -3933,7 +3997,7 @@
         <End>红</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>级</Start>
+        <Start>约</Start>
         <End>级</End>
       </CharacterRegion>
       <CharacterRegion>
@@ -4211,6 +4275,10 @@
       <CharacterRegion>
         <Start>能</Start>
         <End>能</End>
+      </CharacterRegion>
+      <CharacterRegion>
+        <Start>脆</Start>
+        <End>脆</End>
       </CharacterRegion>
       <CharacterRegion>
         <Start>脉</Start>
@@ -4541,6 +4609,10 @@
         <End>街</End>
       </CharacterRegion>
       <CharacterRegion>
+        <Start>衡</Start>
+        <End>衡</End>
+      </CharacterRegion>
+      <CharacterRegion>
         <Start>衣</Start>
         <End>衣</End>
       </CharacterRegion>
@@ -4579,6 +4651,10 @@
       <CharacterRegion>
         <Start>装</Start>
         <End>装</End>
+      </CharacterRegion>
+      <CharacterRegion>
+        <Start>裔</Start>
+        <End>裔</End>
       </CharacterRegion>
       <CharacterRegion>
         <Start>西</Start>
@@ -4857,6 +4933,10 @@
         <End>路</End>
       </CharacterRegion>
       <CharacterRegion>
+        <Start>踏</Start>
+        <End>踏</End>
+      </CharacterRegion>
+      <CharacterRegion>
         <Start>踢</Start>
         <End>踢</End>
       </CharacterRegion>
@@ -4899,6 +4979,10 @@
       <CharacterRegion>
         <Start>载</Start>
         <End>载</End>
+      </CharacterRegion>
+      <CharacterRegion>
+        <Start>较</Start>
+        <End>较</End>
       </CharacterRegion>
       <CharacterRegion>
         <Start>辑</Start>
@@ -4994,7 +5078,7 @@
       </CharacterRegion>
       <CharacterRegion>
         <Start>通</Start>
-        <End>通</End>
+        <End>逛</End>
       </CharacterRegion>
       <CharacterRegion>
         <Start>速</Start>
@@ -5015,6 +5099,10 @@
       <CharacterRegion>
         <Start>遗</Start>
         <End>遗</End>
+      </CharacterRegion>
+      <CharacterRegion>
+        <Start>遥</Start>
+        <End>遥</End>
       </CharacterRegion>
       <CharacterRegion>
         <Start>遵</Start>
@@ -5095,6 +5183,10 @@
       <CharacterRegion>
         <Start>钩</Start>
         <End>钩</End>
+      </CharacterRegion>
+      <CharacterRegion>
+        <Start>钮</Start>
+        <End>钮</End>
       </CharacterRegion>
       <CharacterRegion>
         <Start>钱</Start>
@@ -5250,7 +5342,7 @@
       </CharacterRegion>
       <CharacterRegion>
         <Start>陨</Start>
-        <End>险</End>
+        <End>陪</End>
       </CharacterRegion>
       <CharacterRegion>
         <Start>陷</Start>
@@ -5297,7 +5389,7 @@
         <End>雪</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>雷</Start>
+        <Start>零</Start>
         <End>雷</End>
       </CharacterRegion>
       <CharacterRegion>
@@ -5377,7 +5469,7 @@
         <End>须</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>顾</Start>
+        <Start>顽</Start>
         <End>顿</End>
       </CharacterRegion>
       <CharacterRegion>
@@ -5417,12 +5509,20 @@
         <End>饮</End>
       </CharacterRegion>
       <CharacterRegion>
+        <Start>饰</Start>
+        <End>饰</End>
+      </CharacterRegion>
+      <CharacterRegion>
         <Start>饵</Start>
         <End>饶</End>
       </CharacterRegion>
       <CharacterRegion>
         <Start>饼</Start>
         <End>饼</End>
+      </CharacterRegion>
+      <CharacterRegion>
+        <Start>饿</Start>
+        <End>饿</End>
       </CharacterRegion>
       <CharacterRegion>
         <Start>首</Start>
@@ -5433,7 +5533,7 @@
         <End>马</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>驱</Start>
+        <Start>驰</Start>
         <End>驱</End>
       </CharacterRegion>
       <CharacterRegion>
@@ -5445,7 +5545,7 @@
         <End>骄</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>验</Start>
+        <Start>骋</Start>
         <End>验</End>
       </CharacterRegion>
       <CharacterRegion>

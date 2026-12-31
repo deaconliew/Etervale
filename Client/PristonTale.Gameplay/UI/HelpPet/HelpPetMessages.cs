@@ -81,7 +81,7 @@ public sealed class HelpPetMessages
 
             if (AssetFiles.Exists(path))
             {
-                return Parse(Cp949.Encoding.GetString(AssetFiles.ReadAllBytes(path)));
+                return Parse(System.Text.Encoding.UTF8.GetString(AssetFiles.ReadAllBytes(path)));
             }
 
             log.Warn($"[HelpPet] missing {FilePath}");
