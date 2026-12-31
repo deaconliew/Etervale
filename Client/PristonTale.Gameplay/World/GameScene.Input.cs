@@ -449,7 +449,8 @@ public sealed partial class GameScene
     }
 
     // Holding A names every drop in view, as in the original.
-    private bool ShowAllDropLabels => !PointerCaptured && !KeyboardCaptured && Keyboard.GetState().IsKeyDown(Keys.A);
+    private bool _mobileShowAllDropLabels;
+    private bool ShowAllDropLabels => _mobileShowAllDropLabels || (!PointerCaptured && !KeyboardCaptured && Keyboard.GetState().IsKeyDown(Keys.A));
 
     private TargetLiveness QueryTargetLiveness(ulong entityId)
     {

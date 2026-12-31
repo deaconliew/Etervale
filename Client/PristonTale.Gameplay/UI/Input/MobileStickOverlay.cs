@@ -6,7 +6,7 @@ namespace PristonTale.Gameplay.UI.Input;
 // Drawing and contact routing use the same editable control geometry.
 internal sealed class MobileStickOverlay : IDisposable
 {
-    private static readonly string[] Labels = ["1", "2", "3", "跑", "背包", "技能", "属性", "任务", "组队", "更多", "编辑", "画质", "性能", "目标", "攻击", "技能", "聊天", "对话", "物品", "拾取", "地图"];
+    private static readonly string[] Labels = ["1", "2", "3", "跑", "背包", "技能", "属性", "任务", "组队", "更多", "编辑", "画质", "性能", "目标", "攻击", "技能", "聊天", "对话", "显物", "拾取", "地图"];
     private static readonly string[] EditorLabels = ["Save", "Reset", "Cancel", "Size", "Opacity", "Group", "Hand"];
     private readonly Texture2D _disc;
     private readonly SpriteFont _font;

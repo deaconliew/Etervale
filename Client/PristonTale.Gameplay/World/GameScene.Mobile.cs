@@ -102,8 +102,7 @@ public sealed partial class GameScene
         }
         if ((MobileActions & MobileShortcutAction.Item) != 0)
         {
-            _mobileDropId = _groundLoot is not null && _groundLoot.TryFindNextMobile(PlayerFeet, 240f, _mobileDropId, out var drop, out _)
-                ? drop : Guid.Empty;
+            _mobileShowAllDropLabels = !_mobileShowAllDropLabels;
             return;
         }
         if ((MobileActions & MobileShortcutAction.Loot) != 0)

@@ -9,7 +9,7 @@ internal static class MobileMenuLayout
         (MobileShortcutAction.Run, "跑"), (MobileShortcutAction.Edit, "编辑"), (MobileShortcutAction.Graphics, "画质"),
         (MobileShortcutAction.Map, "地图"), (MobileShortcutAction.Inventory, "背包"), (MobileShortcutAction.Skills, "技能"),
         (MobileShortcutAction.Status, "属性"), (MobileShortcutAction.Quest, "任务"), (MobileShortcutAction.Party, "组队"),
-        (MobileShortcutAction.System, "菜单"), (MobileShortcutAction.Item, "物品")
+        (MobileShortcutAction.System, "菜单"), (MobileShortcutAction.Item, "显物")
     ];
 
     internal static int Count => Entries.Length;
