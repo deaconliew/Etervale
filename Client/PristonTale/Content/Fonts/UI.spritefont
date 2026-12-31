@@ -1085,6 +1085,10 @@
         <End>团</End>
       </CharacterRegion>
       <CharacterRegion>
+        <Start>园</Start>
+        <End>园</End>
+      </CharacterRegion>
+      <CharacterRegion>
         <Start>困</Start>
         <End>困</End>
       </CharacterRegion>
@@ -1861,7 +1865,7 @@
         <End>忆</End>
       </CharacterRegion>
       <CharacterRegion>
-        <Start>忍</Start>
+        <Start>忌</Start>
         <End>忍</End>
       </CharacterRegion>
       <CharacterRegion>
@@ -2999,6 +3003,10 @@
       <CharacterRegion>
         <Start>洞</Start>
         <End>洞</End>
+      </CharacterRegion>
+      <CharacterRegion>
+        <Start>洲</Start>
+        <End>洲</End>
       </CharacterRegion>
       <CharacterRegion>
         <Start>活</Start>
@@ -4735,6 +4743,10 @@
       <CharacterRegion>
         <Start>谱</Start>
         <End>谱</End>
+      </CharacterRegion>
+      <CharacterRegion>
+        <Start>谷</Start>
+        <End>谷</End>
       </CharacterRegion>
       <CharacterRegion>
         <Start>象</Start>
