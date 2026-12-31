@@ -81,6 +81,7 @@ public sealed partial class GameplayHud : IDisposable
     private readonly HudNotice _notice = new();
     private readonly HudChat _chat = new();
     private readonly HudSlide _inventorySlide = new();
+    private bool _inventoryOnTop;
     private readonly HudSlide _statusSlide = new();
     private readonly HudSlide _skillSlide = new();
     private readonly HudItemUseController _itemUse;
@@ -732,19 +733,46 @@ public sealed partial class GameplayHud : IDisposable
             }
         }
 
-        if (_inventorySlide.Visible)
+        var incoming = OwnedItemView.Find(_state?.Items, _inventory.Dragging);
+        var serviceFrame = new HudServiceFrame(_painter, layout, _icons, _state, pointer, incoming, _settingsOpen, _clock.Elapsed.TotalMilliseconds);
+        void DrawInventoryWindow()
         {
-            _inventoryPanel.ClockMs = _clock.Elapsed.TotalMilliseconds;
-            _inventoryPanel.Draw(_painter, PanelOrigin(layout, _inventorySlide), _state, _inventory, _icons, pointer, _inventorySlide.FullyOpen,
-                _warehouse.Carried);
-            if (IsMobile)
+            if (_inventorySlide.Visible)
             {
-                _inventoryPanel.DrawBelt(_painter, PanelOrigin(layout, _inventorySlide), _state, _inventory, _icons);
+                _inventoryPanel.ClockMs = _clock.Elapsed.TotalMilliseconds;
+                _inventoryPanel.Draw(_painter, PanelOrigin(layout, _inventorySlide), _state, _inventory, _icons, pointer, _inventorySlide.FullyOpen,
+                    _warehouse.Carried);
+                if (IsMobile)
+                {
+                    _inventoryPanel.DrawBelt(_painter, PanelOrigin(layout, _inventorySlide), _state, _inventory, _icons);
+                }
             }
+            else
+            {
+                _inventoryPanel.TrackHeld(_state, _inventory, pointer);
+            }
+        }
+
+        void DrawServiceWindows()
+        {
+            foreach (var window in _serviceWindows)
+            {
+                if (window.Visible)
+                {
+                    window.Draw(serviceFrame);
+                }
+            }
+        }
+
+        if (_inventoryOnTop)
+        {
+            DrawServiceWindows();
+            DrawInventoryWindow();
         }
         else
         {
-            _inventoryPanel.TrackHeld(_state, _inventory, pointer);
+            DrawInventoryWindow();
+            DrawServiceWindows();
         }
 
         if (_questWindow.Visible)
@@ -753,16 +781,6 @@ public sealed partial class GameplayHud : IDisposable
         }
 
         _partyWindow.Draw(_painter, layout, Party, SelfId, pointer);
-
-        var incoming = OwnedItemView.Find(_state?.Items, _inventory.Dragging);
-        var serviceFrame = new HudServiceFrame(_painter, layout, _icons, _state, pointer, incoming, _settingsOpen, _clock.Elapsed.TotalMilliseconds);
-        foreach (var window in _serviceWindows)
-        {
-            if (window.Visible)
-            {
-                window.Draw(serviceFrame);
-            }
-        }
 
         _painter.Flush();
         var left = _bindings.LeftSkillId == HudSkillBindings.BasicAttackId;

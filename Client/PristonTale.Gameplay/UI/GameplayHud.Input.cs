@@ -217,10 +217,11 @@ public sealed partial class GameplayHud
             return;
         }
 
-        if (_shop.Contains(pointer))
+        var invCoversPointer = _inventoryOnTop && _inventorySlide.Visible
+            && HudInventoryLayout.Window(PanelOrigin(layout, _inventorySlide)).Contains(pointer);
+        if (_shop.Contains(pointer) && !invCoversPointer)
         {
-            ClickShop(state, pointer);
-            return;
+            _inventoryOnTop = false;
         }
 
         if (_systemMenu)
