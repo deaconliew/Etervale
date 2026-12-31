@@ -24,11 +24,8 @@ public sealed partial class MainActivity
 
     private void EnsureLocalWorldDatabase()
     {
-        if (File.Exists(LocalWorldDatabase))
-        {
-            _dbImportNote = "already-exists";
-            return;
-        }
+        var dbExists = File.Exists(LocalWorldDatabase);
+        var localWrite = dbExists ? File.GetLastWriteTimeUtc(LocalWorldDatabase) : DateTime.MinValue;
         var extRoot = GetExternalFilesDir(null)?.AbsolutePath ?? "";
         var candidates = new List<string>();
         if (!string.IsNullOrEmpty(extRoot))
@@ -50,6 +47,11 @@ public sealed partial class MainActivity
                 {
                     notes.Add($"miss:{candidate}");
                     continue;
+                }
+                if (dbExists && File.GetLastWriteTimeUtc(candidate) <= localWrite.AddSeconds(2))
+                {
+                    _dbImportNote = $"up-to-date:{candidate}";
+                    return;
                 }
                 var tmp = LocalWorldDatabase + ".new";
                 File.Copy(candidate, tmp, overwrite: true);
