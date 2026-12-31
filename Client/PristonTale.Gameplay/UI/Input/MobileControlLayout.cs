@@ -44,7 +44,7 @@ public readonly record struct MobileControlLayout(float LeftX, float LeftY, floa
         return this with { Positions = Positions with { Minimap = clamped } };
     }
 
-    private static bool Active(int index) => index >= MovementIndex || MobileShortcutBar.IsDirect(index);
+    private static bool Active(int index) => index != CameraIndex && (index >= MovementIndex || MobileShortcutBar.IsDirect(index));
 
     private static bool Right(int index) => index == CameraIndex || index < MovementIndex && !MobileShortcutBar.IsLeft(index);
 
@@ -133,12 +133,13 @@ public readonly record struct MobileControlLayout(float LeftX, float LeftY, floa
 
     private static Rectangle Group(int width, int height, bool right)
     {
-        var result = MobileSticks.Bounds(width, height, right);
+        var result = right ? Rectangle.Empty : MobileSticks.Bounds(width, height, false);
         for (var index = 0; index < MobileShortcutBar.Count; index++)
         {
             if (MobileShortcutBar.IsDirect(index) && MobileShortcutBar.IsLeft(index) != right)
             {
-                result = Rectangle.Union(result, MobileShortcutBar.Bounds(width, height, index));
+                var b = MobileShortcutBar.Bounds(width, height, index);
+                result = result.IsEmpty ? b : Rectangle.Union(result, b);
             }
         }
         return result;

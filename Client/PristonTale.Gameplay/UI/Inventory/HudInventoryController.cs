@@ -54,6 +54,8 @@ public sealed class HudInventoryController(ScreenContext context, Func<Inventory
     public bool LastOk { get; private set; }
     public int Completions { get; private set; }
     public Guid Dragging => _dragging;
+    public Guid Selected { get; private set; }
+    private HudLayout _lastLayout;
 
     // The item on the cursor, or the one just set down until the owner state shows where it went (its place on the server
     // until then is the old one): drawn at the pointer, or where it was set down, and not in its old place.
@@ -171,6 +173,7 @@ public sealed class HudInventoryController(ScreenContext context, Func<Inventory
     {
         _dragging = Guid.Empty;
         _settling = Guid.Empty;
+        Selected = Guid.Empty;
     }
 
     public void ToggleQuestBox() => QuestBoxShown = !QuestBoxShown;
@@ -274,6 +277,7 @@ public sealed class HudInventoryController(ScreenContext context, Func<Inventory
         if (visible && state is not null && !_pendingOperation)
         {
             var clicked = mouse.LeftButton == ButtonState.Pressed && _previousMouse.LeftButton == ButtonState.Released;
+            _lastLayout = layout;
             UpdateInventoryInput(keyboard, mouse, layout.ToLogical(mouse.Position), clicked);
         }
         else
@@ -363,9 +367,36 @@ public sealed class HudInventoryController(ScreenContext context, Func<Inventory
             }
         }
 
+        if (clicked && _context.PlatformInput is not null && Selected != Guid.Empty && _state is not null)
+        {
+            var sel = OwnedItemView.Find(_state.Items, Selected);
+            if (sel is not null)
+            {
+                if (HudInventoryPanel.MobileUseButton(_lastLayout).Contains(pointer))
+                {
+                    Selected = Guid.Empty;
+                    Use(sel);
+                    return;
+                }
+                if (HudInventoryPanel.MobilePickButton(_lastLayout).Contains(pointer))
+                {
+                    Selected = Guid.Empty;
+                    if (InterceptClick?.Invoke(sel) != true && !PickupLocked)
+                    {
+                        PickUp(sel);
+                    }
+                    return;
+                }
+            }
+        }
+
         var hovered = _hovered;
         if (hovered is null)
         {
+            if (clicked)
+            {
+                Selected = Guid.Empty;
+            }
             return;
         }
 
@@ -373,6 +404,12 @@ public sealed class HudInventoryController(ScreenContext context, Func<Inventory
         {
             if (InterceptClick?.Invoke(hovered) != true && !PickupLocked)
             {
+                if (_context.PlatformInput is not null && Selected != hovered.InstanceId)
+                {
+                    Selected = hovered.InstanceId;
+                    return;
+                }
+                Selected = Guid.Empty;
                 PickUp(hovered);
             }
 

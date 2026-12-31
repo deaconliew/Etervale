@@ -26,6 +26,7 @@ public sealed class HudInventoryPanel
     private string _weight = "";
     private OwnerState _state;
     private OwnedItemView _hovered;
+    private OwnedItemView _selected;
     // An item is on the cursor (from the bag or the warehouse), so _hovered is only described.
     private bool _carrying;
     // The item on the cursor or just set down (HudInventoryController.Held) and where it is drawn.
@@ -51,6 +52,7 @@ public sealed class HudInventoryPanel
         Point pointer, bool interactive, OwnedItemView stored = null)
     {
         _hovered = null;
+        _selected = null;
         _carrying = false;
         _held = null;
         _beltSelection = Rectangle.Empty;
@@ -171,6 +173,7 @@ public sealed class HudInventoryPanel
         painter.TextCentered(_weight, weight.Left, weight.Right, weight.Y);
         _carrying = interactive && (dragged ?? stored) is not null;
         _hovered = _carrying ? CarriedOver(origin, state, controller, dragged, pointer) : hovered;
+        _selected = _carrying || controller.Selected == Guid.Empty ? null : OwnedItemView.Find(state.Items, controller.Selected);
         _held = OwnedItemView.Find(state.Items, controller.Held);
         _heldAt = controller.HeldAt(pointer);
     }
@@ -226,11 +229,28 @@ public sealed class HudInventoryPanel
             _counts.Draw(painter, icons, _held, HudGridPlacement.Frame(_held, _heldAt), Color.White);
         }
 
-        if (_hovered is not null)
+        var tipItem = _selected ?? _hovered;
+        if (tipItem is not null)
         {
-            DrawTooltip(painter, layout, _hovered, pointer);
+            var tipAnchor = _selected is not null ? MobileTipAnchor(layout) : pointer;
+            DrawTooltip(painter, layout, tipItem, tipAnchor);
+            if (_selected is not null)
+            {
+                var useBox = MobileUseButton(layout);
+                var pickBox = MobilePickButton(layout);
+                painter.Fill(useBox, new Color(18, 42, 24, 230));
+                painter.Border(useBox, new Color(110, 210, 120));
+                painter.TextCentered("使用", useBox.Left, useBox.Right, useBox.Y + 8, Color.White);
+                painter.Fill(pickBox, new Color(46, 36, 18, 230));
+                painter.Border(pickBox, new Color(220, 185, 95));
+                painter.TextCentered("拿起", pickBox.Left, pickBox.Right, pickBox.Y + 8, Color.White);
+            }
         }
     }
+
+    public static Point MobileTipAnchor(HudLayout layout) => new(Math.Max(140, layout.Width / 2 - 140), Math.Max(220, layout.Height - 90));
+    public static Rectangle MobileUseButton(HudLayout layout) { var a = MobileTipAnchor(layout); return new(a.X - 84, a.Y, 78, 30); }
+    public static Rectangle MobilePickButton(HudLayout layout) { var a = MobileTipAnchor(layout); return new(a.X + 6, a.Y, 78, 30); }
 
     // Requirements are checked against the owner's current level and attributes, as the original re-checks them on every
     // stat change; items without details count as usable.
