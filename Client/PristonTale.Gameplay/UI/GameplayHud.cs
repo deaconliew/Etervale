@@ -793,9 +793,9 @@ public sealed partial class GameplayHud : IDisposable
                     _partyWindow.Draw(_painter, layout, Party, SelfId, pointer);
                     break;
             }
-        }
 
-        _painter.Flush();
+            _painter.Flush();
+        }
         var left = _bindings.LeftSkillId == HudSkillBindings.BasicAttackId;
         var barView = new HudBarView(World.TimeOfDay, World.Running, _mapVisible, left, RightAttackEnabled,
             _hoveredButton, pressed && _hoveredButton is not null, _hoveredToggle);
