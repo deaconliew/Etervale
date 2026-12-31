@@ -101,6 +101,11 @@ public sealed class HudShopWindow : IHudServiceWindow
     public HudShopAction Click(Point pointer)
     {
         var prevSelected = Selected;
+        if (prevSelected is not null && !_buyButtonBounds.IsEmpty && _buyButtonBounds.Contains(pointer))
+        {
+            return HudShopAction.Buy;
+        }
+
         Selected = null;
         if (!Contains(pointer))
         {
