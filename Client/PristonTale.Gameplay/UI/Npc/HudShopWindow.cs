@@ -96,7 +96,7 @@ public sealed class HudShopWindow : IHudServiceWindow
 
     void IHudServiceWindow.DrawOverlay(in HudServiceFrame frame) => DrawOverlay(frame.Painter, frame.Layout, frame.Pointer);
 
-    public bool Contains(Point pointer) => _slide.Visible && HudStoreLayout.Window(Origin).Contains(pointer);
+    public bool Contains(Point pointer) => _slide.Visible && HudStoreLayout.Window(Origin).Contains(pointer) || (Selected is not null && !_buyButtonBounds.IsEmpty && _buyButtonBounds.Contains(pointer));
 
     public HudShopAction Click(Point pointer)
     {
