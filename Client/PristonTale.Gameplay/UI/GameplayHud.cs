@@ -81,7 +81,33 @@ public sealed partial class GameplayHud : IDisposable
     private readonly HudNotice _notice = new();
     private readonly HudChat _chat = new();
     private readonly HudSlide _inventorySlide = new();
-    private bool _inventoryOnTop;
+    private enum HudWindowLayer { Status, Skill, Inventory, Service, Quest, Party }
+    private readonly List<HudWindowLayer> _windowOrder =
+    [
+        HudWindowLayer.Status,
+        HudWindowLayer.Skill,
+        HudWindowLayer.Inventory,
+        HudWindowLayer.Service,
+        HudWindowLayer.Quest,
+        HudWindowLayer.Party,
+    ];
+
+    private void BringToFront(HudWindowLayer layer)
+    {
+        _windowOrder.Remove(layer);
+        _windowOrder.Add(layer);
+    }
+
+    private bool LayerContains(HudWindowLayer layer, HudLayout layout, Point pointer) => layer switch
+    {
+        HudWindowLayer.Status => _statusSlide.Visible && WindowContains(layout, _statusSlide, pointer),
+        HudWindowLayer.Skill => _skillSlide.Visible && WindowContains(layout, _skillSlide, pointer),
+        HudWindowLayer.Inventory => _inventorySlide.Visible && HudInventoryLayout.Window(PanelOrigin(layout, _inventorySlide)).Contains(pointer),
+        HudWindowLayer.Service => _serviceWindows.Any(w => w.Visible && w.Contains(pointer)),
+        HudWindowLayer.Quest => _questWindow.Visible && _questWindow.Contains(layout, pointer),
+        HudWindowLayer.Party => _partyWindow.Visible && _partyWindow.Contains(layout, pointer),
+        _ => false,
+    };
     private readonly HudSlide _statusSlide = new();
     private readonly HudSlide _skillSlide = new();
     private readonly HudItemUseController _itemUse;
@@ -717,70 +743,57 @@ public sealed partial class GameplayHud : IDisposable
             _chat.Window.Draw(_painter, layout, ChatLifted);
         }
 
-        if (_statusSlide.Visible)
-        {
-            _status.ClanName = Clan.Name;
-            _status.Draw(_painter, PanelOrigin(layout, _statusSlide), _state, pointer, pressed, _statusSlide.FullyOpen);
-        }
-
-        if (_skillSlide.Visible)
-        {
-            _skills.Draw(_painter, PanelOrigin(layout, _skillSlide), pointer, _state, _bindings, _skillMaster, pressed, _skillSlide.FullyOpen,
-                Cooldowns, SkillClockMs);
-            if (MobileSkillPanelAllowed)
-            {
-                DrawMobileSkillSlots(layout, true);
-            }
-        }
-
         var incoming = OwnedItemView.Find(_state?.Items, _inventory.Dragging);
         var serviceFrame = new HudServiceFrame(_painter, layout, _icons, _state, pointer, incoming, _settingsOpen, _clock.Elapsed.TotalMilliseconds);
-        void DrawInventoryWindow()
+        foreach (var layer in _windowOrder)
         {
-            if (_inventorySlide.Visible)
+            switch (layer)
             {
-                _inventoryPanel.ClockMs = _clock.Elapsed.TotalMilliseconds;
-                _inventoryPanel.Draw(_painter, PanelOrigin(layout, _inventorySlide), _state, _inventory, _icons, pointer, _inventorySlide.FullyOpen,
-                    _warehouse.Carried);
-                if (IsMobile)
-                {
-                    _inventoryPanel.DrawBelt(_painter, PanelOrigin(layout, _inventorySlide), _state, _inventory, _icons);
-                }
+                case HudWindowLayer.Status when _statusSlide.Visible:
+                    _status.ClanName = Clan.Name;
+                    _status.Draw(_painter, PanelOrigin(layout, _statusSlide), _state, pointer, pressed, _statusSlide.FullyOpen);
+                    break;
+                case HudWindowLayer.Skill when _skillSlide.Visible:
+                    _skills.Draw(_painter, PanelOrigin(layout, _skillSlide), pointer, _state, _bindings, _skillMaster, pressed, _skillSlide.FullyOpen,
+                        Cooldowns, SkillClockMs);
+                    if (MobileSkillPanelAllowed)
+                    {
+                        DrawMobileSkillSlots(layout, true);
+                    }
+                    break;
+                case HudWindowLayer.Inventory:
+                    if (_inventorySlide.Visible)
+                    {
+                        _inventoryPanel.ClockMs = _clock.Elapsed.TotalMilliseconds;
+                        _inventoryPanel.Draw(_painter, PanelOrigin(layout, _inventorySlide), _state, _inventory, _icons, pointer, _inventorySlide.FullyOpen,
+                            _warehouse.Carried);
+                        if (IsMobile)
+                        {
+                            _inventoryPanel.DrawBelt(_painter, PanelOrigin(layout, _inventorySlide), _state, _inventory, _icons);
+                        }
+                    }
+                    else
+                    {
+                        _inventoryPanel.TrackHeld(_state, _inventory, pointer);
+                    }
+                    break;
+                case HudWindowLayer.Service:
+                    foreach (var window in _serviceWindows)
+                    {
+                        if (window.Visible)
+                        {
+                            window.Draw(serviceFrame);
+                        }
+                    }
+                    break;
+                case HudWindowLayer.Quest when _questWindow.Visible:
+                    _questWindow.Draw(_painter, layout, _context.Font, _questView, _questDocuments, pointer);
+                    break;
+                case HudWindowLayer.Party:
+                    _partyWindow.Draw(_painter, layout, Party, SelfId, pointer);
+                    break;
             }
-            else
-            {
-                _inventoryPanel.TrackHeld(_state, _inventory, pointer);
-            }
         }
-
-        void DrawServiceWindows()
-        {
-            foreach (var window in _serviceWindows)
-            {
-                if (window.Visible)
-                {
-                    window.Draw(serviceFrame);
-                }
-            }
-        }
-
-        if (_inventoryOnTop)
-        {
-            DrawServiceWindows();
-            DrawInventoryWindow();
-        }
-        else
-        {
-            DrawInventoryWindow();
-            DrawServiceWindows();
-        }
-
-        if (_questWindow.Visible)
-        {
-            _questWindow.Draw(_painter, layout, _context.Font, _questView, _questDocuments, pointer);
-        }
-
-        _partyWindow.Draw(_painter, layout, Party, SelfId, pointer);
 
         _painter.Flush();
         var left = _bindings.LeftSkillId == HudSkillBindings.BasicAttackId;

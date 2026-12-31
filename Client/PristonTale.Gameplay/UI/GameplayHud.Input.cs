@@ -217,18 +217,20 @@ public sealed partial class GameplayHud
             return;
         }
 
-        var invCoversPointer = _inventoryOnTop && _inventorySlide.Visible
-            && HudInventoryLayout.Window(PanelOrigin(layout, _inventorySlide)).Contains(pointer);
-        if (_shop.Contains(pointer) && !invCoversPointer)
+        for (var i = _windowOrder.Count - 1; i >= 0; i--)
         {
-            _inventoryOnTop = false;
-            ClickShop(state, pointer);
-            return;
+            var layer = _windowOrder[i];
+            if (LayerContains(layer, layout, pointer))
+            {
+                BringToFront(layer);
+                break;
+            }
         }
 
-        if (_inventorySlide.Visible && HudInventoryLayout.Window(PanelOrigin(layout, _inventorySlide)).Contains(pointer))
+        if (_shop.Contains(pointer) && _windowOrder[^1] == HudWindowLayer.Service)
         {
-            _inventoryOnTop = true;
+            ClickShop(state, pointer);
+            return;
         }
 
         if (_systemMenu)
