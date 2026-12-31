@@ -238,11 +238,11 @@ public sealed class HudInventoryPanel
             {
                 var useBox = MobileUseButton(layout);
                 var pickBox = MobilePickButton(layout);
-                painter.Fill(useBox, new Color(18, 42, 24, 230));
-                painter.Border(useBox, new Color(110, 210, 120));
+                painter.Fill(useBox, new Color(110, 210, 120));
+                painter.Fill(new Rectangle(useBox.X + 1, useBox.Y + 1, useBox.Width - 2, useBox.Height - 2), new Color(18, 42, 24, 230));
                 painter.TextCentered("使用", useBox.Left, useBox.Right, useBox.Y + 8, Color.White);
-                painter.Fill(pickBox, new Color(46, 36, 18, 230));
-                painter.Border(pickBox, new Color(220, 185, 95));
+                painter.Fill(pickBox, new Color(220, 185, 95));
+                painter.Fill(new Rectangle(pickBox.X + 1, pickBox.Y + 1, pickBox.Width - 2, pickBox.Height - 2), new Color(46, 36, 18, 230));
                 painter.TextCentered("拿起", pickBox.Left, pickBox.Right, pickBox.Y + 8, Color.White);
             }
         }
