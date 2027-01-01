@@ -6936,6 +6936,18 @@
       <Start>～</Start>
       <End>～</End>
     </CharacterRegion>
+    <CharacterRegion>
+      <Start>&#21943;</Start>
+      <End>&#21943;</End>
+    </CharacterRegion>
+    <CharacterRegion>
+      <Start>&#26364;</Start>
+      <End>&#26364;</End>
+    </CharacterRegion>
+    <CharacterRegion>
+      <Start>&#27964;</Start>
+      <End>&#27964;</End>
+    </CharacterRegion>
   </CharacterRegions>
   </Asset>
 </XnaContent>
