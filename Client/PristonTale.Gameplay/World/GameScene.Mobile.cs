@@ -96,13 +96,13 @@ public sealed partial class GameScene
             CancelPendingCast();
             SelectMobileWorld(point);
         }
-        if (MobileActions == default || mouse.LeftButton == ButtonState.Pressed || mouse.RightButton == ButtonState.Pressed || SelfStunned)
-        {
-            return;
-        }
         if ((MobileActions & MobileShortcutAction.Item) != 0)
         {
             _mobileShowAllDropLabels = !_mobileShowAllDropLabels;
+            return;
+        }
+        if (MobileActions == default || mouse.LeftButton == ButtonState.Pressed || mouse.RightButton == ButtonState.Pressed || SelfStunned)
+        {
             return;
         }
         if ((MobileActions & MobileShortcutAction.Loot) != 0)
