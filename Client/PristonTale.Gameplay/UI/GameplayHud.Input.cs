@@ -202,19 +202,45 @@ public sealed partial class GameplayHud
             return;
         }
 
+        HudWindowLayer? hitLayer = null;
         for (var i = _windowOrder.Count - 1; i >= 0; i--)
         {
             var layer = _windowOrder[i];
             if (LayerContains(layer, layout, pointer))
             {
+                hitLayer = layer;
                 BringToFront(layer);
                 break;
             }
         }
 
-        if (ClickClan(pointer) || ClickCastle(pointer) || ClickBellatra(pointer) || ClickQuests(layout, pointer) || ClickTrade(pointer) || ClickParty(layout, pointer))
+        if (ClickClan(pointer) || ClickCastle(pointer) || ClickBellatra(pointer) || ClickTrade(pointer))
         {
             return;
+        }
+
+        if (hitLayer is { } topLayer)
+        {
+            switch (topLayer)
+            {
+                case HudWindowLayer.Quest:
+                    ClickQuests(layout, pointer);
+                    return;
+                case HudWindowLayer.Party:
+                    ClickParty(layout, pointer);
+                    return;
+                case HudWindowLayer.Service:
+                    if (_shop.Contains(pointer))
+                    {
+                        ClickShop(state, pointer);
+                    }
+                    return;
+                case HudWindowLayer.Inventory:
+                case HudWindowLayer.Status:
+                case HudWindowLayer.Skill:
+                    ClickPanels(state, layout, pointer, topLayer);
+                    return;
+            }
         }
 
         if (_npcOpen && ClickNpc(state, layout, pointer))
@@ -224,12 +250,6 @@ public sealed partial class GameplayHud
 
         if (_personalShop.Click(pointer))
         {
-            return;
-        }
-
-        if (_shop.Contains(pointer) && _windowOrder[^1] == HudWindowLayer.Service)
-        {
-            ClickShop(state, pointer);
             return;
         }
 
@@ -288,6 +308,27 @@ public sealed partial class GameplayHud
         if (_hoveredToggle == HudToggle.Walk)
         {
             RunToggleRequested?.Invoke();
+            return;
+        }
+
+        if (MinimapShown && _minimap.Expanded)
+        {
+            _minimap.Expanded = false;
+            return;
+        }
+
+        if (MinimapShown && MinimapContains(layout, pointer))
+        {
+            var nowMs = _clock.Elapsed.TotalMilliseconds;
+            if (nowMs - _lastMinimapTapMs <= 400)
+            {
+                _minimap.Expanded = true;
+                _lastMinimapTapMs = -1000;
+            }
+            else
+            {
+                _lastMinimapTapMs = nowMs;
+            }
             return;
         }
 
@@ -353,15 +394,15 @@ public sealed partial class GameplayHud
         }
     }
 
-    private void ClickPanels(OwnerState state, HudLayout layout, Point pointer)
+    private void ClickPanels(OwnerState state, HudLayout layout, Point pointer, HudWindowLayer? activeLayer = null)
     {
-        if (_inventorySlide.FullyOpen && HudInventoryLayout.Close(PanelOrigin(layout, _inventorySlide)).Contains(pointer))
+        if ((activeLayer is null || activeLayer == HudWindowLayer.Inventory) && _inventorySlide.FullyOpen && HudInventoryLayout.Close(PanelOrigin(layout, _inventorySlide)).Contains(pointer))
         {
             _inventorySlide.Open = false;
             return;
         }
 
-        if (_statusSlide.FullyOpen)
+        if ((activeLayer is null || activeLayer == HudWindowLayer.Status) && _statusSlide.FullyOpen)
         {
             var origin = PanelOrigin(layout, _statusSlide);
             if (HudStatusPanel.Close(origin).Contains(pointer))
@@ -378,12 +419,13 @@ public sealed partial class GameplayHud
                     {
                         _progression.Submit(new ProgressionCommand(Guid.NewGuid(), state.ProgressionRevision,
                             ProgressionAction.AllocateAttribute, (CharacterAttribute)index, 1));
+                        return;
                     }
                 }
             }
         }
 
-        if (_skillSlide.FullyOpen)
+        if ((activeLayer is null || activeLayer == HudWindowLayer.Skill) && _skillSlide.FullyOpen)
         {
             var origin = PanelOrigin(layout, _skillSlide);
             if (HudSkillTreeLayout.Close(origin).Contains(pointer))
@@ -451,7 +493,7 @@ public sealed partial class GameplayHud
         }
 
         if (CapturesMobileCompact(layout, pointer) || !IsMobile && HudBar.Captures(design)
-            || MinimapShown && MinimapContains(layout, pointer) || _skillHud.BuffAt(pointer) != 0
+            || MinimapShown && (_minimap.Expanded || MinimapContains(layout, pointer)) || _skillHud.BuffAt(pointer) != 0
             || WindowContains(layout, _inventorySlide, pointer) || WindowContains(layout, _statusSlide, pointer) || WindowContains(layout, _skillSlide, pointer)
             || _skills.MasterBoxShown && HudSkillTreeLayout.MasterBox.Contains(pointer))
         {

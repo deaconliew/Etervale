@@ -139,6 +139,7 @@ public sealed partial class GameplayHud : IDisposable
     private bool _settingsOpen;
     private bool _npcOpen;
     private bool _mapVisible = true;
+    private double _lastMinimapTapMs = -1000;
     private bool _ready;
     private int _inventoryCompletions;
     private int _progressionCompletions;

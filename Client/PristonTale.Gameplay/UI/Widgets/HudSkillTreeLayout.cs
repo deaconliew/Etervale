@@ -29,8 +29,8 @@ public static class HudSkillTreeLayout
 
     // A skill master's training box (13 by 21 tiles of 16 pixels) at the screen's top left, and its class change button
     // (44x44): screen design coordinates, not the window's.
-    public static Rectangle MasterBox => new(90, 100, 13 * 16, 21 * 16);
-    public static Rectangle ClassChange => new(240, 380, 44, 44);
+    public static Rectangle MasterBox => new(16, 16, 13 * 16, 250);
+    public static Rectangle ClassChange => new(16 + 13 * 16 - 54, 16 + 250 - 54, 44, 44);
 
     // The arrows of the window's two pages: forward on the first page's right edge, back on the second page's left.
     public static Rectangle PageForward(Point origin) => new(origin.X + 765, origin.Y + 482, 20, 20);

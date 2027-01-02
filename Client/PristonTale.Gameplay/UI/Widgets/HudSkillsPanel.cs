@@ -352,11 +352,11 @@ public sealed class HudSkillsPanel(SpriteFont font, HudSprites sprites)
     }
 
     // The training box's lines (their tops), centred in the box, and their colours.
-    private const int BoxTitleY = 145;
-    private const int BoxFirstLineY = 180;
-    private const int BoxSecondLineY = 200;
-    private const int BoxPointsY = 230;
-    private const int BoxElitePointsY = 255;
+    private const int BoxTitleY = 34;
+    private const int BoxFirstLineY = 66;
+    private const int BoxSecondLineY = 86;
+    private const int BoxPointsY = 120;
+    private const int BoxElitePointsY = 146;
     private static readonly Color BoxElitePoints = new(147, 243, 193);
     private static readonly Color BoxShort = new(255, 64, 64);
 

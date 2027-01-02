@@ -41,7 +41,87 @@ public sealed class HudMinimap
     private string _neighbourMap;
     private float _viewSize = InitialViewSize;
 
+    private static readonly Dictionary<string, string> FieldNamesZh = new(StringComparer.OrdinalIgnoreCase)
+    {
+        ["fall_game"] = "坠落试炼",
+        ["swamp"] = "诅咒沼泽",
+        ["Slab"] = "秘密实验室",
+        ["ancientW"] = "古代兵器",
+        ["LandofNurwn"] = "努尔温之地",
+        ["Boss"] = "首领领域",
+        ["HeartOfFire"] = "火焰之心",
+        ["castle"] = "祝福城堡",
+        ["Tcave"] = "蘑菇洞穴",
+        ["Mcave"] = "蜂巢洞穴",
+        ["Dcave"] = "黑暗圣殿",
+        ["De-1"] = "古代战场",
+        ["De-2"] = "禁忌之地",
+        ["De-3"] = "遗忘之地",
+        ["De-4"] = "绿洲",
+        ["dun-1"] = "古代监狱 1层",
+        ["dun-2"] = "古代监狱 2层",
+        ["dun-3"] = "古代监狱 3层",
+        ["dun-4"] = "诅咒神殿 1层",
+        ["dun-5"] = "诅咒神殿 2层",
+        ["dun-6"] = "诅咒神殿 3层",
+        ["dun-7"] = "无尽之塔 1层",
+        ["dun-8"] = "无尽之塔 2层",
+        ["dun-9"] = "无尽之塔 3层",
+        ["fore-1"] = "宁静山谷",
+        ["fore-2"] = "竹林",
+        ["fore-3"] = "金合欢树林",
+        ["forever-fall-01"] = "精灵森林",
+        ["forever-fall-02"] = "风之小径",
+        ["forever-fall-03"] = "宁静山谷",
+        ["forever-fall-04"] = "自由花园",
+        ["Greedy"] = "贪婪之湖",
+        ["ice1"] = "加卢比亚山谷",
+        ["ice2"] = "冰封圣殿",
+        ["ice_ura"] = "尤拉村",
+        ["iron-1"] = "混沌铁道",
+        ["iron-2"] = "佩鲁姆之心",
+        ["lost"] = "失落之岛",
+        ["Losttemple"] = "失落神殿",
+        ["mine-1"] = "寒冰矿洞 1层",
+        ["CrystalNest"] = "凯尔维祖巢穴",
+        ["village-1"] = "纳维斯科",
+        ["village-2"] = "里卡登",
+        ["pilai"] = "皮莱村",
+        ["office"] = "管理室",
+        ["quest_IV"] = "任务竞技场",
+        ["ruin-1"] = "远古避难所",
+        ["ruin-2"] = "失落城堡",
+        ["ruin-3"] = "诅咒之地",
+        ["ruin-4"] = "鲁伊嫩村",
+        ["SeaA"] = "深渊之海",
+        ["Stemple"] = "黑暗神殿",
+        ["sod-1"] = "贝拉特拉 1",
+        ["sod-2"] = "贝拉特拉 2",
+    };
+
+    private static string DisplayName(string fieldId) =>
+        fieldId is not null && FieldNamesZh.TryGetValue(fieldId, out var zh) ? zh : (fieldId ?? string.Empty);
+
+    private static void DrawTitleBar(HudPainter painter, Rectangle title, string fieldId, bool hovered)
+    {
+        painter.Fill(new Rectangle(title.X, title.Y, title.Width, title.Height), hovered ? new Color(65, 58, 42, 235) : new Color(18, 18, 18, 220));
+        painter.Fill(new Rectangle(title.X, title.Y, title.Width, 1), new Color(165, 140, 90, 220));
+        painter.Fill(new Rectangle(title.X, title.Bottom - 1, title.Width, 1), new Color(165, 140, 90, 220));
+        painter.TextCentered(DisplayName(fieldId), title.Left, title.Right, title.Y + 1, hovered ? new Color(255, 240, 180) : new Color(240, 232, 210));
+    }
+
     private const int TitleHeight = 16;
+
+    public bool Expanded { get; set; }
+
+    public static Rectangle ExpandedBox(HudLayout layout)
+    {
+        var size = Math.Max(220, (int)(Math.Min(layout.Width, layout.Height) * 0.80f));
+        var topOffset = 10;
+        var x = (layout.Width - size) / 2;
+        var y = (layout.Height - size) / 2 + topOffset;
+        return new Rectangle(x, Math.Max(TitleHeight + 4, y), size, size);
+    }
 
     public static Rectangle Box(HudLayout layout, MobileControlOffset offset = default)
     {
@@ -181,6 +261,12 @@ public sealed class HudMinimap
     public void Draw(HudPainter painter, HudLayout layout, HudWorldView world, IReadOnlyList<Vector3> npcs, IReadOnlyList<Vector3> party, bool hovered,
         Rectangle? placedBox = null)
     {
+        if (Expanded)
+        {
+            DrawExpanded(painter, layout, world, npcs, party);
+            return;
+        }
+
         var box = placedBox ?? Box(layout);
         painter.ColorBox(box, 0, 0, 0, 128);
         if (_neighbour is not null)
@@ -228,11 +314,60 @@ public sealed class HudMinimap
         if (_field is not null)
         {
             var title = new Rectangle(box.X, box.Y - TitleHeight, box.Width, TitleHeight);
-            painter.Stretch(_fieldTitle, title);
-            if (hovered)
+            DrawTitleBar(painter, title, _field, hovered);
+        }
+    }
+
+    private void DrawExpanded(HudPainter painter, HudLayout layout, HudWorldView world, IReadOnlyList<Vector3> npcs, IReadOnlyList<Vector3> party)
+    {
+        painter.ColorBox(new Rectangle(0, 0, layout.Width, layout.Height), 0, 0, 0, 120);
+        var box = ExpandedBox(layout);
+        painter.Fill(new Rectangle(box.X - 2, box.Y - 2, box.Width + 4, box.Height + 4), new Color(185, 155, 95));
+        painter.ColorBox(box, 10, 10, 10, 220);
+
+        if (_field is not null)
+        {
+            var map = _fieldMap is null ? null : painter.Texture(_fieldMap);
+            if (map is not null)
             {
-                painter.Highlight(_fieldTitle, title, HoverHighlight >> 2);
+                painter.Stretch(_fieldMap, box);
             }
+
+            var width = (world.MapRectangle.Right - world.MapRectangle.Left) / GameUnits.FixedScale;
+            var height = (world.MapRectangle.Bottom - world.MapRectangle.Top) / GameUnits.FixedScale;
+            if (width > 0 && height > 0)
+            {
+                Vector2 ToScreen(Vector3 pos)
+                {
+                    var mp = MapPoint(world.MapRectangle, pos);
+                    var u = Math.Clamp(mp.X / width, 0f, 1f);
+                    var v = Math.Clamp(mp.Y / height, 0f, 1f);
+                    return new Vector2(box.X + u * box.Width, box.Y + v * box.Height);
+                }
+
+                for (var index = 0; index < npcs.Count; index++)
+                {
+                    var p = ToScreen(npcs[index]);
+                    painter.Sprite(HudArt.MapNpc, (int)p.X - 3, (int)p.Y - 3);
+                }
+
+                for (var index = 0; index < party.Count; index++)
+                {
+                    var member = party[index];
+                    var dx = member.X - world.PlayerPosition.X;
+                    var dz = member.Z - world.PlayerPosition.Z;
+                    var near = dx * dx + dz * dz < PartyLimits.NearRange * PartyLimits.NearRange;
+                    var p = ToScreen(member);
+                    painter.Stretch(Parties.HudPartyArt.MapMark, new Rectangle((int)p.X - 4, (int)p.Y - 4, 8, 8), null,
+                        near ? Color.White : Color.Red);
+                }
+
+                painter.Rotated(HudArt.MapArrow, ToScreen(world.PlayerPosition), ArrowRotation(world.PlayerForward));
+            }
+
+            var titleWidth = Math.Min(box.Width, 180);
+            var title = new Rectangle(box.X + (box.Width - titleWidth) / 2, box.Y - TitleHeight - 2, titleWidth, TitleHeight + 2);
+            DrawTitleBar(painter, title, _field, false);
         }
     }
 
