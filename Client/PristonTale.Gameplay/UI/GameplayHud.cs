@@ -98,6 +98,19 @@ public sealed partial class GameplayHud : IDisposable
         _windowOrder.Add(layer);
     }
 
+    private HudWindowLayer? TopLayerAt(HudLayout layout, Point pointer)
+    {
+        for (var i = _windowOrder.Count - 1; i >= 0; i--)
+        {
+            var layer = _windowOrder[i];
+            if (LayerContains(layer, layout, pointer))
+            {
+                return layer;
+            }
+        }
+        return null;
+    }
+
     private bool LayerContains(HudWindowLayer layer, HudLayout layout, Point pointer) => layer switch
     {
         HudWindowLayer.Status => _statusSlide.Visible && WindowContains(layout, _statusSlide, pointer),
@@ -608,12 +621,14 @@ public sealed partial class GameplayHud : IDisposable
         var workLocked = _services.Pending || _settingsOpen || ModalOpen || mobileClick;
         // A click that sets a warehouse item down in the bag is not also a pick-up there.
         var storedCarried = _warehouse.Dragging != Guid.Empty;
-        var warehouseAction = _warehouse.Update(mouse, _previousMouse, pointer, _storedPlacement, workLocked, _inventory.Dragging != Guid.Empty);
+        var topLayerAtPointer = TopLayerAt(layout, pointer);
+        var serviceInputLocked = workLocked || (topLayerAtPointer is { } covered && covered != HudWindowLayer.Service && _inventory.Dragging == Guid.Empty);
+        var warehouseAction = _warehouse.Update(mouse, _previousMouse, pointer, _storedPlacement, serviceInputLocked, _inventory.Dragging != Guid.Empty);
         HudWorkbench actedBench = null;
         var benchAction = HudWorkActionKind.None;
         foreach (var bench in _benches)
         {
-            var action = bench.Update(mouse, _previousMouse, pointer, state, workLocked);
+            var action = bench.Update(mouse, _previousMouse, pointer, state, serviceInputLocked);
             if (actedBench is null && action != HudWorkActionKind.None)
             {
                 (actedBench, benchAction) = (bench, action);
@@ -655,7 +670,8 @@ public sealed partial class GameplayHud : IDisposable
         PointerCaptured = clickTaken || mobileClick || Captures(layout, pointer, design) || ChatContains(layout, pointer) || _inventory.Dragging != Guid.Empty || _warehouse.Dragging != Guid.Empty;
         _inventory.PickupLocked = PlayerActing || storedCarried;
         _inventory.ActionStarts = PlayerActionStarts;
-        _inventory.Update(state, layout, _inventorySlide.FullyOpen && !_settingsOpen && !ModalOpen && !mobileClick, keyboard, mouse);
+        var invInputAllowed = _inventorySlide.FullyOpen && !_settingsOpen && !ModalOpen && !mobileClick && (_inventory.Dragging != Guid.Empty || topLayerAtPointer is null || topLayerAtPointer == HudWindowLayer.Inventory);
+        _inventory.Update(state, layout, invInputAllowed, keyboard, mouse);
         _previousKeyboard = keyboard;
         _previousMouse = mouse;
     }
