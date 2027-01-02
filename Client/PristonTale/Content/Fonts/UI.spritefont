@@ -6948,6 +6948,38 @@
       <Start>&#27964;</Start>
       <End>&#27964;</End>
     </CharacterRegion>
+    <CharacterRegion>
+      <Start>&#20239;</Start>
+      <End>&#20239;</End>
+    </CharacterRegion>
+    <CharacterRegion>
+      <Start>&#25318;</Start>
+      <End>&#25318;</End>
+    </CharacterRegion>
+    <CharacterRegion>
+      <Start>&#27036;</Start>
+      <End>&#27036;</End>
+    </CharacterRegion>
+    <CharacterRegion>
+      <Start>&#28176;</Start>
+      <End>&#28176;</End>
+    </CharacterRegion>
+    <CharacterRegion>
+      <Start>&#28825;</Start>
+      <End>&#28825;</End>
+    </CharacterRegion>
+    <CharacterRegion>
+      <Start>&#30679;</Start>
+      <End>&#30679;</End>
+    </CharacterRegion>
+    <CharacterRegion>
+      <Start>&#34385;</Start>
+      <End>&#34385;</End>
+    </CharacterRegion>
+    <CharacterRegion>
+      <Start>&#36745;</Start>
+      <End>&#36745;</End>
+    </CharacterRegion>
   </CharacterRegions>
   </Asset>
 </XnaContent>
